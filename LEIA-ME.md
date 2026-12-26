@@ -1,5 +1,7 @@
 # Radar Milhas
-Confere os sites a cada 15 minutos, aproximadamente, e envia as notícias novas ao WhatsApp, agrupadas em no máximo um envio por hora.
+Confere os sites a cada 15 minutos, aproximadamente, e envia as notícias novas ao WhatsApp, cada uma com um resumo curto do próprio site.
+
+As principais (pontos, milhas, cartões, hotéis e ofertas) vão uma por mensagem, até 23 por dia. As demais vão juntas, a cada 3 horas. O motivo é o limite do plano grátis da Whapi: 1.000 pedidos por mês.
 
 1. Em panel.whapi.cloud, crie a conta grátis e um canal **Sandbox**. Leia o QR Code com o seu WhatsApp (o mesmo número envia e recebe).
 2. Neste repositório, em Settings > Secrets and variables > Actions, crie:

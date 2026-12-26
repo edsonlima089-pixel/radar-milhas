@@ -10,8 +10,14 @@ SITES = json.loads((PASTA / "sites.json").read_text("utf-8"))
 ARQ = Path(os.environ.get("ARQ_ESTADO", PASTA / "enviadas.json"))
 MAX_IDADE = timedelta(days=3)
 LIMITE = 3000
-# O plano grátis da Whapi aceita 1.000 pedidos por mês: no máximo um envio por hora.
-INTERVALO_WHAPI = timedelta(minutes=50)
+PALAVRAS = 60          # tamanho máximo do resumo
+PALAVRAS_GRUPO = 25    # resumo dentro da mensagem agrupada
+# Plano grátis da Whapi: 1.000 pedidos por mês. Aqui, até 31 por dia:
+MAX_SEPARADAS = 23     # notícias principais, uma por mensagem
+MAX_DIA = 31           # total do dia, contando as agrupadas
+INTERVALO_GRUPO = timedelta(hours=3)
+BRASILIA = timezone(timedelta(hours=-3))
+OFERTA = r"promo[cç]|oferta|desconto|a partir de|r\$|cupom|passagens"
 AVISO_FALHAS = 24  # rodadas seguidas sem conseguir ler um site
 TEMAS = [
     ("🏨", r"hot[eé]is|hotel|resort|airbnb|booking|accor|marriott|hilton|hyatt|\bihg\b|hospedagem"),
@@ -30,6 +36,21 @@ def pedir(url, dados=None, chave=None):
     with urllib.request.urlopen(urllib.request.Request(url, dados, h), timeout=40) as r:
         return r.read()
 
+def limpar(t):
+    t = re.sub(r"<(script|style|figcaption)\b.*?</\1>", " ", t or "", flags=re.S | re.I)
+    t = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    t = " ".join(re.sub(r"<[^>]+>", " ", t).split())
+    t = re.sub(r"\s*(O post|The post) .{0,300}?(apareceu primeiro em|appeared first on).*$", "", t)
+    t = re.sub(r"\s*(Continue lendo|Leia mais|Continue reading)\b.{0,200}$", "", t)
+    return re.sub(r"\s*(\[\s*(…|\.\.\.)\s*\]|…|\.\.\.)\s*$", "…", t).replace("*", "").strip()
+
+def cortar(t, n):
+    p = t.split()
+    if len(p) <= n: return t
+    curto = " ".join(p[:n])
+    fim = max(curto.rfind(c) for c in (". ", "! ", "? "))
+    return curto[:fim + 1] if fim > len(curto) // 2 else curto.rstrip(",;:. ") + "…"
+
 def ler_feed(url):
     itens = []
     for i in ET.fromstring(pedir(url).strip()).iter("item"):
@@ -40,7 +61,8 @@ def ler_feed(url):
             if data.tzinfo is None: data = data.replace(tzinfo=timezone.utc)
         except (TypeError, ValueError):
             data = datetime.now(timezone.utc)
-        if titulo and link: itens.append({"titulo": titulo, "link": link, "data": data})
+        if titulo and link: itens.append({"titulo": titulo, "link": link, "data": data,
+                                         "resumo": limpar(i.findtext("description"))})
     if not itens: raise ValueError("feed sem notícias")
     return itens
 
@@ -84,10 +106,19 @@ def enviar(txt):
         except Exception as e: print(f"::warning::Falha no {nome}: {type(e).__name__} {getattr(e, 'code', '')}")
     return ok
 
+def texto(i, n):
+    resumo = cortar(i["resumo"], n)
+    if resumo.rstrip("….").lower() == i["titulo"].rstrip("….").lower(): resumo = ""
+    return (f"{emoji(i['titulo'])} *{i['titulo'].replace('*', '')}*"
+            + (f"\n\n{resumo}" if resumo else "") + f"\n\n📍 {i['site']}\n{i['link']}")
+
+def principal(i):
+    return emoji(i["titulo"]) in "🎯💳🏨" or bool(re.search(OFERTA, i["titulo"], re.I))
+
 def blocos(itens, cab):
     txt, grupo = cab, []
     for i in itens:
-        l = f"\n\n{emoji(i['titulo'])} *{i['titulo'].replace('*', '')}*\n{i['site']}\n{i['link']}"
+        l = "\n\n" + texto(i, PALAVRAS_GRUPO).replace("\n\n", "\n")
         if grupo and len(txt) + len(l) > LIMITE:
             yield txt, grupo
             txt, grupo = cab, []
@@ -127,23 +158,38 @@ def main():
                 vistas[i["link"]] = agora.isoformat(); continue
             achados.add(i["link"]); novas.append({**i, "site": nome})
     novas.sort(key=lambda i: i["data"])
-    cab = "✅ *Radar Milhas ligado!* As últimas de cada site:" if primeira else "🧳 *Radar Milhas*"
-    erro = False
-    ultimo = est.get("ultimo_envio")
-    if novas and env("WHAPI_TOKEN") and ultimo and agora - datetime.fromisoformat(ultimo) < INTERVALO_WHAPI:
-        print(len(novas), "novas guardadas para o próximo envio")
-        novas = []
-    for txt, grupo in blocos(novas, cab):
-        if not enviar(txt): erro = True; break
-        est["ultimo_envio"] = agora.isoformat()
+    erro, limitado = False, bool(env("WHAPI_TOKEN"))
+    hoje = agora.astimezone(BRASILIA).date().isoformat()
+    uso = est.get("uso", {})
+    if uso.get("dia") != hoje: uso = {"dia": hoje, "separadas": 0, "total": 0}
+    est["uso"] = uso
+
+    def mandar(txt, grupo):
+        uso["total"] += 1
+        if not enviar(txt): return False
         for i in grupo: vistas[i["link"]] = agora.isoformat()
-        time.sleep(float(env("PAUSA") or 3))
+        time.sleep(float(env("PAUSA") or 5))
+        return True
+
+    resto = []
+    for i in novas:
+        if limitado and (not principal(i) or uso["separadas"] >= MAX_SEPARADAS or uso["total"] >= MAX_DIA):
+            resto.append(i); continue
+        if not mandar(texto(i, PALAVRAS), [i]): erro = True; break
+        uso["separadas"] += 1
+    ultimo = est.get("ultimo_grupo")
+    if resto and not erro and (not ultimo or agora - datetime.fromisoformat(ultimo) >= INTERVALO_GRUPO):
+        for txt, grupo in blocos(resto, "🧳 *Mais notícias*"):
+            if uso["total"] >= MAX_DIA: break
+            if not mandar(txt, grupo): erro = True; break
+            est["ultimo_grupo"] = agora.isoformat()
+    guardadas = sum(i["link"] not in vistas for i in novas)
+    print(len(novas), "novas;", guardadas, "guardadas para depois; uso do dia:", uso)
     corte = (agora - timedelta(days=60)).isoformat()
     est["vistas"] = {k: v for k, v in vistas.items() if v > corte}
     # Se a primeira mensagem falhou, não grava: a próxima rodada recomeça do zero.
     if not (primeira and erro):
         ARQ.write_text(json.dumps(est, ensure_ascii=False, indent=0), "utf-8")
-    print(len(novas), "novas")
     if erro: sys.exit("Nenhum canal aceitou a mensagem; tento de novo na próxima rodada.")
 
 if __name__ == "__main__": main()
