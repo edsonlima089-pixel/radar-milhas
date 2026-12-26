@@ -10,6 +10,8 @@ SITES = json.loads((PASTA / "sites.json").read_text("utf-8"))
 ARQ = Path(os.environ.get("ARQ_ESTADO", PASTA / "enviadas.json"))
 MAX_IDADE = timedelta(days=3)
 LIMITE = 3000
+# O plano grátis da Whapi aceita 1.000 pedidos por mês: no máximo um envio por hora.
+INTERVALO_WHAPI = timedelta(minutes=50)
 AVISO_FALHAS = 24  # rodadas seguidas sem conseguir ler um site
 TEMAS = [
     ("🏨", r"hot[eé]is|hotel|resort|airbnb|booking|accor|marriott|hilton|hyatt|\bihg\b|hospedagem"),
@@ -20,8 +22,9 @@ TEMAS = [
 
 def env(n): return os.environ.get(n, "").strip()
 
-def pedir(url, dados=None):
+def pedir(url, dados=None, chave=None):
     h = {"User-Agent": "Mozilla/5.0 (compatible; RadarMilhas/1.0; leitor RSS pessoal)"}
+    if chave: h["Authorization"] = "Bearer " + chave
     if dados is not None:
         dados = json.dumps(dados).encode(); h["Content-Type"] = "application/json"
     with urllib.request.urlopen(urllib.request.Request(url, dados, h), timeout=40) as r:
@@ -46,11 +49,20 @@ def emoji(t):
 
 def canais():
     c = []
-    if env("GREEN_ID") and env("GREEN_TOKEN") and env("WHATSAPP_DESTINO"):
+    if env("WHAPI_TOKEN") and env("WHATSAPP_DESTINO"):
+        c.append(("WhatsApp (Whapi)", whapi))
+    elif env("GREEN_ID") and env("GREEN_TOKEN") and env("WHATSAPP_DESTINO"):
         c.append(("WhatsApp", whatsapp))
     if env("TELEGRAM_TOKEN") and env("TELEGRAM_CHAT"):
         c.append(("Telegram", telegram))
     return c
+
+def whapi(txt):
+    d = env("WHATSAPP_DESTINO")
+    if "@" not in d: d = re.sub(r"\D", "", d)
+    r = json.loads(pedir((env("WHAPI_URL") or "https://gate.whapi.cloud") + "/messages/text",
+                         {"to": d, "body": txt, "no_link_preview": True}, env("WHAPI_TOKEN")))
+    if r.get("sent") is False or r.get("error"): raise RuntimeError("Whapi não confirmou o envio")
 
 def whatsapp(txt):
     d = env("WHATSAPP_DESTINO")
@@ -117,8 +129,13 @@ def main():
     novas.sort(key=lambda i: i["data"])
     cab = "✅ *Radar Milhas ligado!* As últimas de cada site:" if primeira else "🧳 *Radar Milhas*"
     erro = False
+    ultimo = est.get("ultimo_envio")
+    if novas and env("WHAPI_TOKEN") and ultimo and agora - datetime.fromisoformat(ultimo) < INTERVALO_WHAPI:
+        print(len(novas), "novas guardadas para o próximo envio")
+        novas = []
     for txt, grupo in blocos(novas, cab):
         if not enviar(txt): erro = True; break
+        est["ultimo_envio"] = agora.isoformat()
         for i in grupo: vistas[i["link"]] = agora.isoformat()
         time.sleep(float(env("PAUSA") or 3))
     corte = (agora - timedelta(days=60)).isoformat()
