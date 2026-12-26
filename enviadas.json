@@ -80,7 +80,9 @@
 "https://www.melhorescartoes.com.br/retrospectiva-cartoes-credito-segundo-semestre-26.html": "2026-12-26T20:01:05.423906+00:00",
 "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-cairo-miami-e-muito-mais/": "2026-12-26T20:01:05.423906+00:00",
 "https://pontospravoar.com/entre-bate-papo-ppv-compartilhe-experiencias-viagens-milhas/": "2026-12-26T20:01:05.423906+00:00",
-"https://pontospravoar.com/feriados-2027-como-viajar-com-pontos-esfera/": "2026-12-26T20:07:52.701349+00:00"
+"https://pontospravoar.com/feriados-2027-como-viajar-com-pontos-esfera/": "2026-12-26T20:07:52.701349+00:00",
+"https://passageirodeprimeira.com/british-airways-e-china-southern-ampliam-parceria-com-beneficios-reciprocos-em-salas-vip-e-pontos-qualificaveis/": "2026-12-26T21:18:27.843991+00:00",
+"https://pontospravoar.com/interior-sao-paulo-hoteis-piscina-diarias-199-reais/": "2026-12-26T21:18:27.843991+00:00"
 },
 "falhas": {},
 "sites": [
@@ -93,8 +95,106 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-26",
-"separadas": 1,
-"total": 1
+"separadas": 3,
+"total": 3
 },
-"recentes": []
+"recentes": [
+{
+"t": [
+"airway",
+"amplia",
+"benefi",
+"britis",
+"china",
+"parcer",
+"pontos",
+"qualif",
+"recipr",
+"salas",
+"southe",
+"vip"
+],
+"x": [
+"acompa",
+"airway",
+"amplia",
+"benefi",
+"britis",
+"china",
+"client",
+"gold",
+"parcer",
+"passa",
+"points",
+"pontos",
+"qualif",
+"recipr",
+"render",
+"sala",
+"salas",
+"silver",
+"southe",
+"tambem",
+"tier",
+"vip",
+"voos"
+],
+"nomes": [
+"airway",
+"china",
+"pontos",
+"qualif",
+"southe",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-26T21:18:27.843991+00:00"
+},
+{
+"t": [
+"diaria",
+"hoteis",
+"interi",
+"partir",
+"paulo",
+"piscin"
+],
+"x": [
+"alguns",
+"altern",
+"descan",
+"diaria",
+"dispon",
+"ha",
+"hoteis",
+"interi",
+"lista",
+"mas",
+"motivo",
+"muitos",
+"natal",
+"opcoes",
+"organi",
+"partir",
+"passou",
+"paulo",
+"piscin",
+"planej",
+"reunim",
+"traz",
+"viagem"
+],
+"nomes": [
+"paulo"
+],
+"n": [
+"199"
+],
+"nx": [
+"199"
+],
+"d": "2026-12-26T21:18:27.843991+00:00"
+}
+]
 }
