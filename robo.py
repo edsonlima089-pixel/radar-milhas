@@ -1,5 +1,5 @@
 """Radar Milhas: lê os feeds dos sites e envia as notícias novas ao WhatsApp e/ou Telegram."""
-import html, json, os, re, sys, time, urllib.request
+import html, json, os, re, sys, time, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -25,6 +25,46 @@ TEMAS = [
     ("💳", r"cart[aãoõ]+e?s?\b|anuidade|visa|mastercard|\belo\b|amex|sala[s]? vip|lounge|cashback"),
     ("✈️", r"passage[nm]s?|voos?|a[eé]rea|aeroporto|avi[aãoõ]+|companhia"),
 ]
+
+# Notícia repetida: compara com o que foi enviado nos últimos dias, em todos os sites.
+DIAS_REPETIDA = 5
+COMUNS = set("""a o e as os um uma de do da dos das em no na nos nas por para com sem sob ate que se ao aos seu sua seus suas
+mais menos como veja saiba confira hoje agora ja ainda voce pode vai tem ter ser sao foi esta este essa esse nova novo novas
+novos sobre entre apos antes ultimo ultima dia dias continua valendo oportunidade corra aproveite the""".split())
+MARCAS = set("""livelo esfera smiles latam azul gol tap itau bradesco santander nubank inter btg xp c6 porto caixa accor
+marriott hilton hyatt ihg airbnb booking iupp dotz avios iberia qatar emirates united american delta lufthansa copa visa
+mastercard elo amex sicredi sicoob revolut wise nomad all""".split())
+
+def simples(t):
+    return unicodedata.normalize("NFD", t).encode("ascii", "ignore").decode().lower()
+
+def raizes(t):
+    return {w[:6] for w in re.findall(r"[a-z][a-z0-9]+", simples(t)) if w not in COMUNS and len(w) > 1}
+
+def numeros(t):
+    n = {re.sub(r"[.,]", "", x) for x in re.findall(r"\d+(?:[.,]\d+)*", t)}
+    n = {x + "000" if re.search(rf"\b{x}\s*mil\b", t) else x for x in n}
+    return {x for x in n if not re.fullmatch(r"20[2-3]\d", x)}
+
+def assinatura(i):
+    t = i["titulo"]
+    ps = re.findall(r"[^\W_]+", t)
+    nomes = {simples(w)[:6] for k, w in enumerate(ps)
+             if simples(w) not in COMUNS and len(w) > 1 and ((k and w[0].isupper()) or simples(w) in MARCAS)}
+    tudo = t + " " + i.get("resumo", "")
+    return {"t": sorted(raizes(t)), "x": sorted(raizes(tudo)), "nomes": sorted(nomes),
+            "n": sorted(numeros(t)), "nx": sorted(numeros(tudo))}
+
+def repetida(a, b):
+    """Prudente: na dúvida, considera notícias diferentes."""
+    f = lambda k: (set(a[k]), set(b[k]))
+    (na, nb), (xa, xb), (qa, qb), (qxa, qxb), (ta, tb) = f("nomes"), f("x"), f("n"), f("nx"), f("t")
+    if (na - xb) and (nb - xa): return False       # Lisboa x Roma, Smiles x Azul
+    if (qa - qxb) and (qb - qxa): return False     # 80% x 100%
+    if not ta or not tb: return False
+    comum = len(ta & tb)
+    if comum / len(ta | tb) >= 0.6: return comum >= 3
+    return comum >= 3 and comum / min(len(ta), len(tb)) >= 0.5 and len(xa & xb) / len(xa | xb) >= 0.33
 
 def env(n): return os.environ.get(n, "").strip()
 
@@ -158,6 +198,16 @@ def main():
                 vistas[i["link"]] = agora.isoformat(); continue
             achados.add(i["link"]); novas.append({**i, "site": nome})
     novas.sort(key=lambda i: i["data"])
+    limite = (agora - timedelta(days=DIAS_REPETIDA)).isoformat()
+    recentes = est["recentes"] = [x for x in est.get("recentes", []) if x["d"] > limite]
+    unicas, base = [], list(recentes)
+    for i in novas:
+        i["ass"] = assinatura(i)
+        if any(repetida(i["ass"], b) for b in base):
+            print("Repetida, não enviada:", i["site"], "|", i["titulo"])
+            vistas[i["link"]] = agora.isoformat(); continue
+        base.append(i["ass"]); unicas.append(i)
+    novas = unicas
     erro, limitado = False, bool(env("WHAPI_TOKEN"))
     hoje = agora.astimezone(BRASILIA).date().isoformat()
     uso = est.get("uso", {})
@@ -167,7 +217,9 @@ def main():
     def mandar(txt, grupo):
         uso["total"] += 1
         if not enviar(txt): return False
-        for i in grupo: vistas[i["link"]] = agora.isoformat()
+        for i in grupo:
+            vistas[i["link"]] = agora.isoformat()
+            recentes.append({**i["ass"], "d": agora.isoformat()})
         time.sleep(float(env("PAUSA") or 5))
         return True
 
