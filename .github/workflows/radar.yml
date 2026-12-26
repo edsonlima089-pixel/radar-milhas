@@ -12,10 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Buscar e enviar
         run: python3 robo.py
         env:
+          WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
           GREEN_URL: ${{ secrets.GREEN_URL }}
           GREEN_ID: ${{ secrets.GREEN_ID }}
           GREEN_TOKEN: ${{ secrets.GREEN_TOKEN }}
