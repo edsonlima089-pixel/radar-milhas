@@ -105,7 +105,9 @@
 "https://pontospravoar.com/como-ir-de-foz-do-iguacu-a-puerto-iguazu/": "2026-12-27T18:46:30.785825+00:00",
 "https://passageirodeprimeira.com/aeroporto-de-porto-seguro-inaugura-novo-espaco-de-espera-com-capacidade-para-350-passageiros/": "2026-12-27T18:46:30.785825+00:00",
 "https://pontospravoar.com/trem-orlando-nova-york/": "2026-12-27T19:26:12.077226+00:00",
-"https://pontospravoar.com/como-abrir-conta-arq-cartao-sem-taxas/": "2026-12-27T20:07:30.165993+00:00"
+"https://pontospravoar.com/como-abrir-conta-arq-cartao-sem-taxas/": "2026-12-27T20:07:30.165993+00:00",
+"https://passageirodeprimeira.com/delta-restringe-acesso-de-clientes-elite-a-salas-vip-da-air-france-e-klm-na-europa/": "2026-12-27T20:56:07.715329+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/exclusivo-safra-lancara-visa-infinite-private-com-anuidade-de-18-mil/": "2026-12-27T20:56:07.715329+00:00"
 },
 "falhas": {},
 "sites": [
@@ -118,8 +120,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-27",
-"separadas": 15,
-"total": 18
+"separadas": 17,
+"total": 20
 },
 "recentes": [
 {
@@ -1339,6 +1341,120 @@
 "n": [],
 "nx": [],
 "d": "2026-12-27T20:07:30.165993+00:00"
+},
+{
+"t": [
+"acesso",
+"air",
+"client",
+"delta",
+"elite",
+"europa",
+"france",
+"klm",
+"restri",
+"salas",
+"vip"
+],
+"x": [
+"acesso",
+"air",
+"anunci",
+"benefi",
+"client",
+"condic",
+"conexo",
+"delta",
+"diamon",
+"dispon",
+"elegiv",
+"elite",
+"espaco",
+"estao",
+"europa",
+"france",
+"gold",
+"intern",
+"klm",
+"lines",
+"mas",
+"medall",
+"mudanc",
+"oficia",
+"operad",
+"pagina",
+"paises",
+"partir",
+"passag",
+"platin",
+"podera",
+"progra",
+"regras",
+"restri",
+"salas",
+"scheng",
+"sera",
+"skymil",
+"skytea",
+"status",
+"trecho",
+"utiliz",
+"vip",
+"voos"
+],
+"nomes": [
+"air",
+"delta",
+"europa",
+"france",
+"klm",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-27T20:56:07.715329+00:00"
+},
+{
+"t": [
+"anuida",
+"exclus",
+"infini",
+"lancar",
+"mil",
+"privat",
+"safra",
+"visa"
+],
+"x": [
+"anuida",
+"banco",
+"client",
+"exclus",
+"infini",
+"invest",
+"isenca",
+"lancar",
+"mil",
+"milhoe",
+"partir",
+"privat",
+"safra",
+"visa"
+],
+"nomes": [
+"infini",
+"privat",
+"safra",
+"visa"
+],
+"n": [
+"18000"
+],
+"nx": [
+"18000",
+"30"
+],
+"d": "2026-12-27T20:56:07.715329+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-27T18:46:30.785825+00:00"
