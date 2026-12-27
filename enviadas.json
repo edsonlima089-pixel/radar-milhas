@@ -100,7 +100,10 @@
 "https://pontospravoar.com/aproveite-ate-17-milhas-real-gasto-shopping-smiles/": "2026-12-27T15:18:52.747618+00:00",
 "https://www.cartoesmilhaseviagens.com.br/geral/destaque-do-ano-2026-santander-rewards/": "2026-12-27T15:18:52.747618+00:00",
 "https://www.cartoesmilhaseviagens.com.br/geral/vexame-do-ano-2026-gru-airport/": "2026-12-27T15:18:52.747618+00:00",
-"https://pontospravoar.com/viaje-usando-milhas-conheca-grupo-alerta-emissoes-ppv/": "2026-12-27T16:40:42.277522+00:00"
+"https://pontospravoar.com/viaje-usando-milhas-conheca-grupo-alerta-emissoes-ppv/": "2026-12-27T16:40:42.277522+00:00",
+"https://pontospravoar.com/viaje-protegido-assist-card-oferece-ate-60-porcento-off-pontos-livelo-seguro-viagem/": "2026-12-27T18:46:30.785825+00:00",
+"https://pontospravoar.com/como-ir-de-foz-do-iguacu-a-puerto-iguazu/": "2026-12-27T18:46:30.785825+00:00",
+"https://passageirodeprimeira.com/aeroporto-de-porto-seguro-inaugura-novo-espaco-de-espera-com-capacidade-para-350-passageiros/": "2026-12-27T18:46:30.785825+00:00"
 },
 "falhas": {},
 "sites": [
@@ -113,8 +116,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-27",
-"separadas": 12,
-"total": 14
+"separadas": 13,
+"total": 16
 },
 "recentes": [
 {
@@ -1038,7 +1041,188 @@
 "400"
 ],
 "d": "2026-12-27T16:40:42.277522+00:00"
+},
+{
+"t": [
+"assist",
+"card",
+"livelo",
+"oferec",
+"off",
+"pontos",
+"proteg",
+"seguro",
+"viagem",
+"viaje"
+],
+"x": [
+"acumul",
+"assist",
+"card",
+"contra",
+"descon",
+"detalh",
+"econom",
+"ganhar",
+"livelo",
+"meio",
+"oferec",
+"oferta",
+"off",
+"parcer",
+"partic",
+"planos",
+"pontos",
+"possib",
+"pra",
+"progra",
+"proteg",
+"realiz",
+"seguro",
+"seleci",
+"tal",
+"viagem",
+"viaje",
+"voar"
+],
+"nomes": [
+"assist",
+"card",
+"livelo",
+"off"
+],
+"n": [
+"60"
+],
+"nx": [
+"60"
+],
+"d": "2026-12-27T18:46:30.785825+00:00"
+},
+{
+"t": [
+"atrave",
+"foz",
+"fronte",
+"iguacu",
+"iguazu",
+"ir",
+"puerto"
+],
+"x": [
+"argent",
+"atenca",
+"atrave",
+"carro",
+"cerca",
+"cidade",
+"conhec",
+"docume",
+"dois",
+"duas",
+"entrar",
+"exige",
+"foz",
+"fronte",
+"iguacu",
+"iguazu",
+"imigra",
+"inclue",
+"ir",
+"mas",
+"mesma",
+"onibus",
+"opcoes",
+"ou",
+"paises",
+"permit",
+"proced",
+"puerto",
+"quem",
+"quer",
+"quilom",
+"saber",
+"separa",
+"taxi",
+"transf",
+"traves",
+"viagem"
+],
+"nomes": [
+"foz",
+"iguacu",
+"iguazu",
+"puerto"
+],
+"n": [],
+"nx": [
+"13"
+],
+"d": "2026-12-27T18:46:30.785825+00:00"
+},
+{
+"t": [
+"aeropo",
+"capaci",
+"espaco",
+"espera",
+"inaugu",
+"passag",
+"porto",
+"seguro"
+],
+"x": [
+"aeropo",
+"alta",
+"ambien",
+"amplia",
+"capaci",
+"climat",
+"comodi",
+"confor",
+"conjun",
+"dezemb",
+"durant",
+"espaco",
+"espera",
+"faz",
+"feira",
+"fevere",
+"fi",
+"funcio",
+"gratui",
+"inaugu",
+"inform",
+"infrae",
+"intern",
+"interv",
+"melhor",
+"modern",
+"oferec",
+"parte",
+"passag",
+"porto",
+"segund",
+"seguro",
+"telas",
+"tempor",
+"visam",
+"voos",
+"wi"
+],
+"nomes": [
+"porto",
+"seguro"
+],
+"n": [
+"350"
+],
+"nx": [
+"21",
+"350"
+],
+"d": "2026-12-27T18:46:30.785825+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-27T15:18:52.747618+00:00"
+"ultimo_grupo": "2026-12-27T18:46:30.785825+00:00"
 }
