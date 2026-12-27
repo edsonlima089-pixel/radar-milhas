@@ -85,7 +85,9 @@
 "https://pontospravoar.com/interior-sao-paulo-hoteis-piscina-diarias-199-reais/": "2026-12-26T21:18:27.843991+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/orlando-ganha-novo-restaurante-para-comer-de-graca-no-aeroporto/": "2026-12-26T21:56:00.177984+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/w-premium-amplia-salas-vip-nos-aeroportos-de-recife-e-cuiaba/": "2026-12-27T01:40:55.757383+00:00",
-"https://www.cartoesmilhaseviagens.com.br/hoteis/retrospectiva-2026-os-18-melhores-hoteis-em-que-me-hospedei/": "2026-12-27T10:39:58.244609+00:00"
+"https://www.cartoesmilhaseviagens.com.br/hoteis/retrospectiva-2026-os-18-melhores-hoteis-em-que-me-hospedei/": "2026-12-27T10:39:58.244609+00:00",
+"https://www.melhorescartoes.com.br/resumo-promocoes-27dez26.html": "2026-12-27T11:26:43.440403+00:00",
+"https://pontospravoar.com/bradesco-horizon-visa-infinite/": "2026-12-27T11:26:43.440403+00:00"
 },
 "falhas": {},
 "sites": [
@@ -98,8 +100,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-27",
-"separadas": 1,
-"total": 1
+"separadas": 3,
+"total": 3
 },
 "recentes": [
 {
@@ -306,6 +308,124 @@
 "18"
 ],
 "d": "2026-12-27T10:39:58.244609+00:00"
+},
+{
+"t": [
+"aprove",
+"cartoe",
+"descon",
+"milhas",
+"natal",
+"otimas",
+"promoc",
+"ressac"
+],
+"x": [
+"abrir",
+"ano",
+"aprove",
+"assina",
+"boas",
+"cartoe",
+"clube",
+"confer",
+"conta",
+"desace",
+"descon",
+"estamo",
+"estao",
+"festa",
+"global",
+"mas",
+"milhas",
+"mundo",
+"natal",
+"oferta",
+"oportu",
+"otimas",
+"outra",
+"passou",
+"promoc",
+"ressac",
+"ritmo",
+"roland",
+"rumo",
+"tempo",
+"tranqu",
+"vantag"
+],
+"nomes": [
+"natal"
+],
+"n": [
+"9"
+],
+"nx": [
+"9"
+],
+"d": "2026-12-27T11:26:43.440403+00:00"
+},
+{
+"t": [
+"brades",
+"contas",
+"fizemo",
+"horizo",
+"infini",
+"pena",
+"vale",
+"visa"
+],
+"x": [
+"acesso",
+"acumul",
+"anuida",
+"benefi",
+"bonvoy",
+"brades",
+"cartao",
+"compen",
+"conqui",
+"contas",
+"dois",
+"essas",
+"estao",
+"fideli",
+"fizemo",
+"horizo",
+"ilimit",
+"infini",
+"marrio",
+"mas",
+"mileag",
+"milhas",
+"pena",
+"pontos",
+"possib",
+"progra",
+"quando",
+"salas",
+"sera",
+"simult",
+"status",
+"united",
+"vale",
+"vantag",
+"vip",
+"visa"
+],
+"nomes": [
+"brades",
+"fizemo",
+"horizo",
+"infini",
+"visa"
+],
+"n": [],
+"nx": [
+"1500"
+],
+"d": "2026-12-27T11:26:43.440403+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-26T21:56:00.177984+00:00"
