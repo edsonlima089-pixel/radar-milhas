@@ -83,7 +83,8 @@
 "https://pontospravoar.com/feriados-2027-como-viajar-com-pontos-esfera/": "2026-12-26T20:07:52.701349+00:00",
 "https://passageirodeprimeira.com/british-airways-e-china-southern-ampliam-parceria-com-beneficios-reciprocos-em-salas-vip-e-pontos-qualificaveis/": "2026-12-26T21:18:27.843991+00:00",
 "https://pontospravoar.com/interior-sao-paulo-hoteis-piscina-diarias-199-reais/": "2026-12-26T21:18:27.843991+00:00",
-"https://www.cartoesmilhaseviagens.com.br/salas-vip/orlando-ganha-novo-restaurante-para-comer-de-graca-no-aeroporto/": "2026-12-26T21:56:00.177984+00:00"
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/orlando-ganha-novo-restaurante-para-comer-de-graca-no-aeroporto/": "2026-12-26T21:56:00.177984+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/w-premium-amplia-salas-vip-nos-aeroportos-de-recife-e-cuiaba/": "2026-12-27T01:40:55.757383+00:00"
 },
 "falhas": {},
 "sites": [
@@ -96,8 +97,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-26",
-"separadas": 3,
-"total": 4
+"separadas": 4,
+"total": 5
 },
 "recentes": [
 {
@@ -231,6 +232,44 @@
 "n": [],
 "nx": [],
 "d": "2026-12-26T21:56:00.177984+00:00"
+},
+{
+"t": [
+"aeropo",
+"amplia",
+"cuiaba",
+"premiu",
+"recife",
+"salas",
+"vip"
+],
+"x": [
+"aeropo",
+"amplia",
+"cuiaba",
+"devido",
+"duas",
+"era",
+"especi",
+"foram",
+"modern",
+"mudanc",
+"necess",
+"premiu",
+"recife",
+"salas",
+"superl",
+"vip"
+],
+"nomes": [
+"cuiaba",
+"premiu",
+"recife",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-27T01:40:55.757383+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-26T21:56:00.177984+00:00"
