@@ -91,7 +91,8 @@
 "https://passageirodeprimeira.com/salas-vip-desembarque/": "2026-12-27T12:10:39.415401+00:00",
 "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas/": "2026-12-27T12:10:39.415401+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/dragonpass-30-restaurantes-para-comer-de-graca-nos-eua-e-no-canada/": "2026-12-27T12:10:39.415401+00:00",
-"https://www.cartoesmilhaseviagens.com.br/viagens/10-coisas-que-achei-diferentes-no-disney-adventure-o-maior-navio-da-disney-cruise-line/": "2026-12-27T12:10:39.415401+00:00"
+"https://www.cartoesmilhaseviagens.com.br/viagens/10-coisas-que-achei-diferentes-no-disney-adventure-o-maior-navio-da-disney-cruise-line/": "2026-12-27T12:10:39.415401+00:00",
+"https://pontospravoar.com/praticidade-viagem-hoteis-perto-aeroportos-231-reais/": "2026-12-27T13:17:09.590768+00:00"
 },
 "falhas": {},
 "sites": [
@@ -104,8 +105,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-27",
-"separadas": 5,
-"total": 6
+"separadas": 6,
+"total": 7
 },
 "recentes": [
 {
@@ -612,6 +613,53 @@
 "10"
 ],
 "d": "2026-12-27T12:10:39.415401+00:00"
+},
+{
+"t": [
+"aeropo",
+"hoteis",
+"partir",
+"perto",
+"pratic",
+"viagem"
+],
+"x": [
+"abaixo",
+"accor",
+"acomod",
+"aeropo",
+"bastan",
+"brasil",
+"combin",
+"encont",
+"facili",
+"hosped",
+"hoteis",
+"logo",
+"nisso",
+"nossa",
+"opcoes",
+"organi",
+"partir",
+"pensan",
+"perto",
+"planos",
+"pratic",
+"proxim",
+"rede",
+"seleci",
+"sugest",
+"tarifa",
+"viagem"
+],
+"nomes": [],
+"n": [
+"231"
+],
+"nx": [
+"231"
+],
+"d": "2026-12-27T13:17:09.590768+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-27T12:10:39.415401+00:00"
