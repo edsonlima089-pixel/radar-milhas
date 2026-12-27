@@ -103,7 +103,8 @@
 "https://pontospravoar.com/viaje-usando-milhas-conheca-grupo-alerta-emissoes-ppv/": "2026-12-27T16:40:42.277522+00:00",
 "https://pontospravoar.com/viaje-protegido-assist-card-oferece-ate-60-porcento-off-pontos-livelo-seguro-viagem/": "2026-12-27T18:46:30.785825+00:00",
 "https://pontospravoar.com/como-ir-de-foz-do-iguacu-a-puerto-iguazu/": "2026-12-27T18:46:30.785825+00:00",
-"https://passageirodeprimeira.com/aeroporto-de-porto-seguro-inaugura-novo-espaco-de-espera-com-capacidade-para-350-passageiros/": "2026-12-27T18:46:30.785825+00:00"
+"https://passageirodeprimeira.com/aeroporto-de-porto-seguro-inaugura-novo-espaco-de-espera-com-capacidade-para-350-passageiros/": "2026-12-27T18:46:30.785825+00:00",
+"https://pontospravoar.com/trem-orlando-nova-york/": "2026-12-27T19:26:12.077226+00:00"
 },
 "falhas": {},
 "sites": [
@@ -116,8 +117,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-27",
-"separadas": 13,
-"total": 16
+"separadas": 14,
+"total": 17
 },
 "recentes": [
 {
@@ -1222,6 +1223,59 @@
 "350"
 ],
 "d": "2026-12-27T18:46:30.785825+00:00"
+},
+{
+"t": [
+"diario",
+"dois",
+"marco",
+"orland",
+"partir",
+"tera",
+"trens",
+"york"
+],
+"x": [
+"aviao",
+"combin",
+"diaria",
+"diario",
+"dois",
+"duas",
+"estado",
+"horas",
+"marco",
+"mas",
+"mesma",
+"opcoes",
+"orland",
+"partir",
+"pelos",
+"pena",
+"preten",
+"quase",
+"quem",
+"sera",
+"silver",
+"star",
+"tera",
+"trem",
+"trens",
+"trocar",
+"vale",
+"viagem",
+"viajar",
+"volta",
+"york"
+],
+"nomes": [
+"york"
+],
+"n": [],
+"nx": [
+"24"
+],
+"d": "2026-12-27T19:26:12.077226+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-27T18:46:30.785825+00:00"
