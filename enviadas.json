@@ -92,7 +92,10 @@
 "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas/": "2026-12-27T12:10:39.415401+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/dragonpass-30-restaurantes-para-comer-de-graca-nos-eua-e-no-canada/": "2026-12-27T12:10:39.415401+00:00",
 "https://www.cartoesmilhaseviagens.com.br/viagens/10-coisas-que-achei-diferentes-no-disney-adventure-o-maior-navio-da-disney-cruise-line/": "2026-12-27T12:10:39.415401+00:00",
-"https://pontospravoar.com/praticidade-viagem-hoteis-perto-aeroportos-231-reais/": "2026-12-27T13:17:09.590768+00:00"
+"https://pontospravoar.com/praticidade-viagem-hoteis-perto-aeroportos-231-reais/": "2026-12-27T13:17:09.590768+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/latam-lounge-restringe-acesso-de-clientes-dragonpass-em-miami/": "2026-12-27T14:00:31.075309+00:00",
+"https://passageirodeprimeira.com/turkish-airlines-oferece-30-de-desconto-em-resgates-com-milhas-para-mais-de-100-destinos/": "2026-12-27T14:00:31.075309+00:00",
+"https://www.melhorescartoes.com.br/cartao-xp-legacy-vale-pena.html": "2026-12-27T14:00:31.075309+00:00"
 },
 "falhas": {},
 "sites": [
@@ -105,8 +108,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-27",
-"separadas": 6,
-"total": 7
+"separadas": 9,
+"total": 10
 },
 "recentes": [
 {
@@ -660,6 +663,137 @@
 "231"
 ],
 "d": "2026-12-27T13:17:09.590768+00:00"
+},
+{
+"t": [
+"acesso",
+"client",
+"dragon",
+"latam",
+"lounge",
+"miami",
+"restri"
+],
+"x": [
+"acesso",
+"assim",
+"client",
+"dragon",
+"guarul",
+"horari",
+"latam",
+"lounge",
+"maior",
+"miami",
+"movime",
+"restri",
+"sala",
+"vip"
+],
+"nomes": [
+"dragon",
+"latam",
+"lounge",
+"miami"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-27T14:00:31.075309+00:00"
+},
+{
+"t": [
+"airlin",
+"descon",
+"destin",
+"milhas",
+"oferec",
+"resgat",
+"turkis"
+],
+"x": [
+"abril",
+"airlin",
+"bilhet",
+"cidade",
+"classe",
+"descon",
+"destin",
+"dezemb",
+"econom",
+"emitid",
+"explor",
+"frankf",
+"housto",
+"imperd",
+"milhas",
+"oferec",
+"oferta",
+"passag",
+"promoc",
+"resgat",
+"sydney",
+"turkis",
+"valida",
+"viagen"
+],
+"nomes": [
+"airlin"
+],
+"n": [
+"100",
+"30"
+],
+"nx": [
+"100",
+"14",
+"28",
+"30"
+],
+"d": "2026-12-27T14:00:31.075309+00:00"
+},
+{
+"t": [
+"anuida",
+"benefi",
+"cartao",
+"legacy",
+"pena",
+"quem",
+"realme",
+"vale",
+"xp"
+],
+"x": [
+"anuida",
+"benefi",
+"cartao",
+"conhec",
+"ilimit",
+"infini",
+"invest",
+"isenta",
+"legacy",
+"ou",
+"pena",
+"pontos",
+"quem",
+"realme",
+"regra",
+"salas",
+"vale",
+"vip",
+"visa",
+"xp"
+],
+"nomes": [
+"legacy",
+"xp"
+],
+"n": [],
+"nx": [
+"4200"
+],
+"d": "2026-12-27T14:00:31.075309+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-27T12:10:39.415401+00:00"
