@@ -130,7 +130,13 @@
 "https://www.cartoesmilhaseviagens.com.br/promocoes/smiles-oferece-ate-80-de-bonus-nas-transferencias-9/": "2026-12-28T13:44:45.268499+00:00",
 "https://www.melhorescartoes.com.br/creditos-uber-cashback-dez26.html": "2026-12-28T13:44:45.268499+00:00",
 "https://www.melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html": "2026-12-28T13:44:45.268499+00:00",
-"https://passageirodeprimeira.com/comece-2027-com-20-off-nos-alertas-do-pp/": "2026-12-28T13:44:45.268499+00:00"
+"https://passageirodeprimeira.com/comece-2027-com-20-off-nos-alertas-do-pp/": "2026-12-28T13:44:45.268499+00:00",
+"https://www.melhorescartoes.com.br/creditos-uber-cashback-28dez26.html": "2026-12-28T14:38:51.878702+00:00",
+"https://passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/": "2026-12-28T14:38:51.878702+00:00",
+"https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/": "2026-12-28T14:38:51.878702+00:00",
+"https://www.cartoesmilhaseviagens.com.br/milhas/iberia-club-e-finnair-plus-permitem-transferencias-diretas-de-avios/": "2026-12-28T14:38:51.878702+00:00",
+"https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26": "2026-12-28T14:38:51.878702+00:00",
+"https://www.cartoesmilhaseviagens.com.br/promocoes/ganhe-15-de-desconto-na-compra-de-creditos-da-uber/": "2026-12-28T14:38:51.878702+00:00"
 },
 "falhas": {},
 "sites": [
@@ -143,8 +149,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-28",
-"separadas": 18,
-"total": 20
+"separadas": 23,
+"total": 25
 },
 "recentes": [
 {
@@ -2527,6 +2533,226 @@
 "20"
 ],
 "d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"datas",
+"mil",
+"milhas",
+"partir",
+"smiles",
+"taxas",
+"voe",
+"york"
+],
+"x": [
+"airlin",
+"americ",
+"bilhet",
+"datas",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"gru",
+"ida",
+"jfk",
+"mil",
+"milhas",
+"operad",
+"partir",
+"paulo",
+"pela",
+"smiles",
+"taxas",
+"trecho",
+"voe",
+"volta",
+"voos",
+"york"
+],
+"nomes": [
+"smiles",
+"voe",
+"york"
+],
+"n": [
+"63000"
+],
+"nx": [
+"63000",
+"63500"
+],
+"d": "2026-12-28T14:38:51.878702+00:00"
+},
+{
+"t": [
+"ano",
+"bonus",
+"chance",
+"oferec",
+"parcei",
+"smiles",
+"transf"
+],
+"x": [
+"amanha",
+"ano",
+"boa",
+"bonus",
+"campan",
+"chance",
+"dezemb",
+"dispon",
+"esfera",
+"exceto",
+"fica",
+"lancou",
+"milhas",
+"oferec",
+"parcei",
+"planej",
+"pontos",
+"progra",
+"promoc",
+"quem",
+"saldo",
+"smiles",
+"todos",
+"transf",
+"turbin",
+"viagen"
+],
+"nomes": [
+"smiles"
+],
+"n": [
+"80"
+],
+"nx": [
+"29",
+"80"
+],
+"d": "2026-12-28T14:38:51.878702+00:00"
+},
+{
+"t": [
+"avios",
+"club",
+"direta",
+"finnai",
+"iberia",
+"permit",
+"plus",
+"transf"
+],
+"x": [
+"acumul",
+"avios",
+"benefi",
+"brasil",
+"club",
+"direta",
+"esfera",
+"finnai",
+"iberia",
+"integr",
+"movime",
+"permit",
+"plus",
+"pontos",
+"transf"
+],
+"nomes": [
+"avios",
+"club",
+"finnai",
+"iberia",
+"plus"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T14:38:51.878702+00:00"
+},
+{
+"t": [
+"bonus",
+"dinhei",
+"envian",
+"livelo",
+"milhei",
+"partir",
+"pontos",
+"smiles"
+],
+"x": [
+"amanha",
+"aqui",
+"bonus",
+"cartao",
+"comeco",
+"credit",
+"dezemb",
+"dinhei",
+"envian",
+"inclus",
+"livelo",
+"milhei",
+"oferec",
+"partir",
+"pontos",
+"progra",
+"promoc",
+"semana",
+"smiles",
+"transf",
+"valida"
+],
+"nomes": [
+"livelo",
+"smiles"
+],
+"n": [
+"1524"
+],
+"nx": [
+"1524",
+"29",
+"80"
+],
+"d": "2026-12-28T14:38:51.878702+00:00"
+},
+{
+"t": [
+"compra",
+"credit",
+"descon",
+"ganhe",
+"uber"
+],
+"x": [
+"compra",
+"credit",
+"descon",
+"ganhe",
+"limita",
+"nubank",
+"oferec",
+"oferta",
+"tempo",
+"uber",
+"valida"
+],
+"nomes": [
+"uber"
+],
+"n": [
+"15"
+],
+"nx": [
+"15"
+],
+"d": "2026-12-28T14:38:51.878702+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-28T13:44:45.268499+00:00"
