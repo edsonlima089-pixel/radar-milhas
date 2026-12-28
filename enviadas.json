@@ -109,7 +109,8 @@
 "https://passageirodeprimeira.com/delta-restringe-acesso-de-clientes-elite-a-salas-vip-da-air-france-e-klm-na-europa/": "2026-12-27T20:56:07.715329+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/exclusivo-safra-lancara-visa-infinite-private-com-anuidade-de-18-mil/": "2026-12-27T20:56:07.715329+00:00",
 "https://passageirodeprimeira.com/lufthansa-inicia-implementacao-do-wi-fi-starlink-em-aeronaves-de-longa-distancia/": "2026-12-27T22:19:31.875643+00:00",
-"https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/": "2026-12-27T22:19:31.875643+00:00"
+"https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/": "2026-12-27T22:19:31.875643+00:00",
+"https://www.cartoesmilhaseviagens.com.br/viagens/guia-disney-adventure-gabriel-dias/": "2026-12-28T01:43:44.737199+00:00"
 },
 "falhas": {},
 "sites": [
@@ -123,7 +124,7 @@
 "uso": {
 "dia": "2026-12-27",
 "separadas": 17,
-"total": 21
+"total": 22
 },
 "recentes": [
 {
@@ -1561,7 +1562,42 @@
 "4"
 ],
 "d": "2026-12-27T22:19:31.875643+00:00"
+},
+{
+"t": [
+"advent",
+"disney",
+"gabrie",
+"guia"
+],
+"x": [
+"advent",
+"atraco",
+"cabine",
+"cruzei",
+"disney",
+"experi",
+"gabrie",
+"gastro",
+"guia",
+"inform",
+"minhas",
+"planej",
+"reuni",
+"review",
+"saindo",
+"singap",
+"todas"
+],
+"nomes": [
+"advent",
+"disney",
+"gabrie"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T01:43:44.737199+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-27T22:19:31.875643+00:00"
+"ultimo_grupo": "2026-12-28T01:43:44.737199+00:00"
 }
