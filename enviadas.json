@@ -117,7 +117,13 @@
 "https://passageirodeprimeira.com/quais-salas-vip-existem-no-terminal-2-de-guarulhos/": "2026-12-28T11:33:50.125730+00:00",
 "https://pontospravoar.com/bilhete-cortesia-smiles-validade-dezembro/": "2026-12-28T11:33:50.125730+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/plaza-premium-lounge-vai-dobrar-de-tamanho-em-guarulhos/": "2026-12-28T11:33:50.125730+00:00",
-"https://www.melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html": "2026-12-28T11:33:50.125730+00:00"
+"https://www.melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html": "2026-12-28T11:33:50.125730+00:00",
+"https://passageirodeprimeira.com/ano-novo-pontos-novos-estrategias-para-acumular-esfera-2027/": "2026-12-28T12:28:45.024522+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/retrospectiva-2026-todas-as-mudancas-nos-cartoes-de-credito-porto-bank/": "2026-12-28T12:28:45.024522+00:00",
+"https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26": "2026-12-28T12:28:45.024522+00:00",
+"https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r-120-de-desconto-em-compras/": "2026-12-28T12:28:45.024522+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/rumor-bradesco-santander-e-porto-bank-podem-lancar-o-world-legend-mastercard/": "2026-12-28T12:28:45.024522+00:00",
+"https://pontospravoar.com/hoteis-sao-paulo-piscina-aproveite-diarias-287-reais/": "2026-12-28T12:28:45.024522+00:00"
 },
 "falhas": {},
 "sites": [
@@ -130,8 +136,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-28",
-"separadas": 6,
-"total": 7
+"separadas": 12,
+"total": 13
 },
 "recentes": [
 {
@@ -1916,6 +1922,250 @@
 "31"
 ],
 "d": "2026-12-28T11:33:50.125730+00:00"
+},
+{
+"t": [
+"acumul",
+"ano",
+"esfera",
+"estrat",
+"pontos"
+],
+"x": [
+"acumul",
+"alguma",
+"ano",
+"aument",
+"esfera",
+"estrat",
+"experi",
+"habito",
+"inclui",
+"los",
+"metas",
+"mudanc",
+"pontos",
+"possiv",
+"produt",
+"saldo",
+"tal",
+"troca",
+"viagen"
+],
+"nomes": [
+"esfera"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T12:28:45.024522+00:00"
+},
+{
+"t": [
+"bank",
+"cartoe",
+"credit",
+"mudanc",
+"porto",
+"retros",
+"todas"
+],
+"x": [
+"acesso",
+"anuida",
+"aument",
+"bank",
+"cartoe",
+"credit",
+"exigen",
+"expira",
+"fim",
+"gastos",
+"mudanc",
+"mudou",
+"nao",
+"pontos",
+"porto",
+"previs",
+"reduca",
+"retros",
+"salas",
+"todas",
+"vip"
+],
+"nomes": [
+"bank",
+"porto"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T12:28:45.024522+00:00"
+},
+{
+"t": [
+"latam",
+"milhas",
+"partir",
+"pass",
+"promoc",
+"trecho",
+"voos"
+],
+"x": [
+"aeropo",
+"apenas",
+"floria",
+"latam",
+"mas",
+"menor",
+"milhas",
+"muitas",
+"partir",
+"pass",
+"paulo",
+"pena",
+"pesqui",
+"promoc",
+"rotas",
+"taxas",
+"trecho",
+"vale",
+"valor",
+"viajar",
+"voos"
+],
+"nomes": [
+"latam",
+"pass"
+],
+"n": [
+"3384"
+],
+"nx": [
+"3384"
+],
+"d": "2026-12-28T12:28:45.024522+00:00"
+},
+{
+"t": [
+"compra",
+"cupom",
+"descon",
+"livre",
+"mercad",
+"oferec"
+],
+"x": [
+"bom",
+"compra",
+"cupom",
+"cupons",
+"descon",
+"esgota",
+"libero",
+"livre",
+"mercad",
+"muito",
+"oferec",
+"oferta",
+"valido"
+],
+"nomes": [
+"livre"
+],
+"n": [
+"120"
+],
+"nx": [
+"120"
+],
+"d": "2026-12-28T12:28:45.024522+00:00"
+},
+{
+"t": [
+"bank",
+"brades",
+"lancar",
+"legend",
+"master",
+"podem",
+"porto",
+"rumor",
+"santan",
+"world"
+],
+"x": [
+"aposta",
+"bank",
+"brades",
+"entend",
+"lancar",
+"legend",
+"master",
+"minha",
+"motivo",
+"podem",
+"porto",
+"rumor",
+"santan",
+"tras",
+"world"
+],
+"nomes": [
+"bank",
+"brades",
+"legend",
+"master",
+"porto",
+"santan",
+"world"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T12:28:45.024522+00:00"
+},
+{
+"t": [
+"diaria",
+"hoteis",
+"partir",
+"paulo",
+"piscin"
+],
+"x": [
+"acomod",
+"altern",
+"capita",
+"combin",
+"compar",
+"diaria",
+"dispon",
+"escolh",
+"estes",
+"hosped",
+"hoteis",
+"melhor",
+"opcoes",
+"partir",
+"paulis",
+"paulo",
+"piscin",
+"planej",
+"precos",
+"procur",
+"reunim",
+"roteir",
+"viagem"
+],
+"nomes": [
+"paulo"
+],
+"n": [
+"287"
+],
+"nx": [
+"287"
+],
+"d": "2026-12-28T12:28:45.024522+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-28T10:39:11.337144+00:00"
