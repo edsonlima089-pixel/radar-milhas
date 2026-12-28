@@ -123,7 +123,14 @@
 "https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26": "2026-12-28T12:28:45.024522+00:00",
 "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r-120-de-desconto-em-compras/": "2026-12-28T12:28:45.024522+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/rumor-bradesco-santander-e-porto-bank-podem-lancar-o-world-legend-mastercard/": "2026-12-28T12:28:45.024522+00:00",
-"https://pontospravoar.com/hoteis-sao-paulo-piscina-aproveite-diarias-287-reais/": "2026-12-28T12:28:45.024522+00:00"
+"https://pontospravoar.com/hoteis-sao-paulo-piscina-aproveite-diarias-287-reais/": "2026-12-28T12:28:45.024522+00:00",
+"https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade/": "2026-12-28T13:44:45.268499+00:00",
+"https://passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468-2/": "2026-12-28T13:44:45.268499+00:00",
+"https://www.melhoresdestinos.com.br/milhas/promocao-nomad-azul-28dez26": "2026-12-28T13:44:45.268499+00:00",
+"https://www.cartoesmilhaseviagens.com.br/promocoes/smiles-oferece-ate-80-de-bonus-nas-transferencias-9/": "2026-12-28T13:44:45.268499+00:00",
+"https://www.melhorescartoes.com.br/creditos-uber-cashback-dez26.html": "2026-12-28T13:44:45.268499+00:00",
+"https://www.melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html": "2026-12-28T13:44:45.268499+00:00",
+"https://passageirodeprimeira.com/comece-2027-com-20-off-nos-alertas-do-pp/": "2026-12-28T13:44:45.268499+00:00"
 },
 "falhas": {},
 "sites": [
@@ -136,8 +143,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-28",
-"separadas": 12,
-"total": 13
+"separadas": 18,
+"total": 20
 },
 "recentes": [
 {
@@ -2166,7 +2173,361 @@
 "287"
 ],
 "d": "2026-12-28T12:28:45.024522+00:00"
+},
+{
+"t": [
+"alerta",
+"azul",
+"brasil",
+"fideli",
+"partir",
+"passag",
+"pelo",
+"pontos",
+"ppv",
+"viaje"
+],
+"x": [
+"alerta",
+"algum",
+"ano",
+"apenas",
+"azul",
+"boas",
+"brasil",
+"combin",
+"comeca",
+"destin",
+"dispon",
+"edicao",
+"feira",
+"fideli",
+"nacion",
+"oportu",
+"partir",
+"passag",
+"pelo",
+"planej",
+"planos",
+"pontos",
+"ppv",
+"primei",
+"proxim",
+"quem",
+"segund",
+"seleci",
+"taxas",
+"trecho",
+"viagen",
+"viaje"
+],
+"nomes": [
+"azul",
+"brasil",
+"fideli",
+"ppv",
+"viaje"
+],
+"n": [
+"4700"
+],
+"nx": [
+"4700"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"assina",
+"clube",
+"cpm",
+"livelo",
+"partir",
+"pontos",
+"premiu",
+"receba"
+],
+"x": [
+"amanha",
+"assina",
+"bom",
+"bonus",
+"clube",
+"clubep",
+"cpm",
+"cupom",
+"livelo",
+"longo",
+"meses",
+"muito",
+"oferec",
+"oferta",
+"partir",
+"pontos",
+"premiu",
+"promoc",
+"receba",
+"requer",
+"totali",
+"uso",
+"valida"
+],
+"nomes": [
+"clube",
+"cpm",
+"livelo",
+"premiu"
+],
+"n": [
+"2468",
+"380000"
+],
+"nx": [
+"100000",
+"12",
+"2468",
+"29",
+"380000"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"abrind",
+"apenas",
+"azul",
+"conta",
+"conver",
+"ganhe",
+"mil",
+"nomad",
+"ou",
+"pontos",
+"ultimo"
+],
+"x": [
+"abertu",
+"abrind",
+"abrir",
+"apenas",
+"aprove",
+"atrave",
+"azul",
+"basta",
+"cambio",
+"client",
+"codigo",
+"conta",
+"conver",
+"convid",
+"fazer",
+"ganhe",
+"link",
+"manute",
+"md18k",
+"mil",
+"nomad",
+"oferec",
+"oferta",
+"operac",
+"ou",
+"partic",
+"pelo",
+"pontos",
+"primei",
+"promoc",
+"super",
+"taxa",
+"ultimo",
+"utiliz"
+],
+"nomes": [
+"azul",
+"ganhe",
+"nomad"
+],
+"n": [
+"10",
+"18000",
+"500"
+],
+"nx": [
+"10",
+"18000",
+"500"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"bonus",
+"oferec",
+"smiles",
+"transf"
+],
+"x": [
+"bancos",
+"bonus",
+"esfera",
+"exceto",
+"oferec",
+"parcei",
+"partic",
+"pontos",
+"regras",
+"smiles",
+"todos",
+"transf"
+],
+"nomes": [
+"smiles"
+],
+"n": [
+"80"
+],
+"nx": [
+"80"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"corrid",
+"credit",
+"descon",
+"econom",
+"uber"
+],
+"x": [
+"aplica",
+"cards",
+"compra",
+"corrid",
+"credit",
+"descon",
+"detalh",
+"econom",
+"entao",
+"gift",
+"liga",
+"nessas",
+"nubank",
+"oferec",
+"oferta",
+"pelo",
+"picpay",
+"proxim",
+"quer",
+"uber"
+],
+"nomes": [
+"credit",
+"uber"
+],
+"n": [
+"15"
+],
+"nx": [
+"10",
+"15"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"bonus",
+"cartao",
+"credit",
+"oferec",
+"pontos",
+"smiles",
+"transf"
+],
+"x": [
+"amanha",
+"aprove",
+"bonifi",
+"bonus",
+"cadast",
+"cartao",
+"credit",
+"dezemb",
+"esfera",
+"exceto",
+"fazer",
+"funcio",
+"limita",
+"necess",
+"oferec",
+"oferta",
+"pagina",
+"pontos",
+"promoc",
+"smiles",
+"transf",
+"valida"
+],
+"nomes": [
+"smiles"
+],
+"n": [
+"80"
+],
+"nx": [
+"29",
+"300000",
+"80"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
+},
+{
+"t": [
+"alerta",
+"comece",
+"off",
+"pp"
+],
+"x": [
+"alerta",
+"anual",
+"bom",
+"comece",
+"cupom",
+"direit",
+"direto",
+"estao",
+"feira",
+"melhor",
+"milhas",
+"muito",
+"novasv",
+"off",
+"oportu",
+"passag",
+"pe",
+"plano",
+"pp",
+"recebe",
+"segund",
+"use",
+"viagem",
+"whatsa"
+],
+"nomes": [
+"alerta",
+"off",
+"pp"
+],
+"n": [
+"20"
+],
+"nx": [
+"01",
+"04",
+"20"
+],
+"d": "2026-12-28T13:44:45.268499+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-28T10:39:11.337144+00:00"
+"ultimo_grupo": "2026-12-28T13:44:45.268499+00:00"
 }
