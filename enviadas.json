@@ -110,7 +110,9 @@
 "https://www.cartoesmilhaseviagens.com.br/cartoes/exclusivo-safra-lancara-visa-infinite-private-com-anuidade-de-18-mil/": "2026-12-27T20:56:07.715329+00:00",
 "https://passageirodeprimeira.com/lufthansa-inicia-implementacao-do-wi-fi-starlink-em-aeronaves-de-longa-distancia/": "2026-12-27T22:19:31.875643+00:00",
 "https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/": "2026-12-27T22:19:31.875643+00:00",
-"https://www.cartoesmilhaseviagens.com.br/viagens/guia-disney-adventure-gabriel-dias/": "2026-12-28T01:43:44.737199+00:00"
+"https://www.cartoesmilhaseviagens.com.br/viagens/guia-disney-adventure-gabriel-dias/": "2026-12-28T01:43:44.737199+00:00",
+"https://www.cartoesmilhaseviagens.com.br/milhas/esfera-e-iberia-club-reducao-dos-bonus-nas-transferencias-ano-apos-ano/": "2026-12-28T10:39:11.337144+00:00",
+"https://www.cartoesmilhaseviagens.com.br/viagens/sentosa-express-como-funciona-o-monotrilho-de-singapura/": "2026-12-28T10:39:11.337144+00:00"
 },
 "falhas": {},
 "sites": [
@@ -123,8 +125,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-28",
-"separadas": 0,
-"total": 0
+"separadas": 1,
+"total": 2
 },
 "recentes": [
 {
@@ -1597,7 +1599,78 @@
 "n": [],
 "nx": [],
 "d": "2026-12-28T01:43:44.737199+00:00"
+},
+{
+"t": [
+"ano",
+"bonus",
+"club",
+"esfera",
+"iberia",
+"reduca",
+"transf"
+],
+"x": [
+"ano",
+"bonifi",
+"bonus",
+"campan",
+"club",
+"cmv",
+"esfera",
+"exclus",
+"freque",
+"iberia",
+"levant",
+"percen",
+"pontos",
+"reduca",
+"revela",
+"transf"
+],
+"nomes": [
+"club",
+"esfera",
+"iberia"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T10:39:11.337144+00:00"
+},
+{
+"t": [
+"expres",
+"funcio",
+"monotr",
+"sentos",
+"singap"
+],
+"x": [
+"atraco",
+"circul",
+"conhec",
+"custa",
+"estaco",
+"expres",
+"funcio",
+"gratui",
+"ilha",
+"monotr",
+"princi",
+"quanto",
+"quatro",
+"sentos",
+"singap",
+"transp"
+],
+"nomes": [
+"expres",
+"singap"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-28T10:39:11.337144+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-28T01:43:44.737199+00:00"
+"ultimo_grupo": "2026-12-28T10:39:11.337144+00:00"
 }
