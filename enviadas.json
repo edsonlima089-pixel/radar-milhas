@@ -137,7 +137,18 @@
 "https://www.cartoesmilhaseviagens.com.br/milhas/iberia-club-e-finnair-plus-permitem-transferencias-diretas-de-avios/": "2026-12-28T14:38:51.878702+00:00",
 "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26": "2026-12-28T14:38:51.878702+00:00",
 "https://www.cartoesmilhaseviagens.com.br/promocoes/ganhe-15-de-desconto-na-compra-de-creditos-da-uber/": "2026-12-28T14:38:51.878702+00:00",
-"https://passageirodeprimeira.com/receba-ate-17-milhas-por-real-gasto-em-diferentes-parceiros-do-shopping-smiles/": "2026-12-28T16:29:26.290998+00:00"
+"https://passageirodeprimeira.com/receba-ate-17-milhas-por-real-gasto-em-diferentes-parceiros-do-shopping-smiles/": "2026-12-28T16:29:26.290998+00:00",
+"https://passageirodeprimeira.com/hoteis-pelo-brasil-a-partir-r-435-noite-duas-pessoas-azul-viagens/": "2026-12-28T17:26:10.946336+00:00",
+"https://www.cartoesmilhaseviagens.com.br/milhas/iberia-club-reduz-em-ate-67-o-acumulo-de-pontos-elite-extras/": "2026-12-28T17:26:10.946336+00:00",
+"https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/": "2026-12-28T17:26:10.946336+00:00",
+"https://passageirodeprimeira.com/companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao/": "2026-12-28T17:26:10.946336+00:00",
+"https://www.melhorescartoes.com.br/picpay-inter-outback-20-cashback-dez26.html": "2026-12-28T17:26:10.946336+00:00",
+"https://pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass/": "2026-12-28T17:26:10.946336+00:00",
+"https://passageirodeprimeira.com/voe-para-bariloche-no-inverno-a-partir-de-11-mil-avios-taxas/": "2026-12-28T17:26:10.946336+00:00",
+"https://passageirodeprimeira.com/ultimos-dias-para-abrir-sua-conta-global-revolut-receber-5-000-pontos/": "2026-12-28T17:26:10.946336+00:00",
+"https://pontospravoar.com/taxa-entrada-mexico/": "2026-12-28T17:26:10.946336+00:00",
+"https://www.melhorescartoes.com.br/picpay-inter-cashback-15-dez26.html": "2026-12-28T17:26:10.946336+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/bomba-porto-bank-reduz-em-ate-80-os-acessos-as-salas-vip/": "2026-12-28T17:26:10.946336+00:00"
 },
 "falhas": {},
 "sites": [
@@ -151,7 +162,7 @@
 "uso": {
 "dia": "2026-12-28",
 "separadas": 23,
-"total": 25
+"total": 27
 },
 "recentes": [
 {
@@ -2754,7 +2765,568 @@
 "15"
 ],
 "d": "2026-12-28T14:38:51.878702+00:00"
+},
+{
+"t": [
+"azul",
+"brasil",
+"duas",
+"hoteis",
+"noite",
+"partir",
+"pelo",
+"pessoa",
+"viagen"
+],
+"x": [
+"azul",
+"brasil",
+"difere",
+"dispon",
+"duas",
+"estadi",
+"estao",
+"hosped",
+"hoteis",
+"noite",
+"oferta",
+"opcoes",
+"partir",
+"pelo",
+"pessoa",
+"reais",
+"sete",
+"site",
+"todas",
+"viagen"
+],
+"nomes": [
+"azul",
+"brasil",
+"viagen"
+],
+"n": [
+"435"
+],
+"nx": [
+"435",
+"43521"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"acumul",
+"club",
+"elite",
+"extras",
+"iberia",
+"pontos",
+"reduz"
+],
+"x": [
+"acumul",
+"cabine",
+"club",
+"combin",
+"elite",
+"extra",
+"extras",
+"fideli",
+"iberia",
+"pontos",
+"pontua",
+"progra",
+"qualif",
+"reduz",
+"reduze",
+"regras",
+"tarifa"
+],
+"nomes": [
+"club",
+"elite",
+"iberia",
+"pontos"
+],
+"n": [
+"67"
+],
+"nx": [
+"15",
+"18",
+"67"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"brades",
+"devolu",
+"dolar",
+"exteri",
+"gasto",
+"iof",
+"livelo",
+"oferec",
+"pontos"
+],
+"x": [
+"acumul",
+"alem",
+"brades",
+"campan",
+"cartao",
+"chegan",
+"compra",
+"depend",
+"devolu",
+"disso",
+"dolar",
+"exteri",
+"extras",
+"ferias",
+"gasto",
+"intern",
+"iof",
+"livelo",
+"oferec",
+"passar",
+"permit",
+"pontos",
+"pontua",
+"possib",
+"promoc",
+"recebe",
+"total",
+"valor",
+"volta"
+],
+"nomes": [
+"brades",
+"iof",
+"livelo"
+],
+"n": [
+"8"
+],
+"nx": [
+"3",
+"8"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"aereas",
+"cancel",
+"compan",
+"cuba",
+"regiao",
+"tensoe",
+"voos"
+],
+"x": [
+"aereas",
+"anunci",
+"cancel",
+"compan",
+"cuba",
+"feira",
+"intern",
+"meio",
+"mudanc",
+"nesta",
+"ou",
+"regiao",
+"rotas",
+"segund",
+"tensoe",
+"voos"
+],
+"nomes": [
+"cuba"
+],
+"n": [],
+"nx": [
+"28"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"cashba",
+"compra",
+"credit",
+"ganhe",
+"garant",
+"happy",
+"hour",
+"outbac"
+],
+"x": [
+"aprove",
+"banco",
+"bom",
+"cashba",
+"compra",
+"credit",
+"demore",
+"descon",
+"detalh",
+"entao",
+"estao",
+"ganhar",
+"ganhe",
+"garant",
+"happy",
+"hour",
+"inter",
+"limita",
+"moment",
+"nao",
+"oferec",
+"oferta",
+"outbac",
+"picpay",
+"possiv",
+"seguir",
+"tempo",
+"todos",
+"valem"
+],
+"nomes": [
+"ganhe",
+"hour",
+"outbac"
+],
+"n": [
+"20"
+],
+"nx": [
+"20"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"alerta",
+"latam",
+"milhas",
+"nacion",
+"partir",
+"pass",
+"passag",
+"ppv"
+],
+"x": [
+"acesse",
+"alerta",
+"aprove",
+"chegou",
+"comece",
+"encont",
+"estes",
+"feira",
+"garant",
+"latam",
+"melhor",
+"milhas",
+"nacion",
+"nossa",
+"oportu",
+"organi",
+"pagina",
+"partir",
+"pass",
+"passag",
+"passos",
+"pelo",
+"ppv",
+"proxim",
+"quem",
+"quer",
+"segund",
+"seleca",
+"siga",
+"taxas",
+"viagem"
+],
+"nomes": [
+"latam",
+"pass",
+"ppv"
+],
+"n": [
+"3803"
+],
+"nx": [
+"3803"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"avios",
+"barilo",
+"invern",
+"mil",
+"partir",
+"taxas",
+"voe"
+],
+"x": [
+"avios",
+"barilo",
+"bilhet",
+"brc",
+"club",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"gru",
+"ida",
+"invern",
+"latam",
+"mil",
+"operad",
+"partir",
+"paulo",
+"pela",
+"privil",
+"taxas",
+"trecho",
+"voe",
+"volta",
+"voos"
+],
+"nomes": [
+"avios",
+"barilo"
+],
+"n": [
+"11000"
+],
+"nx": [
+"11000"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"abrir",
+"conta",
+"global",
+"pontos",
+"recebe",
+"revolu",
+"ultimo"
+],
+"x": [
+"abrir",
+"acumul",
+"airway",
+"aplica",
+"aprove",
+"atrave",
+"cambio",
+"campan",
+"cartao",
+"club",
+"confor",
+"conta",
+"contra",
+"dentro",
+"desagi",
+"dezemb",
+"divers",
+"enviar",
+"esses",
+"gastos",
+"global",
+"iof",
+"limite",
+"link",
+"mensal",
+"nosso",
+"oferec",
+"oferta",
+"operac",
+"plano",
+"pontos",
+"privil",
+"progra",
+"qatar",
+"receba",
+"recebe",
+"revolu",
+"saldo",
+"spread",
+"tambem",
+"todas",
+"ultimo",
+"valida",
+"varia",
+"zero"
+],
+"nomes": [
+"conta",
+"global",
+"revolu"
+],
+"n": [
+"5000"
+],
+"nx": [
+"150",
+"31",
+"5000"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"aument",
+"entrad",
+"mexico",
+"taxa",
+"turist"
+],
+"x": [
+"aproxi",
+"aument",
+"cancun",
+"cara",
+"consid",
+"conta",
+"custar",
+"custos",
+"eletro",
+"entrad",
+"ficar",
+"ficara",
+"janeir",
+"maior",
+"mexico",
+"partir",
+"passan",
+"pessoa",
+"planej",
+"preten",
+"quando",
+"quem",
+"taxa",
+"turist",
+"viagem",
+"visita",
+"visto"
+],
+"nomes": [],
+"n": [
+"178"
+],
+"nx": [
+"178",
+"330"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"airbnb",
+"bom",
+"cashba",
+"compra",
+"credit",
+"ganhe",
+"muito"
+],
+"x": [
+"airbnb",
+"bom",
+"cashba",
+"compra",
+"credit",
+"detalh",
+"econom",
+"estao",
+"ganhe",
+"hosped",
+"inter",
+"limita",
+"marcas",
+"muito",
+"oferec",
+"oferta",
+"picpay",
+"podem",
+"seguir",
+"tempo",
+"troca",
+"usados",
+"valida",
+"zift"
+],
+"nomes": [
+"airbnb",
+"ganhe"
+],
+"n": [
+"15"
+],
+"nx": [
+"15",
+"30"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
+},
+{
+"t": [
+"acesso",
+"bank",
+"bomba",
+"porto",
+"reduz",
+"salas",
+"vip"
+],
+"x": [
+"acesso",
+"adicio",
+"anuais",
+"apenas",
+"bank",
+"black",
+"bomba",
+"cartoe",
+"client",
+"compar",
+"convid",
+"infini",
+"master",
+"passar",
+"porto",
+"reduz",
+"salas",
+"seis",
+"titula",
+"vip",
+"visa"
+],
+"nomes": [
+"bank",
+"porto",
+"vip"
+],
+"n": [
+"80"
+],
+"nx": [
+"80"
+],
+"d": "2026-12-28T17:26:10.946336+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-28T13:44:45.268499+00:00"
+"ultimo_grupo": "2026-12-28T17:26:10.946336+00:00"
 }
