@@ -172,7 +172,9 @@
 "https://www.cartoesmilhaseviagens.com.br/milhas/esfera-piora-a-transferencia-para-o-flying-blue-avios-fica-ainda-mais-atrativo/": "2026-12-29T11:49:03.165380+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/mastercard-revela-os-novos-beneficios-do-platinum-apos-anunciar-cortes/": "2026-12-29T11:49:03.165380+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/retrospectiva-salas-vip-inauguradas-em-2026-e-previstas-para-2027/": "2026-12-29T11:49:03.165380+00:00",
-"https://www.melhorescartoes.com.br/liquida-verao-cea-ate-50-descontos-29dez26.html": "2026-12-29T11:49:03.165380+00:00"
+"https://www.melhorescartoes.com.br/liquida-verao-cea-ate-50-descontos-29dez26.html": "2026-12-29T11:49:03.165380+00:00",
+"https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/": "2026-12-29T12:37:28.195086+00:00",
+"https://www.cartoesmilhaseviagens.com.br/contas/ultimos-dias-ganhe-5-mil-avios-com-a-revolut/": "2026-12-29T12:37:28.195086+00:00"
 },
 "falhas": {},
 "sites": [
@@ -185,8 +187,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 6,
-"total": 7
+"separadas": 7,
+"total": 8
 },
 "recentes": [
 {
@@ -4491,6 +4493,41 @@
 "50"
 ],
 "d": "2026-12-29T11:49:03.165380+00:00"
+},
+{
+"t": [
+"avios",
+"ganhe",
+"mil",
+"revolu",
+"ultimo"
+],
+"x": [
+"abertu",
+"avios",
+"campan",
+"contas",
+"ganhe",
+"inves",
+"mil",
+"oferec",
+"promoc",
+"revolu",
+"ultimo"
+],
+"nomes": [
+"avios",
+"ganhe",
+"revolu"
+],
+"n": [
+"5000"
+],
+"nx": [
+"3000",
+"5000"
+],
+"d": "2026-12-29T12:37:28.195086+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T09:55:28.633227+00:00"
