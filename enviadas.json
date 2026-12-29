@@ -186,7 +186,10 @@
 "https://pontospravoar.com/segue-valendo-acumule-ate-17-milhas-real-gasto-shopping-smiles/": "2026-12-29T15:28:35.525700+00:00",
 "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/": "2026-12-29T15:28:35.525700+00:00",
 "https://www.melhorescartoes.com.br/novos-beneficios-mastercard-platinum-2027.html": "2026-12-29T15:28:35.525700+00:00",
-"https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26": "2026-12-29T15:28:35.525700+00:00"
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26": "2026-12-29T15:28:35.525700+00:00",
+"https://passageirodeprimeira.com/ultimos-dias-para-garantir-ate-us-100-de-cashback-nas-primeiras-conversoes-ao-abrir-sua-conta-nomad/": "2026-12-29T16:27:02.516119+00:00",
+"https://www.melhorescartoes.com.br/ofertas-relampago-mercado-livre-29dez26.html": "2026-12-29T16:27:02.516119+00:00",
+"https://passageirodeprimeira.com/voe-de-fortaleza-para-madri-a-partir-de-16-mil-avios-iberia-club-taxas/": "2026-12-29T16:27:02.516119+00:00"
 },
 "falhas": {},
 "sites": [
@@ -199,8 +202,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 15,
-"total": 17
+"separadas": 18,
+"total": 20
 },
 "recentes": [
 {
@@ -5067,6 +5070,162 @@
 "202"
 ],
 "d": "2026-12-29T15:28:35.525700+00:00"
+},
+{
+"t": [
+"abrir",
+"cashba",
+"conta",
+"conver",
+"garant",
+"nomad",
+"primei",
+"ultimo",
+"us"
+],
+"x": [
+"abrir",
+"cashba",
+"codigo",
+"conta",
+"conver",
+"dezemb",
+"fintec",
+"garant",
+"nomad",
+"oferec",
+"ou",
+"pp100a",
+"primei",
+"ultimo",
+"us",
+"use",
+"valido"
+],
+"nomes": [
+"nomad",
+"us"
+],
+"n": [
+"100"
+],
+"nx": [
+"100",
+"31",
+"50",
+"55"
+],
+"d": "2026-12-29T16:27:02.516119+00:00"
+},
+{
+"t": [
+"churra",
+"eletri",
+"espeto",
+"esteir",
+"girato",
+"livre",
+"mercad",
+"oferta",
+"relamp"
+],
+"x": [
+"atenca",
+"carvao",
+"casa",
+"chama",
+"churra",
+"deseja",
+"dobrav",
+"eletri",
+"ergome",
+"espaco",
+"espeto",
+"esteir",
+"exerci",
+"extens",
+"fisico",
+"girato",
+"inclui",
+"livre",
+"mercad",
+"muito",
+"ocupar",
+"oferta",
+"opcao",
+"otima",
+"pratic",
+"quem",
+"reforc",
+"relamp",
+"seleca",
+"tambem"
+],
+"nomes": [
+"livre",
+"mercad"
+],
+"n": [
+"670"
+],
+"nx": [
+"53899",
+"670"
+],
+"d": "2026-12-29T16:27:02.516119+00:00"
+},
+{
+"t": [
+"avios",
+"club",
+"fortal",
+"iberia",
+"madri",
+"mil",
+"partir",
+"taxas",
+"voe"
+],
+"x": [
+"avios",
+"bilhet",
+"club",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"for",
+"fortal",
+"iberia",
+"ida",
+"mad",
+"madri",
+"mil",
+"nossas",
+"operad",
+"partir",
+"pela",
+"pesqui",
+"taxas",
+"trecho",
+"voe",
+"volta",
+"voos"
+],
+"nomes": [
+"avios",
+"club",
+"fortal",
+"iberia",
+"madri"
+],
+"n": [
+"16000"
+],
+"nx": [
+"16000"
+],
+"d": "2026-12-29T16:27:02.516119+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T13:47:44.643586+00:00"
