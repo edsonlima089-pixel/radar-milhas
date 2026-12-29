@@ -199,7 +199,15 @@
 "https://passageirodeprimeira.com/mais-companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao/": "2026-12-29T19:25:01.154775+00:00",
 "https://passageirodeprimeira.com/mastercard-platinum-ganha-assistencias-para-casa-carro-pets-e-tecnologia-em-2027/": "2026-12-29T19:25:01.154775+00:00",
 "https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/": "2026-12-29T19:25:01.154775+00:00",
-"https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/": "2026-12-29T19:25:01.154775+00:00"
+"https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/": "2026-12-29T19:25:01.154775+00:00",
+"https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/": "2026-12-29T21:10:49.226489+00:00",
+"https://passageirodeprimeira.com/voamos-do-campo-de-marte-a-angra-dos-reis-com-a-azul-conecta-veja-como-foi/": "2026-12-29T21:10:49.226489+00:00",
+"https://pontospravoar.com/gol-smiles-visa-infinite-beneficios-viagem/": "2026-12-29T21:10:49.226489+00:00",
+"https://passageirodeprimeira.com/smiles-agora-oferece-milhas-em-compras-na-magalu-fora-do-shopping-smiles/": "2026-12-29T21:10:49.226489+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/itau-mudancas-salas-vip-azul-latam-pass-2027/": "2026-12-29T21:10:49.226489+00:00",
+"https://passageirodeprimeira.com/5-sugestoes-hoteis-pelo-brasil-para-viajar-alta-temporada-2027/": "2026-12-29T21:10:49.226489+00:00",
+"https://www.melhorescartoes.com.br/vem-ai-ifood-comeca-a-testar-cartao-de-credito-visa-com-cashback-e-clube-gratis.html": "2026-12-29T21:10:49.226489+00:00",
+"https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/": "2026-12-29T21:10:49.226489+00:00"
 },
 "falhas": {},
 "sites": [
@@ -213,7 +221,7 @@
 "uso": {
 "dia": "2026-12-29",
 "separadas": 23,
-"total": 26
+"total": 27
 },
 "recentes": [
 {
@@ -5665,7 +5673,347 @@
 "3455"
 ],
 "d": "2026-12-29T19:25:01.154775+00:00"
+},
+{
+"t": [
+"angra",
+"azul",
+"campo",
+"conect",
+"marte",
+"reis",
+"voamos"
+],
+"x": [
+"angra",
+"aviao",
+"azul",
+"cabine",
+"campo",
+"conect",
+"embarc",
+"embarq",
+"marte",
+"nove",
+"passag",
+"reis",
+"rumo",
+"vista",
+"voamos"
+],
+"nomes": [
+"angra",
+"azul",
+"campo",
+"conect",
+"marte",
+"reis"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"benefi",
+"confor",
+"conhec",
+"gol",
+"infini",
+"smiles",
+"tres",
+"viajar",
+"visa"
+],
+"x": [
+"acompa",
+"aguard",
+"benefi",
+"cartao",
+"comer",
+"confor",
+"conhec",
+"descan",
+"despac",
+"difere",
+"espaco",
+"fazer",
+"filas",
+"gol",
+"infini",
+"malas",
+"ou",
+"pagar",
+"parte",
+"passar",
+"podem",
+"proxim",
+"sala",
+"smiles",
+"tempo",
+"trabal",
+"tres",
+"viagem",
+"viajar",
+"vip",
+"visa",
+"voo"
+],
+"nomes": [
+"gol",
+"infini",
+"smiles",
+"visa"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"compra",
+"fora",
+"magalu",
+"milhas",
+"oferec",
+"shoppi",
+"smiles"
+],
+"x": [
+"acumul",
+"client",
+"compra",
+"fora",
+"gasto",
+"magalu",
+"milha",
+"milhas",
+"oferec",
+"passar",
+"pelo",
+"real",
+"shoppi",
+"site",
+"smiles",
+"tambem"
+],
+"nomes": [
+"magalu",
+"shoppi",
+"smiles"
+],
+"n": [],
+"nx": [
+"1"
+],
+"d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"acesso",
+"azul",
+"cartoe",
+"confir",
+"itau",
+"latam",
+"mudanc",
+"pass",
+"salas",
+"vip"
+],
+"x": [
+"acesso",
+"azul",
+"banco",
+"benefi",
+"cartoe",
+"centra",
+"confir",
+"itau",
+"latam",
+"mudanc",
+"pass",
+"prepar",
+"primei",
+"regras",
+"salas",
+"supera",
+"trimes",
+"utiliz",
+"vip"
+],
+"nomes": [
+"azul",
+"itau",
+"latam",
+"pass",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"alta",
+"brasil",
+"hoteis",
+"pelo",
+"sugest",
+"tempor",
+"viajar"
+],
+"x": [
+"alem",
+"alta",
+"aprese",
+"aprove",
+"brasil",
+"cupom",
+"descon",
+"destin",
+"exclus",
+"hoteis",
+"juros",
+"materi",
+"nesta",
+"oferta",
+"parcel",
+"pelo",
+"possiv",
+"pp",
+"sugest",
+"tempor",
+"vamos",
+"viajar"
+],
+"nomes": [
+"brasil"
+],
+"n": [
+"5"
+],
+"nx": [
+"12",
+"23",
+"5",
+"6"
+],
+"d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"ai",
+"cartao",
+"cashba",
+"clube",
+"comeca",
+"credit",
+"entreg",
+"gratis",
+"ifood",
+"testar",
+"vem",
+"visa"
+],
+"x": [
+"acesso",
+"ai",
+"aplica",
+"atrati",
+"bandei",
+"batiza",
+"cartao",
+"cashba",
+"clube",
+"comeca",
+"comeco",
+"credit",
+"delive",
+"diaman",
+"ele",
+"entreg",
+"feitos",
+"fintec",
+"gratis",
+"gratui",
+"grupo",
+"ifood",
+"libera",
+"oferec",
+"pago",
+"pedido",
+"pelo",
+"plataf",
+"princi",
+"propri",
+"testar",
+"usuari",
+"vem",
+"visa"
+],
+"nomes": [
+"visa"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"angra",
+"azul",
+"carnav",
+"cortes",
+"partir",
+"passag",
+"pontos",
+"reis",
+"taxas",
+"trecho",
+"utiliz",
+"voe"
+],
+"x": [
+"alerta",
+"angra",
+"azul",
+"carnav",
+"conect",
+"cortes",
+"dispon",
+"durant",
+"encont",
+"estao",
+"fevere",
+"operad",
+"partir",
+"passag",
+"pela",
+"pontos",
+"reis",
+"taxas",
+"trecho",
+"utiliz",
+"voe",
+"voos"
+],
+"nomes": [
+"angra",
+"azul",
+"carnav",
+"reis"
+],
+"n": [
+"15500"
+],
+"nx": [
+"10",
+"15500",
+"6"
+],
+"d": "2026-12-29T21:10:49.226489+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-29T17:26:12.875437+00:00"
+"ultimo_grupo": "2026-12-29T21:10:49.226489+00:00"
 }
