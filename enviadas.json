@@ -193,7 +193,9 @@
 "https://pontospravoar.com/shopping-smiles-17-milhas-economia-28-porcento/": "2026-12-29T17:26:12.875437+00:00",
 "https://www.melhorescartoes.com.br/harry-potter-colecionaveis-amazon-29dez26.html": "2026-12-29T17:26:12.875437+00:00",
 "https://pontospravoar.com/novo-site-da-azul-conecta-mapa-rotas-fretamento/": "2026-12-29T17:26:12.875437+00:00",
-"https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/": "2026-12-29T17:26:12.875437+00:00"
+"https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/": "2026-12-29T17:26:12.875437+00:00",
+"https://pontospravoar.com/oportunidade-livelo-ganhe-ate-15-pontos-real-lojas-selecionadas/": "2026-12-29T18:20:41.291929+00:00",
+"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/": "2026-12-29T18:20:41.291929+00:00"
 },
 "falhas": {},
 "sites": [
@@ -206,8 +208,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 19,
-"total": 22
+"separadas": 20,
+"total": 23
 },
 "recentes": [
 {
@@ -5452,6 +5454,56 @@
 "28"
 ],
 "d": "2026-12-29T17:26:12.875437+00:00"
+},
+{
+"t": [
+"intern",
+"mil",
+"milhas",
+"partir",
+"smiles",
+"sugest",
+"taxas",
+"voos"
+],
+"x": [
+"aires",
+"aventu",
+"buenos",
+"destin",
+"exteri",
+"intern",
+"materi",
+"mil",
+"milhas",
+"nesta",
+"opcoes",
+"partir",
+"prepar",
+"proxim",
+"quer",
+"smiles",
+"sugeri",
+"sugest",
+"taxas",
+"trecho",
+"viajar",
+"voos",
+"york"
+],
+"nomes": [
+"smiles"
+],
+"n": [
+"30000",
+"5"
+],
+"nx": [
+"30000",
+"30500",
+"5"
+],
+"d": "2026-12-29T18:20:41.291929+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T17:26:12.875437+00:00"
