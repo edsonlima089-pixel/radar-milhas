@@ -189,7 +189,11 @@
 "https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26": "2026-12-29T15:28:35.525700+00:00",
 "https://passageirodeprimeira.com/ultimos-dias-para-garantir-ate-us-100-de-cashback-nas-primeiras-conversoes-ao-abrir-sua-conta-nomad/": "2026-12-29T16:27:02.516119+00:00",
 "https://www.melhorescartoes.com.br/ofertas-relampago-mercado-livre-29dez26.html": "2026-12-29T16:27:02.516119+00:00",
-"https://passageirodeprimeira.com/voe-de-fortaleza-para-madri-a-partir-de-16-mil-avios-iberia-club-taxas/": "2026-12-29T16:27:02.516119+00:00"
+"https://passageirodeprimeira.com/voe-de-fortaleza-para-madri-a-partir-de-16-mil-avios-iberia-club-taxas/": "2026-12-29T16:27:02.516119+00:00",
+"https://pontospravoar.com/shopping-smiles-17-milhas-economia-28-porcento/": "2026-12-29T17:26:12.875437+00:00",
+"https://www.melhorescartoes.com.br/harry-potter-colecionaveis-amazon-29dez26.html": "2026-12-29T17:26:12.875437+00:00",
+"https://pontospravoar.com/novo-site-da-azul-conecta-mapa-rotas-fretamento/": "2026-12-29T17:26:12.875437+00:00",
+"https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/": "2026-12-29T17:26:12.875437+00:00"
 },
 "falhas": {},
 "sites": [
@@ -202,8 +206,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 18,
-"total": 20
+"separadas": 19,
+"total": 22
 },
 "recentes": [
 {
@@ -5226,7 +5230,229 @@
 "16000"
 ],
 "d": "2026-12-29T16:27:02.516119+00:00"
+},
+{
+"t": [
+"econom",
+"milhas",
+"oferec",
+"real",
+"shoppi",
+"smiles"
+],
+"x": [
+"acumul",
+"airfry",
+"compar",
+"compra",
+"consid",
+"dez",
+"dezemb",
+"econom",
+"gasto",
+"identi",
+"milhas",
+"oferec",
+"oportu",
+"ou",
+"pensan",
+"precis",
+"precos",
+"produt",
+"promoc",
+"real",
+"seleci",
+"shoppi",
+"smiles",
+"trocar",
+"valor",
+"ventil"
+],
+"nomes": [
+"smiles"
+],
+"n": [
+"17",
+"28"
+],
+"nx": [
+"17",
+"28",
+"31"
+],
+"d": "2026-12-29T17:26:12.875437+00:00"
+},
+{
+"t": [
+"amazon",
+"coleci",
+"harry",
+"hogwar",
+"itens",
+"oferec",
+"off",
+"potter",
+"volta"
+],
+"x": [
+"amazon",
+"bruxo",
+"chegou",
+"coleci",
+"coleco",
+"descon",
+"dezemb",
+"estrei",
+"fas",
+"harry",
+"hogwar",
+"itens",
+"magia",
+"moment",
+"oferec",
+"off",
+"otima",
+"perfei",
+"potter",
+"produt",
+"renova",
+"revisi",
+"seleci",
+"serie",
+"univer",
+"volta"
+],
+"nomes": [
+"amazon",
+"harry",
+"hogwar",
+"off",
+"potter"
+],
+"n": [
+"15"
+],
+"nx": [
+"15",
+"25"
+],
+"d": "2026-12-29T17:26:12.875437+00:00"
+},
+{
+"t": [
+"azul",
+"conect",
+"estrei",
+"foco",
+"fretam",
+"intera",
+"mapa",
+"rotas",
+"site"
+],
+"x": [
+"aerea",
+"aerona",
+"azul",
+"compan",
+"conect",
+"contar",
+"dedica",
+"destac",
+"digita",
+"estrei",
+"estrut",
+"exclus",
+"feira",
+"foco",
+"fretam",
+"identi",
+"inclue",
+"inicia",
+"integr",
+"intera",
+"intern",
+"lancou",
+"manute",
+"mapa",
+"nesta",
+"pagina",
+"passa",
+"passag",
+"portal",
+"propri",
+"rotas",
+"servic",
+"site",
+"terca",
+"transp",
+"unidad",
+"visual",
+"voltad"
+],
+"nomes": [
+"azul",
+"conect"
+],
+"n": [],
+"nx": [
+"29"
+],
+"d": "2026-12-29T17:26:12.875437+00:00"
+},
+{
+"t": [
+"delta",
+"devido",
+"estado",
+"flexib",
+"latam",
+"oferec",
+"tempes",
+"unidos",
+"voos"
+],
+"x": [
+"adicio",
+"advers",
+"aereas",
+"altera",
+"anunci",
+"climat",
+"condic",
+"custos",
+"delta",
+"devido",
+"elegiv",
+"estado",
+"feira",
+"flexib",
+"latam",
+"medida",
+"nesta",
+"nordes",
+"oferec",
+"passag",
+"podera",
+"provoc",
+"realiz",
+"segund",
+"tempes",
+"unidos",
+"voos"
+],
+"nomes": [
+"delta",
+"estado",
+"latam",
+"unidos"
+],
+"n": [],
+"nx": [
+"28"
+],
+"d": "2026-12-29T17:26:12.875437+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-29T13:47:44.643586+00:00"
+"ultimo_grupo": "2026-12-29T17:26:12.875437+00:00"
 }
