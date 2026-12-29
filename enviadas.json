@@ -182,7 +182,11 @@
 "https://passageirodeprimeira.com/aeroporto-mais-antigo-de-sao-paulo-retoma-voos-comerciais-apos-90-anos/": "2026-12-29T13:47:44.643586+00:00",
 "https://pontospravoar.com/alerta-ppv-passagens-destinos-praia-5-mil-pontos-azul-fidelidade/": "2026-12-29T14:33:39.526080+00:00",
 "https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html": "2026-12-29T14:33:39.526080+00:00",
-"https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/": "2026-12-29T14:33:39.526080+00:00"
+"https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/": "2026-12-29T14:33:39.526080+00:00",
+"https://pontospravoar.com/segue-valendo-acumule-ate-17-milhas-real-gasto-shopping-smiles/": "2026-12-29T15:28:35.525700+00:00",
+"https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/": "2026-12-29T15:28:35.525700+00:00",
+"https://www.melhorescartoes.com.br/novos-beneficios-mastercard-platinum-2027.html": "2026-12-29T15:28:35.525700+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26": "2026-12-29T15:28:35.525700+00:00"
 },
 "falhas": {},
 "sites": [
@@ -195,8 +199,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 12,
-"total": 14
+"separadas": 15,
+"total": 17
 },
 "recentes": [
 {
@@ -4914,6 +4918,155 @@
 "400000"
 ],
 "d": "2026-12-29T14:33:39.526080+00:00"
+},
+{
+"t": [
+"azul",
+"nacion",
+"partir",
+"passag",
+"pontos",
+"taxas",
+"verao"
+],
+"x": [
+"aereas",
+"alerta",
+"azul",
+"curiti",
+"destin",
+"dispon",
+"exempl",
+"identi",
+"inclue",
+"nacion",
+"partir",
+"passag",
+"paulo",
+"pontos",
+"taxas",
+"trecho",
+"varios",
+"verao",
+"voos"
+],
+"nomes": [
+"azul"
+],
+"n": [
+"4700"
+],
+"nx": [
+"4700",
+"4863"
+],
+"d": "2026-12-29T15:28:35.525700+00:00"
+},
+{
+"t": [
+"benefi",
+"cartoe",
+"compra",
+"master",
+"outros",
+"partir",
+"platin",
+"preco",
+"protec",
+"terao"
+],
+"x": [
+"ano",
+"anunci",
+"aqui",
+"assist",
+"benefi",
+"cartoe",
+"casa",
+"client",
+"compra",
+"concie",
+"depois",
+"fim",
+"import",
+"intern",
+"locado",
+"master",
+"mobili",
+"novida",
+"outros",
+"partir",
+"pet",
+"platin",
+"preco",
+"protec",
+"relemb",
+"seguro",
+"servic",
+"terao",
+"tres",
+"vantag",
+"veicul",
+"vem",
+"viagem"
+],
+"nomes": [
+"master",
+"platin"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T15:28:35.525700+00:00"
+},
+{
+"t": [
+"mil",
+"milhas",
+"ou",
+"partir",
+"paulo",
+"salvad",
+"smiles",
+"taxas",
+"trecho",
+"voos"
+],
+"x": [
+"aereas",
+"aeropo",
+"encont",
+"junho",
+"mil",
+"milhas",
+"nessa",
+"otimos",
+"ou",
+"partir",
+"passag",
+"paulo",
+"precos",
+"rota",
+"salvad",
+"smiles",
+"taxas",
+"trecho",
+"viajar",
+"voos"
+],
+"nomes": [
+"paulo",
+"salvad",
+"smiles"
+],
+"n": [
+"13000",
+"202"
+],
+"nx": [
+"13000",
+"202"
+],
+"d": "2026-12-29T15:28:35.525700+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T13:47:44.643586+00:00"
