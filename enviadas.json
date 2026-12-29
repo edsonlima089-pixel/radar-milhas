@@ -165,7 +165,14 @@
 "https://pontospravoar.com/voos-para-angra-dos-reis-azul-vale-a-pena/": "2026-12-29T00:40:59.787370+00:00",
 "https://passageirodeprimeira.com/ultima-semana-para-abrir-uma-conta-nomad-e-ganhar-ate-18-mil-pontos-azul-fidelidade/": "2026-12-29T00:40:59.787370+00:00",
 "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-28-dezembro-2026/": "2026-12-29T00:40:59.787370+00:00",
-"https://www.cartoesmilhaseviagens.com.br/viagens/gol-planeja-novos-voos-internacionais-para-bogota-e-caracas/": "2026-12-29T09:55:28.633227+00:00"
+"https://www.cartoesmilhaseviagens.com.br/viagens/gol-planeja-novos-voos-internacionais-para-bogota-e-caracas/": "2026-12-29T09:55:28.633227+00:00",
+"https://passageirodeprimeira.com/ultimo-dia-para-acumular-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468/": "2026-12-29T11:49:03.165380+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/retrospectiva-2026-as-maiores-decepcoes-do-mercado-de-cartoes-de-credito/": "2026-12-29T11:49:03.165380+00:00",
+"https://passageirodeprimeira.com/como-emitir-passagens-com-milhas-latam-pass-gastando-menos/": "2026-12-29T11:49:03.165380+00:00",
+"https://www.cartoesmilhaseviagens.com.br/milhas/esfera-piora-a-transferencia-para-o-flying-blue-avios-fica-ainda-mais-atrativo/": "2026-12-29T11:49:03.165380+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/mastercard-revela-os-novos-beneficios-do-platinum-apos-anunciar-cortes/": "2026-12-29T11:49:03.165380+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/retrospectiva-salas-vip-inauguradas-em-2026-e-previstas-para-2027/": "2026-12-29T11:49:03.165380+00:00",
+"https://www.melhorescartoes.com.br/liquida-verao-cea-ate-50-descontos-29dez26.html": "2026-12-29T11:49:03.165380+00:00"
 },
 "falhas": {},
 "sites": [
@@ -178,8 +185,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 0,
-"total": 1
+"separadas": 6,
+"total": 7
 },
 "recentes": [
 {
@@ -4229,6 +4236,261 @@
 "21"
 ],
 "d": "2026-12-29T09:55:28.633227+00:00"
+},
+{
+"t": [
+"cartoe",
+"credit",
+"decepc",
+"maiore",
+"mercad",
+"retros"
+],
+"x": [
+"abaixo",
+"anuida",
+"benefi",
+"brasil",
+"caras",
+"cartoe",
+"credit",
+"decepc",
+"expect",
+"lancam",
+"maiore",
+"marcar",
+"mercad",
+"reduca",
+"retros"
+],
+"nomes": [],
+"n": [],
+"nx": [],
+"d": "2026-12-29T11:49:03.165380+00:00"
+},
+{
+"t": [
+"emitir",
+"gastan",
+"latam",
+"milhas",
+"pass",
+"passag"
+],
+"x": [
+"antece",
+"aprove",
+"barata",
+"datas",
+"dicas",
+"econom",
+"emitir",
+"encont",
+"essas",
+"estrat",
+"fazer",
+"flexiv",
+"gastan",
+"guia",
+"hora",
+"latam",
+"milhas",
+"mostra",
+"muito",
+"neste",
+"pass",
+"passag",
+"pesqui",
+"planej",
+"promoc",
+"quer",
+"render",
+"resgat",
+"saldo",
+"valios",
+"viagem"
+],
+"nomes": [
+"latam",
+"pass"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T11:49:03.165380+00:00"
+},
+{
+"t": [
+"atrati",
+"avios",
+"blue",
+"esfera",
+"fica",
+"flying",
+"piora",
+"transf"
+],
+"x": [
+"altern",
+"atrati",
+"aument",
+"avios",
+"blue",
+"contin",
+"esfera",
+"excele",
+"fica",
+"flying",
+"necess",
+"piora",
+"pontos",
+"quanti",
+"sendo",
+"transf"
+],
+"nomes": [
+"avios",
+"blue",
+"esfera",
+"flying"
+],
+"n": [],
+"nx": [
+"10"
+],
+"d": "2026-12-29T11:49:03.165380+00:00"
+},
+{
+"t": [
+"anunci",
+"benefi",
+"cortes",
+"master",
+"platin",
+"revela"
+],
+"x": [
+"anunci",
+"assist",
+"automo",
+"benefi",
+"cartoe",
+"compra",
+"cortes",
+"foco",
+"master",
+"platin",
+"protec",
+"reside",
+"revela",
+"tecnol",
+"terao",
+"veteri"
+],
+"nomes": [
+"master",
+"platin"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T11:49:03.165380+00:00"
+},
+{
+"t": [
+"inaugu",
+"previs",
+"retros",
+"salas",
+"vip"
+],
+"x": [
+"aeropo",
+"brasil",
+"concen",
+"ganhou",
+"guarul",
+"inaugu",
+"nove",
+"operac",
+"previs",
+"princi",
+"promet",
+"retros",
+"salas",
+"vip"
+],
+"nomes": [
+"vip"
+],
+"n": [],
+"nx": [
+"13"
+],
+"d": "2026-12-29T11:49:03.165380+00:00"
+},
+{
+"t": [
+"acesso",
+"cupom",
+"descon",
+"extra",
+"partir",
+"pecas",
+"roupas",
+"verao"
+],
+"x": [
+"acesso",
+"aprove",
+"bermud",
+"camise",
+"confor",
+"cupom",
+"descon",
+"econom",
+"estaca",
+"extra",
+"falta",
+"femini",
+"fresca",
+"guarda",
+"inclui",
+"infant",
+"leves",
+"liquid",
+"mascul",
+"mil",
+"moda",
+"nao",
+"nesta",
+"opcoes",
+"partir",
+"pecas",
+"pede",
+"quente",
+"regata",
+"renova",
+"roupa",
+"roupas",
+"shorts",
+"verao",
+"vestid"
+],
+"nomes": [
+"extra",
+"roupas"
+],
+"n": [
+"1279",
+"20",
+"50"
+],
+"nx": [
+"10000",
+"1279",
+"20",
+"50"
+],
+"d": "2026-12-29T11:49:03.165380+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T09:55:28.633227+00:00"
