@@ -179,7 +179,10 @@
 "https://pontospravoar.com/hoteis-novotel-opcoes-hospedagem-brasil-198-reais/": "2026-12-29T13:47:44.643586+00:00",
 "https://www.cartoesmilhaseviagens.com.br/geral/destaque-do-ano-2026-revolut/": "2026-12-29T13:47:44.643586+00:00",
 "https://pontospravoar.com/aeroporto-do-recife-supera-10-milhoes-passageiros-2026/": "2026-12-29T13:47:44.643586+00:00",
-"https://passageirodeprimeira.com/aeroporto-mais-antigo-de-sao-paulo-retoma-voos-comerciais-apos-90-anos/": "2026-12-29T13:47:44.643586+00:00"
+"https://passageirodeprimeira.com/aeroporto-mais-antigo-de-sao-paulo-retoma-voos-comerciais-apos-90-anos/": "2026-12-29T13:47:44.643586+00:00",
+"https://pontospravoar.com/alerta-ppv-passagens-destinos-praia-5-mil-pontos-azul-fidelidade/": "2026-12-29T14:33:39.526080+00:00",
+"https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html": "2026-12-29T14:33:39.526080+00:00",
+"https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/": "2026-12-29T14:33:39.526080+00:00"
 },
 "falhas": {},
 "sites": [
@@ -192,8 +195,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 9,
-"total": 11
+"separadas": 12,
+"total": 14
 },
 "recentes": [
 {
@@ -4741,6 +4744,176 @@
 "90"
 ],
 "d": "2026-12-29T13:47:44.643586+00:00"
+},
+{
+"t": [
+"alerta",
+"azul",
+"destin",
+"fideli",
+"mil",
+"partir",
+"passag",
+"pontos",
+"ppv",
+"praia"
+],
+"x": [
+"alerta",
+"azul",
+"brasil",
+"destin",
+"edicao",
+"emisso",
+"equipe",
+"escolh",
+"especi",
+"ferias",
+"fideli",
+"foco",
+"mar",
+"mil",
+"nossa",
+"oportu",
+"partir",
+"passag",
+"pela",
+"pelo",
+"planej",
+"pontos",
+"ppv",
+"praia",
+"prepar",
+"proxim",
+"quem",
+"seleca",
+"seleci",
+"sol",
+"taxas"
+],
+"nomes": [
+"azul",
+"fideli",
+"passag",
+"ppv"
+],
+"n": [
+"5000"
+],
+"nx": [
+"5000"
+],
+"d": "2026-12-29T14:33:39.526080+00:00"
+},
+{
+"t": [
+"bonus",
+"compra",
+"milhas",
+"oferec",
+"smiles"
+],
+"x": [
+"aprove",
+"assina",
+"bonus",
+"client",
+"clube",
+"compra",
+"depend",
+"dessa",
+"diaman",
+"janeir",
+"magno",
+"milhas",
+"oferec",
+"oferta",
+"ou",
+"plano",
+"podera",
+"progra",
+"quem",
+"smiles",
+"valida",
+"varia",
+"vez"
+],
+"nomes": [
+"smiles"
+],
+"n": [
+"350"
+],
+"nx": [
+"11",
+"21",
+"300",
+"350"
+],
+"d": "2026-12-29T14:33:39.526080+00:00"
+},
+{
+"t": [
+"adesao",
+"cartao",
+"dolar",
+"gasto",
+"itau",
+"latam",
+"mil",
+"milhas",
+"pass",
+"peca",
+"platin",
+"pontos"
+],
+"x": [
+"acesso",
+"acumul",
+"adesao",
+"alem",
+"atingi",
+"bom",
+"bonus",
+"cartao",
+"disso",
+"dolar",
+"fatura",
+"gasto",
+"ilimit",
+"itau",
+"latam",
+"meta",
+"mil",
+"milhas",
+"muito",
+"oferec",
+"oferta",
+"pass",
+"peca",
+"platin",
+"pontos",
+"primei",
+"salas",
+"tres",
+"vip"
+],
+"nomes": [
+"itau",
+"latam",
+"pass",
+"platin"
+],
+"n": [
+"16000",
+"30"
+],
+"nx": [
+"16000",
+"30",
+"400000"
+],
+"d": "2026-12-29T14:33:39.526080+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T13:47:44.643586+00:00"
