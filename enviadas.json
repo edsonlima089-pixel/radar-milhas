@@ -164,7 +164,8 @@
 "https://passageirodeprimeira.com/que-tal-se-refrescar-hoteis-a-beira-mar-ate-36-off-joao-pessoa/": "2026-12-29T00:40:59.787370+00:00",
 "https://pontospravoar.com/voos-para-angra-dos-reis-azul-vale-a-pena/": "2026-12-29T00:40:59.787370+00:00",
 "https://passageirodeprimeira.com/ultima-semana-para-abrir-uma-conta-nomad-e-ganhar-ate-18-mil-pontos-azul-fidelidade/": "2026-12-29T00:40:59.787370+00:00",
-"https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-28-dezembro-2026/": "2026-12-29T00:40:59.787370+00:00"
+"https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-28-dezembro-2026/": "2026-12-29T00:40:59.787370+00:00",
+"https://www.cartoesmilhaseviagens.com.br/viagens/gol-planeja-novos-voos-internacionais-para-bogota-e-caracas/": "2026-12-29T09:55:28.633227+00:00"
 },
 "falhas": {},
 "sites": [
@@ -178,7 +179,7 @@
 "uso": {
 "dia": "2026-12-29",
 "separadas": 0,
-"total": 0
+"total": 1
 },
 "recentes": [
 {
@@ -4192,7 +4193,43 @@
 "28"
 ],
 "d": "2026-12-29T00:40:59.787370+00:00"
+},
+{
+"t": [
+"bogota",
+"caraca",
+"gol",
+"intern",
+"planej",
+"voos"
+],
+"x": [
+"bogota",
+"caraca",
+"colomb",
+"detalh",
+"freque",
+"gol",
+"intern",
+"operar",
+"planej",
+"preten",
+"rotas",
+"semana",
+"venezu",
+"voos"
+],
+"nomes": [
+"bogota",
+"caraca",
+"gol"
+],
+"n": [],
+"nx": [
+"21"
+],
+"d": "2026-12-29T09:55:28.633227+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-29T00:40:59.787370+00:00"
+"ultimo_grupo": "2026-12-29T09:55:28.633227+00:00"
 }
