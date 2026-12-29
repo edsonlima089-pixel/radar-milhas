@@ -195,7 +195,11 @@
 "https://pontospravoar.com/novo-site-da-azul-conecta-mapa-rotas-fretamento/": "2026-12-29T17:26:12.875437+00:00",
 "https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/": "2026-12-29T17:26:12.875437+00:00",
 "https://pontospravoar.com/oportunidade-livelo-ganhe-ate-15-pontos-real-lojas-selecionadas/": "2026-12-29T18:20:41.291929+00:00",
-"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/": "2026-12-29T18:20:41.291929+00:00"
+"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/": "2026-12-29T18:20:41.291929+00:00",
+"https://passageirodeprimeira.com/mais-companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao/": "2026-12-29T19:25:01.154775+00:00",
+"https://passageirodeprimeira.com/mastercard-platinum-ganha-assistencias-para-casa-carro-pets-e-tecnologia-em-2027/": "2026-12-29T19:25:01.154775+00:00",
+"https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/": "2026-12-29T19:25:01.154775+00:00",
+"https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/": "2026-12-29T19:25:01.154775+00:00"
 },
 "falhas": {},
 "sites": [
@@ -208,8 +212,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-29",
-"separadas": 20,
-"total": 23
+"separadas": 23,
+"total": 26
 },
 "recentes": [
 {
@@ -5504,6 +5508,163 @@
 "5"
 ],
 "d": "2026-12-29T18:20:41.291929+00:00"
+},
+{
+"t": [
+"assist",
+"carro",
+"casa",
+"ganha",
+"master",
+"pets",
+"platin",
+"tecnol"
+],
+"x": [
+"aciona",
+"ano",
+"anunci",
+"assist",
+"atendi",
+"ativos",
+"automo",
+"auxili",
+"brasil",
+"carro",
+"cartao",
+"cartoe",
+"casa",
+"dispos",
+"dois",
+"eletro",
+"emerge",
+"enquan",
+"exclus",
+"ganha",
+"ilimit",
+"inclui",
+"limite",
+"master",
+"mobili",
+"novida",
+"oferec",
+"partir",
+"pet",
+"pets",
+"platin",
+"reside",
+"sera",
+"servic",
+"suport",
+"tecnic",
+"tecnol",
+"terao",
+"titula",
+"veteri"
+],
+"nomes": [
+"master",
+"platin"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-29T19:25:01.154775+00:00"
+},
+{
+"t": [
+"alerta",
+"intern",
+"mil",
+"milhas",
+"partir",
+"ppv",
+"seleci",
+"smiles",
+"voos"
+],
+"x": [
+"alerta",
+"ano",
+"comece",
+"destin",
+"difere",
+"edicao",
+"emisso",
+"encerr",
+"exteri",
+"intern",
+"mente",
+"mil",
+"milhas",
+"nossa",
+"oportu",
+"papel",
+"partir",
+"passag",
+"planos",
+"ppv",
+"proxim",
+"reunim",
+"seleca",
+"seleci",
+"smiles",
+"tal",
+"taxas",
+"tirar",
+"viagem",
+"voos"
+],
+"nomes": [
+"ppv",
+"seleci",
+"smiles"
+],
+"n": [
+"26000"
+],
+"nx": [
+"26000"
+],
+"d": "2026-12-29T19:25:01.154775+00:00"
+},
+{
+"t": [
+"emita",
+"latam",
+"milhas",
+"nacion",
+"partir",
+"passag",
+"taxas"
+],
+"x": [
+"aereas",
+"alerta",
+"dispon",
+"emita",
+"feira",
+"latam",
+"milhas",
+"nacion",
+"nesta",
+"oferec",
+"partir",
+"passag",
+"taxas",
+"terca",
+"trecho"
+],
+"nomes": [
+"latam"
+],
+"n": [
+"3455"
+],
+"nx": [
+"29",
+"3455"
+],
+"d": "2026-12-29T19:25:01.154775+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-29T17:26:12.875437+00:00"
