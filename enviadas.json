@@ -244,7 +244,10 @@
 "https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/": "2026-12-30T16:51:42.676742+00:00",
 "https://www.melhorescartoes.com.br/itau-mudanca-acesso-sala-vip-dez26.html": "2026-12-30T16:51:42.676742+00:00",
 "https://www.melhorescartoes.com.br/cupom-magalu-ate-300-off-30dez26.html": "2026-12-30T17:35:06.733296+00:00",
-"https://passageirodeprimeira.com/esfera-restaurantes-mais-praticidade-beneficios-exclusivos-acumulo-de-pontos/": "2026-12-30T17:35:06.733296+00:00"
+"https://passageirodeprimeira.com/esfera-restaurantes-mais-praticidade-beneficios-exclusivos-acumulo-de-pontos/": "2026-12-30T17:35:06.733296+00:00",
+"https://pontospravoar.com/gol-transporta-passageiros-novembro-2026/": "2026-12-30T18:18:45.694428+00:00",
+"https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/": "2026-12-30T18:18:45.694428+00:00",
+"https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/": "2026-12-30T18:18:45.694428+00:00"
 },
 "falhas": {},
 "sites": [
@@ -258,7 +261,7 @@
 "uso": {
 "dia": "2026-12-30",
 "separadas": 23,
-"total": 25
+"total": 26
 },
 "recentes": [
 {
@@ -7402,7 +7405,175 @@
 "n": [],
 "nx": [],
 "d": "2026-12-30T17:35:06.733296+00:00"
+},
+{
+"t": [
+"bate",
+"gol",
+"milhoe",
+"pandem",
+"passag",
+"pos",
+"record",
+"transp"
+],
+"x": [
+"aument",
+"avanco",
+"bate",
+"capaci",
+"compan",
+"consid",
+"cresci",
+"desde",
+"domest",
+"enquan",
+"gol",
+"intern",
+"interv",
+"janeir",
+"maior",
+"mesmo",
+"milhoe",
+"movime",
+"novemb",
+"oferec",
+"pandem",
+"passag",
+"period",
+"pos",
+"record",
+"relaca",
+"segund",
+"trafeg",
+"transp",
+"voos"
+],
+"nomes": [
+"gol"
+],
+"n": [
+"326"
+],
+"nx": [
+"2019",
+"326",
+"44",
+"68"
+],
+"d": "2026-12-30T18:18:45.694428+00:00"
+},
+{
+"t": [
+"assina",
+"clube",
+"essenc",
+"livelo",
+"mil",
+"milhei",
+"partir",
+"pontos",
+"recebe"
+],
+"x": [
+"anuais",
+"assina",
+"bom",
+"campan",
+"clube",
+"contem",
+"decorr",
+"essenc",
+"gerand",
+"livelo",
+"mensai",
+"meses",
+"mil",
+"milhei",
+"partir",
+"pontos",
+"recebe",
+"valida"
+],
+"nomes": [
+"clube",
+"essenc",
+"livelo",
+"milhei"
+],
+"n": [
+"23000",
+"2343"
+],
+"nx": [
+"12",
+"23000",
+"2343",
+"30"
+],
+"d": "2026-12-30T18:18:45.694428+00:00"
+},
+{
+"t": [
+"encont",
+"final",
+"latam",
+"milhas",
+"nacion",
+"partir",
+"pass",
+"reta",
+"voos"
+],
+"x": [
+"acabar",
+"alerta",
+"ano",
+"boas",
+"comece",
+"consul",
+"datas",
+"destin",
+"dispon",
+"encont",
+"falta",
+"final",
+"latam",
+"mas",
+"milhas",
+"muito",
+"nacion",
+"neste",
+"oportu",
+"partir",
+"pass",
+"passag",
+"pelo",
+"planej",
+"pouco",
+"ppv",
+"proxim",
+"reta",
+"reunim",
+"taxas",
+"tempo",
+"viagen",
+"viajar",
+"voos"
+],
+"nomes": [
+"encont",
+"latam",
+"pass"
+],
+"n": [
+"3546"
+],
+"nx": [
+"3546"
+],
+"d": "2026-12-30T18:18:45.694428+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-30T14:56:05.556066+00:00"
+"ultimo_grupo": "2026-12-30T18:18:45.694428+00:00"
 }
