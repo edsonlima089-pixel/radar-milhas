@@ -242,7 +242,9 @@
 "https://www.melhorescartoes.com.br/ofertas-relampago-mercado-livre-30dez26.html": "2026-12-30T16:51:42.676742+00:00",
 "https://passageirodeprimeira.com/hoteis-foz-do-iguacu-com-ate-33-desconto-6-off-nosso-cupom-exclusivo-hoteis-com/": "2026-12-30T16:51:42.676742+00:00",
 "https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/": "2026-12-30T16:51:42.676742+00:00",
-"https://www.melhorescartoes.com.br/itau-mudanca-acesso-sala-vip-dez26.html": "2026-12-30T16:51:42.676742+00:00"
+"https://www.melhorescartoes.com.br/itau-mudanca-acesso-sala-vip-dez26.html": "2026-12-30T16:51:42.676742+00:00",
+"https://www.melhorescartoes.com.br/cupom-magalu-ate-300-off-30dez26.html": "2026-12-30T17:35:06.733296+00:00",
+"https://passageirodeprimeira.com/esfera-restaurantes-mais-praticidade-beneficios-exclusivos-acumulo-de-pontos/": "2026-12-30T17:35:06.733296+00:00"
 },
 "falhas": {},
 "sites": [
@@ -255,8 +257,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 21,
-"total": 23
+"separadas": 23,
+"total": 25
 },
 "recentes": [
 {
@@ -7305,6 +7307,101 @@
 "n": [],
 "nx": [],
 "d": "2026-12-30T16:51:42.676742+00:00"
+},
+{
+"t": [
+"cupom",
+"descon",
+"dispon",
+"econom",
+"magalu",
+"off"
+],
+"x": [
+"aprove",
+"aquele",
+"boa",
+"codigo",
+"cupom",
+"cupons",
+"descon",
+"dispon",
+"econom",
+"espera",
+"estava",
+"exclus",
+"garant",
+"hora",
+"libero",
+"loja",
+"magalu",
+"maior",
+"novame",
+"off",
+"produt",
+"tradic",
+"valido",
+"valor",
+"voltar"
+],
+"nomes": [
+"econom",
+"magalu",
+"off"
+],
+"n": [
+"3",
+"300"
+],
+"nx": [
+"100",
+"200",
+"3",
+"300"
+],
+"d": "2026-12-30T17:35:06.733296+00:00"
+},
+{
+"t": [
+"acumul",
+"benefi",
+"esfera",
+"exclus",
+"pontos",
+"pratic",
+"restau"
+],
+"x": [
+"acumul",
+"almoca",
+"aplica",
+"aument",
+"benefi",
+"comece",
+"conta",
+"esfera",
+"exclus",
+"favori",
+"jantar",
+"ou",
+"pagar",
+"pelo",
+"pontos",
+"pratic",
+"quer",
+"realiz",
+"reserv",
+"restau",
+"saldo",
+"utiliz"
+],
+"nomes": [
+"esfera",
+"restau"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T17:35:06.733296+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-30T14:56:05.556066+00:00"
