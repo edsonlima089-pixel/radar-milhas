@@ -210,7 +210,9 @@
 "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/": "2026-12-29T21:10:49.226489+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/retrospectiva-2026-maiores-decepcoes-cartoes-de-credito/": "2026-12-29T22:40:46.198434+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/mastercard-platinum-novos-beneficios-2027/": "2026-12-29T22:40:46.198434+00:00",
-"https://pontospravoar.com/seguro-viagem-assist-card-ate-60-porcento-desconto-acumulo-pontos-livelo/": "2026-12-29T23:20:29.051269+00:00"
+"https://pontospravoar.com/seguro-viagem-assist-card-ate-60-porcento-desconto-acumulo-pontos-livelo/": "2026-12-29T23:20:29.051269+00:00",
+"https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/": "2026-12-30T01:00:42.215607+00:00",
+"https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/": "2026-12-30T01:00:42.215607+00:00"
 },
 "falhas": {},
 "sites": [
@@ -224,7 +226,7 @@
 "uso": {
 "dia": "2026-12-29",
 "separadas": 23,
-"total": 27
+"total": 28
 },
 "recentes": [
 {
@@ -6016,7 +6018,105 @@
 "6"
 ],
 "d": "2026-12-29T21:10:49.226489+00:00"
+},
+{
+"t": [
+"amster",
+"latam",
+"mil",
+"milhas",
+"partir",
+"pass",
+"taxas",
+"trecho"
+],
+"x": [
+"ams",
+"amster",
+"bilhet",
+"dispon",
+"encont",
+"gig",
+"ida",
+"janeir",
+"latam",
+"mil",
+"milhas",
+"operad",
+"partir",
+"pass",
+"pela",
+"rio",
+"taxas",
+"trecho",
+"volta",
+"voos"
+],
+"nomes": [
+"amster",
+"latam",
+"pass"
+],
+"n": [
+"62000"
+],
+"nx": [
+"62000",
+"62399"
+],
+"d": "2026-12-30T01:00:42.215607+00:00"
+},
+{
+"t": [
+"latam",
+"nacion",
+"oferec",
+"oportu",
+"partir",
+"voos"
+],
+"x": [
+"acesse",
+"campan",
+"deseja",
+"destin",
+"emitir",
+"encont",
+"estes",
+"garant",
+"gastar",
+"latam",
+"nacion",
+"oferec",
+"opcoes",
+"oportu",
+"pagina",
+"partir",
+"passag",
+"passos",
+"pela",
+"proxim",
+"quem",
+"reunim",
+"seleci",
+"siga",
+"tanto",
+"tarifa",
+"trecho",
+"viajar",
+"voos"
+],
+"nomes": [
+"latam"
+],
+"n": [
+"165"
+],
+"nx": [
+"165"
+],
+"d": "2026-12-30T01:00:42.215607+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-29T21:10:49.226489+00:00"
+"ultimo_grupo": "2026-12-30T01:00:42.215607+00:00"
 }
