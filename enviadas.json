@@ -235,7 +235,9 @@
 "https://passageirodeprimeira.com/ultima-chance-de-garantir-ate-us-100-de-cashback-na-nomad/": "2026-12-30T14:56:05.556066+00:00",
 "https://www.cartoesmilhaseviagens.com.br/milhas/transferencia-bonificada-outubro-novembro-e-dezembro-2026/": "2026-12-30T14:56:05.556066+00:00",
 "https://www.cartoesmilhaseviagens.com.br/geral/retrospectiva-2026-as-maiores-exclusividades-do-cmv/": "2026-12-30T14:56:05.556066+00:00",
-"https://www.melhorescartoes.com.br/cupons-riachuelo-ate-40-off-30dez26.html": "2026-12-30T14:56:05.556066+00:00"
+"https://www.melhorescartoes.com.br/cupons-riachuelo-ate-40-off-30dez26.html": "2026-12-30T14:56:05.556066+00:00",
+"https://pontospravoar.com/shell-box-oferece-ate-7-reais-desconto-abastecimento-neste-fim-ano/": "2026-12-30T15:53:13.368775+00:00",
+"https://passageirodeprimeira.com/sao-paulo-para-lisboa-classe-executiva-a-partir-194-mil-milhas-latam-pass-taxas/": "2026-12-30T15:53:13.368775+00:00"
 },
 "falhas": {},
 "sites": [
@@ -248,8 +250,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 15,
-"total": 17
+"separadas": 17,
+"total": 19
 },
 "recentes": [
 {
@@ -6974,6 +6976,114 @@
 "5"
 ],
 "d": "2026-12-30T14:56:05.556066+00:00"
+},
+{
+"t": [
+"abaste",
+"ano",
+"box",
+"descon",
+"fim",
+"neste",
+"oferec",
+"shell"
+],
+"x": [
+"abaste",
+"ano",
+"aprove",
+"box",
+"combus",
+"condic",
+"curtir",
+"descon",
+"econom",
+"encher",
+"estrad",
+"fim",
+"garant",
+"litro",
+"neste",
+"oferec",
+"partic",
+"pegar",
+"postos",
+"promoc",
+"shell",
+"tanque",
+"viagem",
+"virada"
+],
+"nomes": [
+"box"
+],
+"n": [
+"7"
+],
+"nx": [
+"010",
+"7"
+],
+"d": "2026-12-30T15:53:13.368775+00:00"
+},
+{
+"t": [
+"classe",
+"execut",
+"latam",
+"lisboa",
+"mil",
+"milhas",
+"partir",
+"pass",
+"paulo",
+"taxas"
+],
+"x": [
+"alerta",
+"bilhet",
+"classe",
+"direto",
+"dispon",
+"emissa",
+"encont",
+"execut",
+"feita",
+"gru",
+"grupos",
+"ida",
+"latam",
+"lis",
+"lisboa",
+"mil",
+"milhas",
+"operad",
+"partir",
+"pass",
+"paulo",
+"pela",
+"pp",
+"taxas",
+"volta",
+"voos",
+"whatsa"
+],
+"nomes": [
+"classe",
+"execut",
+"latam",
+"lisboa",
+"pass",
+"paulo"
+],
+"n": [
+"194000"
+],
+"nx": [
+"194000",
+"194451"
+],
+"d": "2026-12-30T15:53:13.368775+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-30T14:56:05.556066+00:00"
