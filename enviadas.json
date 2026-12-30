@@ -224,7 +224,13 @@
 "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/": "2026-12-30T12:58:12.806511+00:00",
 "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/": "2026-12-30T12:58:12.806511+00:00",
 "https://www.melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26": "2026-12-30T12:58:12.806511+00:00",
-"https://www.cartoesmilhaseviagens.com.br/salas-vip/exclusivo-novo-lounge-azul-em-viracopos-esta-quase-pronto-veja-as-primeiras-fotos/": "2026-12-30T12:58:12.806511+00:00"
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/exclusivo-novo-lounge-azul-em-viracopos-esta-quase-pronto-veja-as-primeiras-fotos/": "2026-12-30T12:58:12.806511+00:00",
+"https://www.melhorescartoes.com.br/ultimo-dia-smiles-80-bonus-dez26.html": "2026-12-30T14:01:49.319516+00:00",
+"https://pontospravoar.com/bradesco-united-mileageplus-visa-infinite/": "2026-12-30T14:01:49.319516+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-pass-dez26": "2026-12-30T14:01:49.319516+00:00",
+"https://www.melhorescartoes.com.br/shell-box-cupom-desconto-30dez26.html": "2026-12-30T14:01:49.319516+00:00",
+"https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-vip-no-argentina-open-2027-com-resgate-a-partir-de-75-mil-pontos/": "2026-12-30T14:01:49.319516+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26": "2026-12-30T14:01:49.319516+00:00"
 },
 "falhas": {},
 "sites": [
@@ -237,8 +243,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 9,
-"total": 10
+"separadas": 14,
+"total": 15
 },
 "recentes": [
 {
@@ -6556,6 +6562,290 @@
 "n": [],
 "nx": [],
 "d": "2026-12-30T12:58:12.806511+00:00"
+},
+{
+"t": [
+"acumul",
+"brades",
+"livelo",
+"melhor",
+"mileag",
+"ou",
+"pena",
+"pontos",
+"united",
+"vale"
+],
+"x": [
+"acesso",
+"acumul",
+"anuida",
+"benefi",
+"brades",
+"conhec",
+"dolar",
+"estao",
+"gasto",
+"ilimit",
+"infini",
+"livelo",
+"mas",
+"melhor",
+"mileag",
+"milhas",
+"ou",
+"pagar",
+"pena",
+"pontos",
+"salas",
+"sera",
+"united",
+"vale",
+"vip",
+"visa"
+],
+"nomes": [
+"brades",
+"livelo",
+"mileag",
+"united"
+],
+"n": [],
+"nx": [
+"1250",
+"3"
+],
+"d": "2026-12-30T14:01:49.319516+00:00"
+},
+{
+"t": [
+"direto",
+"jalapa",
+"latam",
+"mil",
+"milhas",
+"palmas",
+"paulo",
+"trecho",
+"voos"
+],
+"x": [
+"abril",
+"aeropo",
+"aqui",
+"clican",
+"direto",
+"dispon",
+"jalapa",
+"julho",
+"junho",
+"latam",
+"maio",
+"mil",
+"milhas",
+"outubr",
+"palmas",
+"partir",
+"pass",
+"paulo",
+"setemb",
+"tarifa",
+"taxas",
+"trecho",
+"viajar",
+"voos"
+],
+"nomes": [
+"latam",
+"palmas",
+"paulo",
+"voos"
+],
+"n": [
+"7000"
+],
+"nx": [
+"7000"
+],
+"d": "2026-12-30T14:01:49.319516+00:00"
+},
+{
+"t": [
+"abaste",
+"box",
+"cupom",
+"ganhe",
+"off",
+"shell"
+],
+"x": [
+"abaste",
+"aditiv",
+"ano",
+"box",
+"clima",
+"codigo",
+"combus",
+"cupom",
+"descon",
+"dezemb",
+"estrad",
+"ganhe",
+"limita",
+"litro",
+"oferec",
+"off",
+"pegar",
+"power",
+"pra",
+"pronto",
+"seguin",
+"shell",
+"soment",
+"svpday",
+"usando",
+"valido"
+],
+"nomes": [
+"box",
+"off",
+"shell"
+],
+"n": [
+"7"
+],
+"nx": [
+"010",
+"30",
+"7"
+],
+"d": "2026-12-30T14:01:49.319516+00:00"
+},
+{
+"t": [
+"argent",
+"bonvoy",
+"experi",
+"marrio",
+"mil",
+"oferec",
+"open",
+"partir",
+"pontos",
+"resgat",
+"vip"
+],
+"x": [
+"acesso",
+"aires",
+"argent",
+"atp",
+"bonvoy",
+"buenos",
+"difere",
+"dispon",
+"disput",
+"exclus",
+"experi",
+"fases",
+"fevere",
+"ieb",
+"inclue",
+"inform",
+"ingres",
+"inicia",
+"lances",
+"marrio",
+"meio",
+"mil",
+"moment",
+"oferec",
+"onde",
+"opcoes",
+"open",
+"pacote",
+"partir",
+"plataf",
+"pontos",
+"premiu",
+"resgat",
+"sete",
+"tornei",
+"vip"
+],
+"nomes": [
+"argent",
+"bonvoy",
+"marrio",
+"open",
+"vip"
+],
+"n": [
+"75000"
+],
+"nx": [
+"150000",
+"250",
+"75000"
+],
+"d": "2026-12-30T14:01:49.319516+00:00"
+},
+{
+"t": [
+"arraia",
+"buzios",
+"cabo",
+"frio",
+"mil",
+"milhas",
+"paulo",
+"trecho",
+"voos"
+],
+"x": [
+"abaixo",
+"abril",
+"aeropo",
+"agosto",
+"apenas",
+"aqui",
+"arraia",
+"buzios",
+"cabo",
+"clican",
+"dispon",
+"frio",
+"julho",
+"latam",
+"maio",
+"mil",
+"milhas",
+"outubr",
+"pass",
+"paulo",
+"pertin",
+"setemb",
+"tarifa",
+"taxas",
+"trecho",
+"valore",
+"viajar",
+"voos"
+],
+"nomes": [
+"buzios",
+"cabo",
+"frio",
+"paulo",
+"voos"
+],
+"n": [
+"5000"
+],
+"nx": [
+"5000"
+],
+"d": "2026-12-30T14:01:49.319516+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-30T11:20:47.617704+00:00"
