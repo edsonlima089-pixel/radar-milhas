@@ -248,7 +248,16 @@
 "https://pontospravoar.com/gol-transporta-passageiros-novembro-2026/": "2026-12-30T18:18:45.694428+00:00",
 "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/": "2026-12-30T18:18:45.694428+00:00",
 "https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/": "2026-12-30T18:18:45.694428+00:00",
-"https://passageirodeprimeira.com/ate-amanha-acumule-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/": "2026-12-30T20:21:31.662058+00:00"
+"https://passageirodeprimeira.com/ate-amanha-acumule-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/": "2026-12-30T20:21:31.662058+00:00",
+"https://passageirodeprimeira.com/mastercard-isencao-rolha/": "2026-12-30T22:01:37.320618+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26": "2026-12-30T22:01:37.320618+00:00",
+"https://www.melhorescartoes.com.br/cartao-nubank-ultravioleta-primeira-anuidade-gratis-dez26.html": "2026-12-30T22:01:37.320618+00:00",
+"https://passageirodeprimeira.com/multiplique-seus-pontos-em-ate-15x-com-o-turbo-livelo-milheiro-a-partir-de-r-3038/": "2026-12-30T22:01:37.320618+00:00",
+"https://pontospravoar.com/revolut-oferece-bonus-3000-revpoints-novos-clientes/": "2026-12-30T22:01:37.320618+00:00",
+"https://pontospravoar.com/assinaturas-do-all-accor-como-combinar/": "2026-12-30T22:01:37.320618+00:00",
+"https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/": "2026-12-30T22:01:37.320618+00:00",
+"https://pontospravoar.com/compartilhando-emissoes-paris-rio-de-janeiro-voando-air-france-executiva/": "2026-12-30T22:01:37.320618+00:00",
+"https://passageirodeprimeira.com/ganhe-milhas-suficientes-emitindo-voo-fernando-noronha-comprar-bicicleta-ergometrica-shopping-smiles/": "2026-12-30T22:01:37.320618+00:00"
 },
 "falhas": {},
 "sites": [
@@ -262,7 +271,7 @@
 "uso": {
 "dia": "2026-12-30",
 "separadas": 23,
-"total": 26
+"total": 28
 },
 "recentes": [
 {
@@ -7574,7 +7583,515 @@
 "3546"
 ],
 "d": "2026-12-30T18:18:45.694428+00:00"
+},
+{
+"t": [
+"black",
+"cartoe",
+"isenca",
+"legend",
+"master",
+"platin",
+"prorro",
+"rolha",
+"world"
+],
+"x": [
+"adicio",
+"alguma",
+"black",
+"cartoe",
+"client",
+"condic",
+"consul",
+"custo",
+"desde",
+"dezemb",
+"estabe",
+"garraf",
+"isenca",
+"isso",
+"legend",
+"levar",
+"lista",
+"master",
+"partic",
+"platin",
+"possiv",
+"prorro",
+"respei",
+"restau",
+"rolha",
+"sejam",
+"taxa",
+"vantag",
+"vinho",
+"world"
+],
+"nomes": [
+"black",
+"legend",
+"master",
+"platin",
+"world"
+],
+"n": [],
+"nx": [
+"30"
+],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"floria",
+"milhas",
+"ou",
+"paulo",
+"smiles",
+"taxas",
+"trecho",
+"voos"
+],
+"x": [
+"aereas",
+"aeropo",
+"apenas",
+"bons",
+"client",
+"clube",
+"diaman",
+"encont",
+"floria",
+"junho",
+"marco",
+"mas",
+"menor",
+"milhas",
+"nessa",
+"otimos",
+"ou",
+"partir",
+"passag",
+"paulo",
+"precos",
+"rota",
+"smiles",
+"taxas",
+"todos",
+"trecho",
+"valor",
+"viajar",
+"voos"
+],
+"nomes": [
+"floria",
+"paulo",
+"smiles"
+],
+"n": [
+"5500",
+"83"
+],
+"nx": [
+"5500",
+"83"
+],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"ano",
+"anuida",
+"bom",
+"cartao",
+"gratis",
+"muito",
+"nubank",
+"primei",
+"ultrav"
+],
+"x": [
+"acesso",
+"acumul",
+"ano",
+"anuida",
+"banco",
+"boa",
+"bom",
+"cartao",
+"client",
+"digita",
+"gratis",
+"muito",
+"notifi",
+"nubank",
+"oferec",
+"pagar",
+"pontos",
+"precis",
+"primei",
+"promoc",
+"salas",
+"seleci",
+"soment",
+"tarifa",
+"ultrav",
+"vale",
+"vip"
+],
+"nomes": [
+"cartao",
+"nubank",
+"ultrav"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"livelo",
+"milhei",
+"multip",
+"partir",
+"pontos",
+"turbo"
+],
+"x": [
+"acumul",
+"adquir",
+"cada",
+"campan",
+"cartao",
+"cpm",
+"credit",
+"custo",
+"forma",
+"janeir",
+"juros",
+"livelo",
+"meses",
+"mil",
+"milhei",
+"multip",
+"obtido",
+"oferec",
+"ou",
+"pagame",
+"parcel",
+"partir",
+"pix",
+"pontos",
+"possib",
+"rapida",
+"turbin",
+"turbo",
+"ultimo",
+"valida",
+"vezes"
+],
+"nomes": [
+"livelo",
+"turbo"
+],
+"n": [
+"15",
+"3038"
+],
+"nx": [
+"12",
+"15",
+"3038",
+"3100",
+"4"
+],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"bonus",
+"client",
+"oferec",
+"revolu",
+"revpoi"
+],
+"x": [
+"abaixo",
+"abrir",
+"abrire",
+"basta",
+"bonus",
+"cartao",
+"client",
+"conta",
+"detalh",
+"exclus",
+"ganhar",
+"gastar",
+"global",
+"leitor",
+"link",
+"nao",
+"oferec",
+"partic",
+"pelo",
+"pontos",
+"pra",
+"promoc",
+"revolu",
+"revpoi",
+"simple",
+"voar"
+],
+"nomes": [
+"revolu",
+"revpoi"
+],
+"n": [
+"3000"
+],
+"nx": [
+"150",
+"3000"
+],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"accor",
+"all",
+"assina",
+"combin",
+"conhec",
+"las",
+"video",
+"youtub"
+],
+"x": [
+"accor",
+"all",
+"aprese",
+"assina",
+"cair",
+"combin",
+"conhec",
+"econom",
+"ecossi",
+"estrat",
+"explic",
+"forma",
+"lais",
+"las",
+"limite",
+"noites",
+"pegadi",
+"pontos",
+"possiv",
+"pra",
+"roani",
+"status",
+"subir",
+"todas",
+"video",
+"voar",
+"youtub"
+],
+"nomes": [
+"accor",
+"all",
+"conhec",
+"youtub"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"execut",
+"frankf",
+"latam",
+"mil",
+"milhas",
+"partir",
+"pass",
+"taxas",
+"voe"
+],
+"x": [
+"alerta",
+"bilhet",
+"classe",
+"direto",
+"dispon",
+"econom",
+"emissa",
+"encont",
+"execut",
+"feita",
+"fra",
+"frankf",
+"gig",
+"grupos",
+"ida",
+"janeir",
+"latam",
+"mil",
+"milhas",
+"nossas",
+"partir",
+"pass",
+"pesqui",
+"pp",
+"rio",
+"taxas",
+"voe",
+"volta",
+"whatsa"
+],
+"nomes": [
+"execut",
+"frankf",
+"latam",
+"pass"
+],
+"n": [
+"199000"
+],
+"nx": [
+"199000",
+"199381"
+],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"air",
+"compar",
+"emisso",
+"execut",
+"france",
+"janeir",
+"paris",
+"rio",
+"voando"
+],
+"x": [
+"af",
+"air",
+"aqui",
+"blue",
+"classe",
+"compar",
+"contin",
+"dando",
+"emisso",
+"execut",
+"falar",
+"flying",
+"france",
+"iremos",
+"janeir",
+"leitor",
+"milhas",
+"neste",
+"paris",
+"pelo",
+"pontos",
+"post",
+"pra",
+"progra",
+"realiz",
+"ricard",
+"rio",
+"sendo",
+"sequen",
+"serie",
+"utiliz",
+"viagem",
+"voando",
+"voar"
+],
+"nomes": [
+"air",
+"emisso",
+"france",
+"janeir",
+"paris",
+"rio"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"bicicl",
+"compra",
+"emitin",
+"ergome",
+"fernan",
+"ganhe",
+"milhas",
+"noronh",
+"shoppi",
+"smiles",
+"sufici",
+"voo"
+],
+"x": [
+"adquir",
+"amanha",
+"bicicl",
+"bonifi",
+"casa",
+"compra",
+"difere",
+"emitin",
+"ergome",
+"fen",
+"fernan",
+"ganhe",
+"gasto",
+"gru",
+"lojas",
+"materi",
+"milhas",
+"mostra",
+"nesta",
+"noronh",
+"oferec",
+"parcei",
+"paulo",
+"pensan",
+"possiv",
+"produt",
+"quem",
+"real",
+"resgat",
+"shoppi",
+"smiles",
+"sufici",
+"te",
+"trecho",
+"treina",
+"vamos",
+"vendid",
+"voo"
+],
+"nomes": [
+"fernan",
+"noronh",
+"shoppi",
+"smiles"
+],
+"n": [],
+"nx": [
+"17",
+"31"
+],
+"d": "2026-12-30T22:01:37.320618+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-30T18:18:45.694428+00:00"
+"ultimo_grupo": "2026-12-30T22:01:37.320618+00:00"
 }
