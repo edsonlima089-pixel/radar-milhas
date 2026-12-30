@@ -219,7 +219,12 @@
 "https://www.cartoesmilhaseviagens.com.br/viagens/classe-executiva-retrospectiva-2026-de-gabriel-dias-com-113-voos/": "2026-12-30T11:20:47.617704+00:00",
 "https://www.cartoesmilhaseviagens.com.br/geral/retrospectiva-2026-as-melhores-noticias-do-mercado-de-cartoes-de-credito/": "2026-12-30T12:03:04.790930+00:00",
 "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-promocoes-de-adesao-de-cartao-de-credito/": "2026-12-30T12:03:04.790930+00:00",
-"https://pontospravoar.com/w-premium-reinaugura-salas-vip-reformadas-em-recife-e-cuiaba/": "2026-12-30T12:03:04.790930+00:00"
+"https://pontospravoar.com/w-premium-reinaugura-salas-vip-reformadas-em-recife-e-cuiaba/": "2026-12-30T12:03:04.790930+00:00",
+"https://passageirodeprimeira.com/ultimo-dia-clientes-diamante-azul-fidelidade-emitirem-passagem-cortesia/": "2026-12-30T12:58:12.806511+00:00",
+"https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/": "2026-12-30T12:58:12.806511+00:00",
+"https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/": "2026-12-30T12:58:12.806511+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26": "2026-12-30T12:58:12.806511+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/exclusivo-novo-lounge-azul-em-viracopos-esta-quase-pronto-veja-as-primeiras-fotos/": "2026-12-30T12:58:12.806511+00:00"
 },
 "falhas": {},
 "sites": [
@@ -232,8 +237,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 6,
-"total": 7
+"separadas": 9,
+"total": 10
 },
 "recentes": [
 {
@@ -6402,6 +6407,155 @@
 "24"
 ],
 "d": "2026-12-30T12:03:04.790930+00:00"
+},
+{
+"t": [
+"bruxel",
+"latam",
+"mil",
+"milhas",
+"partir",
+"pass",
+"voe"
+],
+"x": [
+"alerta",
+"bilhet",
+"bru",
+"bruxel",
+"direto",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"grupos",
+"ida",
+"latam",
+"mil",
+"milhas",
+"operad",
+"partir",
+"pass",
+"pela",
+"pp",
+"rec",
+"recife",
+"taxas",
+"voe",
+"volta",
+"voos",
+"whatsa"
+],
+"nomes": [
+"bruxel",
+"latam",
+"pass"
+],
+"n": [
+"55000"
+],
+"nx": [
+"55000",
+"55535"
+],
+"d": "2026-12-30T12:58:12.806511+00:00"
+},
+{
+"t": [
+"direto",
+"jerico",
+"latam",
+"mil",
+"milhas",
+"partir",
+"paulo",
+"trecho",
+"voos"
+],
+"x": [
+"abaixo",
+"aereas",
+"aeropo",
+"agosto",
+"aprove",
+"aqui",
+"clique",
+"direto",
+"dispon",
+"estao",
+"ida",
+"janeir",
+"jerico",
+"latam",
+"maio",
+"mil",
+"milhas",
+"novemb",
+"outubr",
+"partir",
+"pass",
+"passag",
+"paulo",
+"setemb",
+"taxas",
+"trecho",
+"valore",
+"viagen",
+"viajar",
+"voo",
+"voos"
+],
+"nomes": [
+"jerico",
+"latam",
+"paulo"
+],
+"n": [
+"11000"
+],
+"nx": [
+"11000"
+],
+"d": "2026-12-30T12:58:12.806511+00:00"
+},
+{
+"t": [
+"azul",
+"exclus",
+"fotos",
+"lounge",
+"primei",
+"pronto",
+"quase",
+"viraco"
+],
+"x": [
+"admini",
+"aeropo",
+"azul",
+"exclus",
+"final",
+"fotos",
+"group",
+"lounge",
+"plaza",
+"premiu",
+"primei",
+"pronto",
+"quase",
+"reform",
+"reta",
+"tera",
+"viraco"
+],
+"nomes": [
+"azul",
+"lounge",
+"viraco"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T12:58:12.806511+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-30T11:20:47.617704+00:00"
