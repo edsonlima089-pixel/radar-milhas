@@ -230,7 +230,12 @@
 "https://www.melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-pass-dez26": "2026-12-30T14:01:49.319516+00:00",
 "https://www.melhorescartoes.com.br/shell-box-cupom-desconto-30dez26.html": "2026-12-30T14:01:49.319516+00:00",
 "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-vip-no-argentina-open-2027-com-resgate-a-partir-de-75-mil-pontos/": "2026-12-30T14:01:49.319516+00:00",
-"https://www.melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26": "2026-12-30T14:01:49.319516+00:00"
+"https://www.melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26": "2026-12-30T14:01:49.319516+00:00",
+"https://pontospravoar.com/itau-altera-acessos-as-salas-vip-dos-cartoes-azul-e-latam-pass/": "2026-12-30T14:56:05.556066+00:00",
+"https://passageirodeprimeira.com/ultima-chance-de-garantir-ate-us-100-de-cashback-na-nomad/": "2026-12-30T14:56:05.556066+00:00",
+"https://www.cartoesmilhaseviagens.com.br/milhas/transferencia-bonificada-outubro-novembro-e-dezembro-2026/": "2026-12-30T14:56:05.556066+00:00",
+"https://www.cartoesmilhaseviagens.com.br/geral/retrospectiva-2026-as-maiores-exclusividades-do-cmv/": "2026-12-30T14:56:05.556066+00:00",
+"https://www.melhorescartoes.com.br/cupons-riachuelo-ate-40-off-30dez26.html": "2026-12-30T14:56:05.556066+00:00"
 },
 "falhas": {},
 "sites": [
@@ -243,8 +248,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 14,
-"total": 15
+"separadas": 15,
+"total": 17
 },
 "recentes": [
 {
@@ -6846,7 +6851,130 @@
 "5000"
 ],
 "d": "2026-12-30T14:01:49.319516+00:00"
+},
+{
+"t": [
+"bonifi",
+"dezemb",
+"novemb",
+"outubr",
+"transf"
+],
+"x": [
+"aconte",
+"bonifi",
+"dezemb",
+"histor",
+"novemb",
+"outubr",
+"pontos",
+"transf"
+],
+"nomes": [],
+"n": [],
+"nx": [],
+"d": "2026-12-30T14:56:05.556066+00:00"
+},
+{
+"t": [
+"cmv",
+"exclus",
+"maiore",
+"retros"
+],
+"x": [
+"anteci",
+"bancos",
+"cartoe",
+"cmv",
+"credit",
+"exclus",
+"fideli",
+"inform",
+"maiore",
+"milhas",
+"notici",
+"progra",
+"relemb",
+"retros",
+"salas",
+"viagen",
+"vip"
+],
+"nomes": [
+"cmv"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T14:56:05.556066+00:00"
+},
+{
+"t": [
+"ativos",
+"cupons",
+"garant",
+"mil",
+"off",
+"pecas",
+"riachu",
+"seleci"
+],
+"x": [
+"acabad",
+"achou",
+"acoes",
+"alguns",
+"ano",
+"anteci",
+"ativos",
+"carnav",
+"compra",
+"cupons",
+"data",
+"deles",
+"disso",
+"dupla",
+"embora",
+"garant",
+"grande",
+"lojas",
+"look",
+"marcad",
+"mil",
+"nada",
+"nao",
+"off",
+"ou",
+"pecas",
+"poucas",
+"primei",
+"promoc",
+"quem",
+"quer",
+"riachu",
+"seja",
+"seleci",
+"sites",
+"tinham",
+"verao"
+],
+"nomes": [
+"garant",
+"off",
+"riachu"
+],
+"n": [
+"40",
+"4000",
+"5"
+],
+"nx": [
+"40",
+"4000",
+"5"
+],
+"d": "2026-12-30T14:56:05.556066+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-30T11:20:47.617704+00:00"
+"ultimo_grupo": "2026-12-30T14:56:05.556066+00:00"
 }
