@@ -212,7 +212,11 @@
 "https://www.cartoesmilhaseviagens.com.br/cartoes/mastercard-platinum-novos-beneficios-2027/": "2026-12-29T22:40:46.198434+00:00",
 "https://pontospravoar.com/seguro-viagem-assist-card-ate-60-porcento-desconto-acumulo-pontos-livelo/": "2026-12-29T23:20:29.051269+00:00",
 "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/": "2026-12-30T01:00:42.215607+00:00",
-"https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/": "2026-12-30T01:00:42.215607+00:00"
+"https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/": "2026-12-30T01:00:42.215607+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/mastercard-prorroga-beneficio-de-rolha-gratis-em-restaurantes-ate-final-de-2027/": "2026-12-30T11:20:47.617704+00:00",
+"https://pontospravoar.com/hoteis-rio-de-janeiro-aproveite-diarias-216-reais/": "2026-12-30T11:20:47.617704+00:00",
+"https://passageirodeprimeira.com/quais-salas-vip-de-guarulhos-aceitam-loungekey-priority-pass-e-dragonpass/": "2026-12-30T11:20:47.617704+00:00",
+"https://www.cartoesmilhaseviagens.com.br/viagens/classe-executiva-retrospectiva-2026-de-gabriel-dias-com-113-voos/": "2026-12-30T11:20:47.617704+00:00"
 },
 "falhas": {},
 "sites": [
@@ -225,8 +229,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 0,
-"total": 0
+"separadas": 3,
+"total": 4
 },
 "recentes": [
 {
@@ -6116,7 +6120,171 @@
 "165"
 ],
 "d": "2026-12-30T01:00:42.215607+00:00"
+},
+{
+"t": [
+"benefi",
+"final",
+"gratis",
+"master",
+"prorro",
+"restau",
+"rolha"
+],
+"x": [
+"benefi",
+"cartoe",
+"dezemb",
+"elegiv",
+"final",
+"gratis",
+"isenca",
+"lista",
+"master",
+"prorro",
+"regras",
+"restau",
+"rolha",
+"taxa"
+],
+"nomes": [
+"master"
+],
+"n": [],
+"nx": [
+"195"
+],
+"d": "2026-12-30T11:20:47.617704+00:00"
+},
+{
+"t": [
+"diaria",
+"hoteis",
+"janeir",
+"partir",
+"rio"
+],
+"x": [
+"accor",
+"ajudar",
+"altern",
+"compro",
+"confer",
+"diaria",
+"difere",
+"fim",
+"hoteis",
+"janeir",
+"lazer",
+"melhor",
+"oferec",
+"ou",
+"partir",
+"planej",
+"possib",
+"profis",
+"quais",
+"rio",
+"roteir",
+"seguir",
+"seja",
+"seleci",
+"semana",
+"viagem"
+],
+"nomes": [
+"janeir",
+"rio"
+],
+"n": [
+"216"
+],
+"nx": [
+"216"
+],
+"d": "2026-12-30T11:20:47.617704+00:00"
+},
+{
+"t": [
+"aceita",
+"dragon",
+"guarul",
+"lounge",
+"pass",
+"priori",
+"quais",
+"salas",
+"vip"
+],
+"x": [
+"aceita",
+"acesso",
+"cada",
+"dragon",
+"fica",
+"guarul",
+"lounge",
+"oito",
+"onde",
+"pass",
+"priori",
+"quais",
+"regras",
+"salas",
+"sete",
+"vip"
+],
+"nomes": [
+"dragon",
+"guarul",
+"lounge",
+"pass",
+"priori",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T11:20:47.617704+00:00"
+},
+{
+"t": [
+"classe",
+"execut",
+"gabrie",
+"retros",
+"voos"
+],
+"x": [
+"ano",
+"cinco",
+"classe",
+"contin",
+"execut",
+"experi",
+"extrao",
+"gabrie",
+"mil",
+"milhas",
+"pontos",
+"quilom",
+"retros",
+"transf",
+"voos"
+],
+"nomes": [
+"execut",
+"gabrie"
+],
+"n": [
+"113"
+],
+"nx": [
+"113",
+"175000",
+"21"
+],
+"d": "2026-12-30T11:20:47.617704+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-30T01:00:42.215607+00:00"
+"ultimo_grupo": "2026-12-30T11:20:47.617704+00:00"
 }
