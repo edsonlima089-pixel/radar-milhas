@@ -237,7 +237,12 @@
 "https://www.cartoesmilhaseviagens.com.br/geral/retrospectiva-2026-as-maiores-exclusividades-do-cmv/": "2026-12-30T14:56:05.556066+00:00",
 "https://www.melhorescartoes.com.br/cupons-riachuelo-ate-40-off-30dez26.html": "2026-12-30T14:56:05.556066+00:00",
 "https://pontospravoar.com/shell-box-oferece-ate-7-reais-desconto-abastecimento-neste-fim-ano/": "2026-12-30T15:53:13.368775+00:00",
-"https://passageirodeprimeira.com/sao-paulo-para-lisboa-classe-executiva-a-partir-194-mil-milhas-latam-pass-taxas/": "2026-12-30T15:53:13.368775+00:00"
+"https://passageirodeprimeira.com/sao-paulo-para-lisboa-classe-executiva-a-partir-194-mil-milhas-latam-pass-taxas/": "2026-12-30T15:53:13.368775+00:00",
+"https://passageirodeprimeira.com/clientes-diamante-do-azul-fidelidade-tem-ate-hoje-para-emitir-a-passagem-cortesia/": "2026-12-30T16:51:42.676742+00:00",
+"https://www.melhorescartoes.com.br/ofertas-relampago-mercado-livre-30dez26.html": "2026-12-30T16:51:42.676742+00:00",
+"https://passageirodeprimeira.com/hoteis-foz-do-iguacu-com-ate-33-desconto-6-off-nosso-cupom-exclusivo-hoteis-com/": "2026-12-30T16:51:42.676742+00:00",
+"https://pontospravoar.com/alerta-ppv-viaje-brasil-2027-5900-milhas-smiles/": "2026-12-30T16:51:42.676742+00:00",
+"https://www.melhorescartoes.com.br/itau-mudanca-acesso-sala-vip-dez26.html": "2026-12-30T16:51:42.676742+00:00"
 },
 "falhas": {},
 "sites": [
@@ -250,8 +255,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 17,
-"total": 19
+"separadas": 21,
+"total": 23
 },
 "recentes": [
 {
@@ -7084,6 +7089,222 @@
 "194451"
 ],
 "d": "2026-12-30T15:53:13.368775+00:00"
+},
+{
+"t": [
+"limita",
+"livre",
+"mercad",
+"oferta",
+"partir",
+"relamp",
+"tempo"
+],
+"x": [
+"abaixo",
+"ano",
+"aprove",
+"basta",
+"catego",
+"clicar",
+"confer",
+"divers",
+"especi",
+"esport",
+"lazer",
+"limita",
+"livre",
+"mercad",
+"moda",
+"muito",
+"nessa",
+"oferta",
+"oportu",
+"partir",
+"precos",
+"produt",
+"relamp",
+"seleca",
+"tabela",
+"tempo",
+"ver"
+],
+"nomes": [
+"livre",
+"mercad"
+],
+"n": [
+"30",
+"7"
+],
+"nx": [
+"30",
+"3099",
+"7"
+],
+"d": "2026-12-30T16:51:42.676742+00:00"
+},
+{
+"t": [
+"cupom",
+"descon",
+"exclus",
+"foz",
+"hoteis",
+"iguacu",
+"nosso",
+"off"
+],
+"x": [
+"alem",
+"aprese",
+"aprove",
+"cupom",
+"descon",
+"exclus",
+"foz",
+"hoteis",
+"iguacu",
+"juros",
+"materi",
+"nesta",
+"nosso",
+"oferta",
+"off",
+"parcel",
+"possiv",
+"pp",
+"vamos"
+],
+"nomes": [
+"foz",
+"hoteis",
+"iguacu"
+],
+"n": [
+"33",
+"6"
+],
+"nx": [
+"12",
+"33",
+"5",
+"6"
+],
+"d": "2026-12-30T16:51:42.676742+00:00"
+},
+{
+"t": [
+"alerta",
+"brasil",
+"milhas",
+"partir",
+"pelo",
+"ppv",
+"smiles",
+"viaje"
+],
+"x": [
+"alerta",
+"ano",
+"apenas",
+"boas",
+"brasil",
+"chegan",
+"datas",
+"desta",
+"destin",
+"dispon",
+"edicao",
+"encont",
+"feira",
+"fim",
+"mas",
+"milhas",
+"nacion",
+"oportu",
+"organi",
+"partir",
+"passag",
+"pelo",
+"ppv",
+"preten",
+"proxim",
+"quarta",
+"quem",
+"seleci",
+"smiles",
+"taxas",
+"viagen",
+"viajar",
+"viaje",
+"voos"
+],
+"nomes": [
+"brasil",
+"ppv",
+"smiles",
+"viaje"
+],
+"n": [
+"5900"
+],
+"nx": [
+"5900"
+],
+"d": "2026-12-30T16:51:42.676742+00:00"
+},
+{
+"t": [
+"acesso",
+"cartao",
+"itau",
+"muda",
+"salas",
+"vip"
+],
+"x": [
+"acesso",
+"adicio",
+"aplica",
+"app",
+"banco",
+"cartao",
+"cartoe",
+"client",
+"code",
+"comeco",
+"comuni",
+"direta",
+"entrad",
+"exclus",
+"feita",
+"forma",
+"gerado",
+"gratui",
+"itau",
+"janeir",
+"meio",
+"muda",
+"mudanc",
+"novida",
+"partic",
+"partir",
+"pelo",
+"qr",
+"salas",
+"sera",
+"tambem",
+"vale",
+"vip"
+],
+"nomes": [
+"itau",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-30T16:51:42.676742+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-30T14:56:05.556066+00:00"
