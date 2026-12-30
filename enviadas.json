@@ -216,7 +216,10 @@
 "https://www.cartoesmilhaseviagens.com.br/cartoes/mastercard-prorroga-beneficio-de-rolha-gratis-em-restaurantes-ate-final-de-2027/": "2026-12-30T11:20:47.617704+00:00",
 "https://pontospravoar.com/hoteis-rio-de-janeiro-aproveite-diarias-216-reais/": "2026-12-30T11:20:47.617704+00:00",
 "https://passageirodeprimeira.com/quais-salas-vip-de-guarulhos-aceitam-loungekey-priority-pass-e-dragonpass/": "2026-12-30T11:20:47.617704+00:00",
-"https://www.cartoesmilhaseviagens.com.br/viagens/classe-executiva-retrospectiva-2026-de-gabriel-dias-com-113-voos/": "2026-12-30T11:20:47.617704+00:00"
+"https://www.cartoesmilhaseviagens.com.br/viagens/classe-executiva-retrospectiva-2026-de-gabriel-dias-com-113-voos/": "2026-12-30T11:20:47.617704+00:00",
+"https://www.cartoesmilhaseviagens.com.br/geral/retrospectiva-2026-as-melhores-noticias-do-mercado-de-cartoes-de-credito/": "2026-12-30T12:03:04.790930+00:00",
+"https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-promocoes-de-adesao-de-cartao-de-credito/": "2026-12-30T12:03:04.790930+00:00",
+"https://pontospravoar.com/w-premium-reinaugura-salas-vip-reformadas-em-recife-e-cuiaba/": "2026-12-30T12:03:04.790930+00:00"
 },
 "falhas": {},
 "sites": [
@@ -229,8 +232,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-30",
-"separadas": 3,
-"total": 4
+"separadas": 6,
+"total": 7
 },
 "recentes": [
 {
@@ -6284,6 +6287,121 @@
 "21"
 ],
 "d": "2026-12-30T11:20:47.617704+00:00"
+},
+{
+"t": [
+"cartoe",
+"credit",
+"melhor",
+"mercad",
+"notici",
+"retros"
+],
+"x": [
+"benefi",
+"cartoe",
+"cashba",
+"credit",
+"gabrie",
+"melhor",
+"mercad",
+"notici",
+"novida",
+"oportu",
+"pontua",
+"positi",
+"princi",
+"relemb",
+"retros",
+"viajan"
+],
+"nomes": [],
+"n": [],
+"nx": [],
+"d": "2026-12-30T12:03:04.790930+00:00"
+},
+{
+"t": [
+"adesao",
+"cartao",
+"credit",
+"melhor",
+"promoc",
+"retros"
+],
+"x": [
+"adesao",
+"anuida",
+"bancos",
+"bonus",
+"cartao",
+"credit",
+"isenca",
+"melhor",
+"mil",
+"oferta",
+"pontos",
+"princi",
+"promoc",
+"retros"
+],
+"nomes": [],
+"n": [],
+"nx": [
+"120000"
+],
+"d": "2026-12-30T12:03:04.790930+00:00"
+},
+{
+"t": [
+"cuiaba",
+"premiu",
+"recife",
+"reform",
+"reinau",
+"salas",
+"vip"
+],
+"x": [
+"acesso",
+"aeropo",
+"amplia",
+"coloco",
+"cuiaba",
+"duas",
+"encerr",
+"fideli",
+"foram",
+"format",
+"funcio",
+"ganham",
+"group",
+"horas",
+"median",
+"modern",
+"operac",
+"possue",
+"premiu",
+"progra",
+"recent",
+"recife",
+"reform",
+"reinau",
+"salas",
+"teste",
+"vip"
+],
+"nomes": [
+"cuiaba",
+"premiu",
+"recife",
+"vip"
+],
+"n": [],
+"nx": [
+"24"
+],
+"d": "2026-12-30T12:03:04.790930+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-30T11:20:47.617704+00:00"
