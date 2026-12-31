@@ -260,7 +260,9 @@
 "https://passageirodeprimeira.com/ganhe-milhas-suficientes-emitindo-voo-fernando-noronha-comprar-bicicleta-ergometrica-shopping-smiles/": "2026-12-30T22:01:37.320618+00:00",
 "https://pontospravoar.com/quer-viajar-milhas-conheca-grupo-emissoes-ppv/": "2026-12-30T23:23:13.034151+00:00",
 "https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/": "2026-12-31T01:27:13.580862+00:00",
-"https://www.cartoesmilhaseviagens.com.br/salas-vip/brt-lounges-no-aeroporto-de-confins-lado-terra/": "2026-12-31T10:36:42.523878+00:00"
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/brt-lounges-no-aeroporto-de-confins-lado-terra/": "2026-12-31T10:36:42.523878+00:00",
+"https://passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas/": "2026-12-31T11:28:05.215356+00:00",
+"https://pontospravoar.com/planeje-viagem-nordeste-hoteis-219-reais/": "2026-12-31T11:28:05.215356+00:00"
 },
 "falhas": {},
 "sites": [
@@ -273,8 +275,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 1,
-"total": 1
+"separadas": 3,
+"total": 3
 },
 "recentes": [
 {
@@ -8190,6 +8192,108 @@
 "n": [],
 "nx": [],
 "d": "2026-12-31T10:36:42.523878+00:00"
+},
+{
+"t": [
+"acumul",
+"aprove",
+"bonifi",
+"milhas",
+"transf"
+],
+"x": [
+"acumul",
+"aereas",
+"aprove",
+"atento",
+"bonifi",
+"bonus",
+"campan",
+"compan",
+"compar",
+"esfera",
+"excele",
+"extras",
+"fique",
+"forma",
+"gastan",
+"livelo",
+"maximi",
+"milhas",
+"multip",
+"oferec",
+"pontos",
+"possiv",
+"progra",
+"promoc",
+"quem",
+"quer",
+"recebe",
+"resgat",
+"saldo",
+"transf",
+"vantaj",
+"viajar"
+],
+"nomes": [],
+"n": [],
+"nx": [],
+"d": "2026-12-31T11:28:05.215356+00:00"
+},
+{
+"t": [
+"hoteis",
+"nordes",
+"partir",
+"pelo",
+"planej",
+"viagem"
+],
+"x": [
+"ajudar",
+"aracaj",
+"brasil",
+"busca",
+"comece",
+"cultur",
+"descan",
+"destin",
+"diaria",
+"gastro",
+"hoteis",
+"incriv",
+"joao",
+"maceio",
+"moment",
+"natal",
+"nordes",
+"nossa",
+"opcoes",
+"organi",
+"partir",
+"pelo",
+"pessoa",
+"planej",
+"praias",
+"proxim",
+"quem",
+"reune",
+"roteir",
+"seleci",
+"sequen",
+"sugest",
+"viagem"
+],
+"nomes": [
+"nordes"
+],
+"n": [
+"219"
+],
+"nx": [
+"219"
+],
+"d": "2026-12-31T11:28:05.215356+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-31T01:27:13.580862+00:00"
