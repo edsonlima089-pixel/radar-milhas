@@ -258,7 +258,8 @@
 "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/": "2026-12-30T22:01:37.320618+00:00",
 "https://pontospravoar.com/compartilhando-emissoes-paris-rio-de-janeiro-voando-air-france-executiva/": "2026-12-30T22:01:37.320618+00:00",
 "https://passageirodeprimeira.com/ganhe-milhas-suficientes-emitindo-voo-fernando-noronha-comprar-bicicleta-ergometrica-shopping-smiles/": "2026-12-30T22:01:37.320618+00:00",
-"https://pontospravoar.com/quer-viajar-milhas-conheca-grupo-emissoes-ppv/": "2026-12-30T23:23:13.034151+00:00"
+"https://pontospravoar.com/quer-viajar-milhas-conheca-grupo-emissoes-ppv/": "2026-12-30T23:23:13.034151+00:00",
+"https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/": "2026-12-31T01:27:13.580862+00:00"
 },
 "falhas": {},
 "sites": [
@@ -272,7 +273,7 @@
 "uso": {
 "dia": "2026-12-30",
 "separadas": 23,
-"total": 28
+"total": 29
 },
 "recentes": [
 {
@@ -8092,7 +8093,63 @@
 "31"
 ],
 "d": "2026-12-30T22:01:37.320618+00:00"
+},
+{
+"t": [
+"alerta",
+"azul",
+"fideli",
+"intern",
+"partir",
+"passag",
+"pontos",
+"ppv"
+],
+"x": [
+"alerta",
+"ano",
+"azul",
+"comece",
+"desta",
+"destin",
+"dispon",
+"edicao",
+"emisso",
+"encont",
+"exteri",
+"feira",
+"fideli",
+"intern",
+"meses",
+"organi",
+"partir",
+"passag",
+"planej",
+"pontos",
+"ppv",
+"proxim",
+"quarta",
+"seleci",
+"tal",
+"taxas",
+"termin",
+"trecho",
+"viagem",
+"viagen"
+],
+"nomes": [
+"azul",
+"fideli",
+"ppv"
+],
+"n": [
+"18200"
+],
+"nx": [
+"18200"
+],
+"d": "2026-12-31T01:27:13.580862+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-30T22:01:37.320618+00:00"
+"ultimo_grupo": "2026-12-31T01:27:13.580862+00:00"
 }
