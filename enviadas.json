@@ -292,7 +292,9 @@
 "https://www.melhoresdestinos.com.br/roma-galerias-subterraneas.html": "2026-12-31T15:26:14.471066+00:00",
 "https://www.melhoresdestinos.com.br/retrospectiva-2026-noticias-viagem.html": "2026-12-31T15:26:14.471066+00:00",
 "https://www.cartoesmilhaseviagens.com.br/contas/revolut-melhor-dia-comprar-moeda-estrangeira/": "2026-12-31T15:26:14.471066+00:00",
-"https://www.melhoresdestinos.com.br/praias-improprias-banho-litoral-sp-reveillon-2027.html": "2026-12-31T15:26:14.471066+00:00"
+"https://www.melhoresdestinos.com.br/praias-improprias-banho-litoral-sp-reveillon-2027.html": "2026-12-31T15:26:14.471066+00:00",
+"https://pontospravoar.com/termine-ano-acumulando-pontos-livelo-oferece-ate-15-pontos-real-parceiros/": "2026-12-31T16:26:10.774942+00:00",
+"https://passageirodeprimeira.com/hoteis-mexico-com-ate-72-desconto-explorar-praias-cultura-historia/": "2026-12-31T16:26:10.774942+00:00"
 },
 "falhas": {},
 "sites": [
@@ -305,8 +307,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 22,
-"total": 24
+"separadas": 23,
+"total": 25
 },
 "recentes": [
 {
@@ -9799,6 +9801,52 @@
 "58"
 ],
 "d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"cultur",
+"descon",
+"explor",
+"histor",
+"hoteis",
+"mexico",
+"praias"
+],
+"x": [
+"alem",
+"aprese",
+"aprove",
+"cultur",
+"cupom",
+"descon",
+"exclus",
+"explor",
+"histor",
+"hoteis",
+"juros",
+"materi",
+"mexico",
+"nesta",
+"oferta",
+"parcel",
+"possiv",
+"pp",
+"praias",
+"vamos"
+],
+"nomes": [
+"mexico"
+],
+"n": [
+"72"
+],
+"nx": [
+"12",
+"5",
+"6",
+"72"
+],
+"d": "2026-12-31T16:26:10.774942+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-31T15:26:14.471066+00:00"
