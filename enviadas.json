@@ -268,7 +268,17 @@
 "https://www.melhorescartoes.com.br/picpay-smiles-parceria-dez26.html": "2026-12-31T12:21:27.023377+00:00",
 "https://www.melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html": "2026-12-31T12:21:27.023377+00:00",
 "https://passageirodeprimeira.com/porto-bank-oferece-sobremesa-gratis-no-bottega-bernacca/": "2026-12-31T12:21:27.023377+00:00",
-"https://pontospravoar.com/resgate-sua-passagem-cortesia-da-azul-hoje/": "2026-12-31T12:21:27.023377+00:00"
+"https://pontospravoar.com/resgate-sua-passagem-cortesia-da-azul-hoje/": "2026-12-31T12:21:27.023377+00:00",
+"https://pontospravoar.com/ultimo-dia-ganhe-ate-17-milhas-real-gasto-shopping-smiles/": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhoresdestinos.com.br/milhas/promocao-nomad-azul-31dez26": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhoresdestinos.com.br/promocao/caribe-amazonico-voos-santarem-809": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhoresdestinos.com.br/promocao/africa-do-sul-bom-preco-cape-town-3058": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhoresdestinos.com.br/promocao/ultima-hora-cvc-voos-nacionais-janeiro-505": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhoresdestinos.com.br/promocao/diversao-olimpia-diarias-wyndham-engoy-510": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhorescartoes.com.br/prorroga-pontuacao-extra-cartoes-azul-clube-dez26.html": "2026-12-31T13:28:50.917222+00:00",
+"https://www.melhorescartoes.com.br/promocoes-terminam-hoje-31dez26.html": "2026-12-31T13:28:50.917222+00:00",
+"https://passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas/": "2026-12-31T13:28:50.917222+00:00"
 },
 "falhas": {},
 "sites": [
@@ -281,8 +291,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 6,
-"total": 7
+"separadas": 14,
+"total": 15
 },
 "recentes": [
 {
@@ -8552,6 +8562,487 @@
 "31"
 ],
 "d": "2026-12-31T12:21:27.023377+00:00"
+},
+{
+"t": [
+"alter",
+"amazon",
+"caribe",
+"chao",
+"ida",
+"partir",
+"santar",
+"volta",
+"voos"
+],
+"x": [
+"aereas",
+"agua",
+"alem",
+"alter",
+"amazon",
+"azul",
+"caribe",
+"chao",
+"doce",
+"entrad",
+"gol",
+"ida",
+"latam",
+"litora",
+"nossa",
+"partir",
+"passag",
+"pelas",
+"pensou",
+"pesqui",
+"porta",
+"praias",
+"reune",
+"saindo",
+"santar",
+"tarifa",
+"trocar",
+"volta",
+"voos"
+],
+"nomes": [
+"alter",
+"chao",
+"santar",
+"voos"
+],
+"n": [
+"809"
+],
+"nx": [
+"809"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"africa",
+"bom",
+"cabo",
+"cidade",
+"direto",
+"ida",
+"partir",
+"preco",
+"sul",
+"volta",
+"voos"
+],
+"x": [
+"aereas",
+"africa",
+"airway",
+"bom",
+"bonito",
+"cabo",
+"cape",
+"cidade",
+"conhec",
+"destin",
+"direto",
+"dispon",
+"encont",
+"estao",
+"excele",
+"fevere",
+"ida",
+"marco",
+"otima",
+"partir",
+"passag",
+"paulo",
+"preco",
+"saindo",
+"south",
+"sul",
+"tarifa",
+"town",
+"viagen",
+"volta",
+"voos"
+],
+"nomes": [
+"cabo",
+"cidade",
+"sul",
+"voos"
+],
+"n": [
+"3058"
+],
+"nx": [
+"3058"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"bagage",
+"cvc",
+"despac",
+"exclus",
+"hora",
+"ida",
+"janeir",
+"nacion",
+"partir",
+"volta",
+"voos"
+],
+"x": [
+"aereas",
+"aereos",
+"bagage",
+"bloque",
+"chamad",
+"cvc",
+"despac",
+"exclus",
+"ferias",
+"fruto",
+"hora",
+"ida",
+"inclus",
+"janeir",
+"juros",
+"nacion",
+"negoci",
+"pagand",
+"parcel",
+"partir",
+"passag",
+"seleca",
+"tarifa",
+"tempo",
+"vezes",
+"viajar",
+"volta",
+"voos"
+],
+"nomes": [
+"cvc"
+],
+"n": [
+"505"
+],
+"nx": [
+"10",
+"505"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"cupom",
+"descon",
+"diaria",
+"divers",
+"enjoy",
+"olimpi",
+"partir",
+"resort",
+"sp",
+"wyndha"
+],
+"x": [
+"adulto",
+"aguas",
+"aquati",
+"atraco",
+"cada",
+"cerca",
+"cidade",
+"comple",
+"crianc",
+"cupom",
+"descan",
+"descon",
+"destin",
+"diaria",
+"divers",
+"encant",
+"enjoy",
+"experi",
+"famili",
+"fazem",
+"ferias",
+"interi",
+"km",
+"lazer",
+"natura",
+"olimpi",
+"ou",
+"parque",
+"partir",
+"paulis",
+"paulo",
+"procur",
+"quente",
+"resort",
+"reune",
+"sp",
+"wyndha"
+],
+"nomes": [
+"enjoy",
+"olimpi",
+"sp",
+"wyndha"
+],
+"n": [
+"510"
+],
+"nx": [
+"430",
+"510"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"azul",
+"gol",
+"ida",
+"latam",
+"nacion",
+"oferta",
+"partir",
+"seleca",
+"ultima",
+"volta",
+"voos"
+],
+"x": [
+"ano",
+"aquela",
+"azul",
+"chegan",
+"conhec",
+"descob",
+"destin",
+"espera",
+"famili",
+"favori",
+"ficou",
+"fim",
+"finalm",
+"gaste",
+"gol",
+"ida",
+"latam",
+"lugar",
+"nacion",
+"nossa",
+"oferta",
+"ou",
+"outros",
+"partir",
+"passag",
+"planos",
+"praia",
+"querem",
+"realiz",
+"rever",
+"seja",
+"seleca",
+"serem",
+"tantos",
+"ultima",
+"viagem",
+"viaje",
+"volta",
+"voltar",
+"voos"
+],
+"nomes": [
+"azul",
+"gol",
+"latam",
+"seleca"
+],
+"n": [
+"260"
+],
+"nx": [
+"260"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"adesao",
+"azul",
+"cartoe",
+"client",
+"clube",
+"extra",
+"itau",
+"mil",
+"pontos",
+"pontua",
+"prorro"
+],
+"x": [
+"acha",
+"acumul",
+"adesao",
+"ano",
+"assina",
+"azul",
+"cartoe",
+"client",
+"clube",
+"comeca",
+"compra",
+"consta",
+"dolar",
+"extra",
+"extras",
+"gasto",
+"inform",
+"intern",
+"isso",
+"itau",
+"marco",
+"mil",
+"oferec",
+"pontos",
+"pontua",
+"possiv",
+"promoc",
+"prorro"
+],
+"nomes": [
+"azul",
+"cartoe",
+"clube",
+"itau"
+],
+"n": [
+"40000",
+"50"
+],
+"nx": [
+"31",
+"40000",
+"50",
+"525"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"acumul",
+"ano",
+"chamad",
+"econom",
+"oferta",
+"pontos"
+],
+"x": [
+"acumul",
+"ano",
+"aprove",
+"chamad",
+"chegam",
+"conta",
+"conver",
+"cupom",
+"dolar",
+"econom",
+"encerr",
+"encher",
+"estao",
+"euro",
+"fim",
+"global",
+"gratis",
+"lojas",
+"mas",
+"milhas",
+"muitos",
+"oferec",
+"oferta",
+"oportu",
+"parcer",
+"pontos",
+"pra",
+"promoc",
+"saldo",
+"tanque",
+"temos",
+"tempo",
+"turbin"
+],
+"nomes": [],
+"n": [
+"6"
+],
+"nx": [
+"6"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"fortal",
+"mil",
+"milhas",
+"paris",
+"partir",
+"smiles",
+"taxas",
+"voe"
+],
+"x": [
+"air",
+"alerta",
+"bilhet",
+"cdg",
+"direto",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"for",
+"fortal",
+"france",
+"grupos",
+"ida",
+"mil",
+"milhas",
+"operad",
+"paris",
+"partir",
+"pela",
+"pp",
+"smiles",
+"taxas",
+"trecho",
+"voe",
+"volta",
+"voos",
+"whatsa"
+],
+"nomes": [
+"fortal",
+"paris",
+"smiles"
+],
+"n": [
+"87000"
+],
+"nx": [
+"87000",
+"87300"
+],
+"d": "2026-12-31T13:28:50.917222+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-31T12:21:27.023377+00:00"
