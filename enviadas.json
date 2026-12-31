@@ -278,7 +278,11 @@
 "https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam": "2026-12-31T13:28:50.917222+00:00",
 "https://www.melhorescartoes.com.br/prorroga-pontuacao-extra-cartoes-azul-clube-dez26.html": "2026-12-31T13:28:50.917222+00:00",
 "https://www.melhorescartoes.com.br/promocoes-terminam-hoje-31dez26.html": "2026-12-31T13:28:50.917222+00:00",
-"https://passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas/": "2026-12-31T13:28:50.917222+00:00"
+"https://passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas/": "2026-12-31T13:28:50.917222+00:00",
+"https://passageirodeprimeira.com/azul-viagens-hoteis-destinos-nacionais-diarias-a-partir-r-307/": "2026-12-31T14:29:02.708770+00:00",
+"https://pontospravoar.com/novos-hoteis-hilton-brasil/": "2026-12-31T14:29:02.708770+00:00",
+"https://passageirodeprimeira.com/ainda-da-tempo-receber-ate-17-milhas-real-gasto-diferentes-parceiros-shopping-smiles/": "2026-12-31T14:29:02.708770+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26": "2026-12-31T14:29:02.708770+00:00"
 },
 "falhas": {},
 "sites": [
@@ -291,8 +295,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 14,
-"total": 15
+"separadas": 18,
+"total": 19
 },
 "recentes": [
 {
@@ -9043,6 +9047,209 @@
 "87300"
 ],
 "d": "2026-12-31T13:28:50.917222+00:00"
+},
+{
+"t": [
+"azul",
+"destin",
+"diaria",
+"hoteis",
+"nacion",
+"partir",
+"viagen"
+],
+"x": [
+"alem",
+"azul",
+"destin",
+"diaria",
+"difere",
+"dispon",
+"estao",
+"gramad",
+"hosped",
+"hoteis",
+"joao",
+"nacion",
+"natal",
+"oferta",
+"opcoes",
+"partir",
+"pessoa",
+"reais",
+"resort",
+"site",
+"viagen"
+],
+"nomes": [
+"azul",
+"viagen"
+],
+"n": [
+"307"
+],
+"nx": [
+"307",
+"30790"
+],
+"d": "2026-12-31T14:29:02.708770+00:00"
+},
+{
+"t": [
+"abrir",
+"brasil",
+"hilton",
+"hoteis",
+"inclui",
+"joao",
+"pessoa",
+"quatro"
+],
+"x": [
+"abrir",
+"amplia",
+"anunci",
+"assina",
+"brasil",
+"ceara",
+"contra",
+"empree",
+"estrei",
+"hilton",
+"honors",
+"hosped",
+"hoteis",
+"inaugu",
+"inclui",
+"joao",
+"marcar",
+"opcoes",
+"paraib",
+"partic",
+"pessoa",
+"previs",
+"progra",
+"quatro",
+"rede",
+"tocant"
+],
+"nomes": [
+"brasil",
+"hilton",
+"joao",
+"pessoa"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T14:29:02.708770+00:00"
+},
+{
+"t": [
+"difere",
+"gasto",
+"milhas",
+"parcei",
+"real",
+"recebe",
+"shoppi",
+"smiles",
+"tempo"
+],
+"x": [
+"compra",
+"dentro",
+"difere",
+"gasto",
+"h59",
+"lojas",
+"milhas",
+"oferec",
+"oferta",
+"parcei",
+"produt",
+"real",
+"recebe",
+"shoppi",
+"smiles",
+"tempo",
+"valida",
+"vendid"
+],
+"nomes": [
+"shoppi",
+"smiles"
+],
+"n": [
+"17"
+],
+"nx": [
+"17",
+"23",
+"31",
+"59"
+],
+"d": "2026-12-31T14:29:02.708770+00:00"
+},
+{
+"t": [
+"classe",
+"datas",
+"execut",
+"fortal",
+"latam",
+"lisboa",
+"mil",
+"milhas",
+"muitas",
+"partir",
+"trecho",
+"voos"
+],
+"x": [
+"abril",
+"acesse",
+"aereas",
+"aeropo",
+"agosto",
+"classe",
+"datas",
+"dispon",
+"execut",
+"fevere",
+"fortal",
+"janeir",
+"latam",
+"lisboa",
+"maio",
+"marco",
+"mil",
+"milhas",
+"muitas",
+"partir",
+"pass",
+"passag",
+"resgat",
+"setemb",
+"site",
+"tarifa",
+"taxas",
+"trecho",
+"viajar",
+"voos"
+],
+"nomes": [
+"fortal",
+"latam",
+"lisboa",
+"voos"
+],
+"n": [
+"182000"
+],
+"nx": [
+"182000"
+],
+"d": "2026-12-31T14:29:02.708770+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-31T12:21:27.023377+00:00"
