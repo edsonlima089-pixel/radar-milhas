@@ -262,7 +262,13 @@
 "https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/": "2026-12-31T01:27:13.580862+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/brt-lounges-no-aeroporto-de-confins-lado-terra/": "2026-12-31T10:36:42.523878+00:00",
 "https://passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas/": "2026-12-31T11:28:05.215356+00:00",
-"https://pontospravoar.com/planeje-viagem-nordeste-hoteis-219-reais/": "2026-12-31T11:28:05.215356+00:00"
+"https://pontospravoar.com/planeje-viagem-nordeste-hoteis-219-reais/": "2026-12-31T11:28:05.215356+00:00",
+"https://passageirodeprimeira.com/ultimo-dia-abra-sua-conta-global-revolut-receba-5-000-pontos/": "2026-12-31T12:21:27.023377+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/sala-vip-mastercard-black-veja-os-bancos-que-exigem-gasto-minimo-em-guarulhos/": "2026-12-31T12:21:27.023377+00:00",
+"https://www.melhorescartoes.com.br/picpay-smiles-parceria-dez26.html": "2026-12-31T12:21:27.023377+00:00",
+"https://www.melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html": "2026-12-31T12:21:27.023377+00:00",
+"https://passageirodeprimeira.com/porto-bank-oferece-sobremesa-gratis-no-bottega-bernacca/": "2026-12-31T12:21:27.023377+00:00",
+"https://pontospravoar.com/resgate-sua-passagem-cortesia-da-azul-hoje/": "2026-12-31T12:21:27.023377+00:00"
 },
 "falhas": {},
 "sites": [
@@ -275,8 +281,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 3,
-"total": 3
+"separadas": 6,
+"total": 7
 },
 "recentes": [
 {
@@ -8294,7 +8300,259 @@
 "219"
 ],
 "d": "2026-12-31T11:28:05.215356+00:00"
+},
+{
+"t": [
+"bancos",
+"black",
+"exigem",
+"gasto",
+"guarul",
+"master",
+"minimo",
+"sala",
+"vip"
+],
+"x": [
+"acesso",
+"bancos",
+"black",
+"cada",
+"cartao",
+"condic",
+"cooper",
+"credit",
+"deve",
+"exigem",
+"fintec",
+"gasto",
+"gastos",
+"gratui",
+"guarul",
+"intens",
+"master",
+"minimo",
+"sala",
+"salas",
+"tenden",
+"vez",
+"vip"
+],
+"nomes": [
+"black",
+"guarul",
+"master",
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T12:21:27.023377+00:00"
+},
+{
+"t": [
+"cashba",
+"milhas",
+"novida",
+"permit",
+"picpay",
+"smiles",
+"transf"
+],
+"x": [
+"acumul",
+"aereas",
+"aplica",
+"banco",
+"brasil",
+"cashba",
+"client",
+"compan",
+"comple",
+"conver",
+"digita",
+"dispon",
+"fideli",
+"gol",
+"lista",
+"milhas",
+"novida",
+"parcei",
+"partir",
+"permit",
+"picpay",
+"podem",
+"pontos",
+"princi",
+"progra",
+"saldo",
+"smiles",
+"transf",
+"tres"
+],
+"nomes": [
+"picpay",
+"smiles"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T12:21:27.023377+00:00"
+},
+{
+"t": [
+"compre",
+"livelo",
+"partir",
+"pontos",
+"turbo"
+],
+"x": [
+"assina",
+"client",
+"clube",
+"compre",
+"condic",
+"confor",
+"conseg",
+"custo",
+"especi",
+"feira",
+"janeir",
+"livelo",
+"milhei",
+"multip",
+"nao",
+"oferta",
+"ou",
+"partir",
+"perfil",
+"pontos",
+"segund",
+"todos",
+"turbo",
+"vale",
+"valida",
+"varia"
+],
+"nomes": [
+"livelo",
+"turbo"
+],
+"n": [
+"3038"
+],
+"nx": [
+"3038",
+"4"
+],
+"d": "2026-12-31T12:21:27.023377+00:00"
+},
+{
+"t": [
+"bank",
+"bernac",
+"botteg",
+"gratis",
+"oferec",
+"porto",
+"sobrem"
+],
+"x": [
+"agenda",
+"anteci",
+"aprove",
+"bank",
+"bernac",
+"bom",
+"botteg",
+"cartao",
+"cartoe",
+"client",
+"conta",
+"credit",
+"dispon",
+"fazer",
+"ganhar",
+"gastro",
+"gratis",
+"muito",
+"necess",
+"oferec",
+"pagar",
+"pela",
+"plataf",
+"podem",
+"porto",
+"reserv",
+"restau",
+"sobrem",
+"todas",
+"todos",
+"unidad",
+"utiliz"
+],
+"nomes": [
+"bank",
+"bernac",
+"botteg",
+"porto"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T12:21:27.023377+00:00"
+},
+{
+"t": [
+"azul",
+"chance",
+"cortes",
+"passag",
+"resgat"
+],
+"x": [
+"acompa",
+"azul",
+"benefi",
+"chance",
+"conclu",
+"confer",
+"correr",
+"cortes",
+"cota",
+"data",
+"dele",
+"dentro",
+"depois",
+"dessa",
+"dezemb",
+"direit",
+"emissa",
+"emitir",
+"expira",
+"fideli",
+"levar",
+"nao",
+"pagar",
+"passag",
+"permit",
+"precis",
+"quem",
+"regras",
+"renova",
+"resgat",
+"usada",
+"vale",
+"valida"
+],
+"nomes": [
+"azul",
+"resgat"
+],
+"n": [],
+"nx": [
+"31"
+],
+"d": "2026-12-31T12:21:27.023377+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-31T01:27:13.580862+00:00"
+"ultimo_grupo": "2026-12-31T12:21:27.023377+00:00"
 }
