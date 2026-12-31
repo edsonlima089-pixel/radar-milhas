@@ -282,7 +282,17 @@
 "https://passageirodeprimeira.com/azul-viagens-hoteis-destinos-nacionais-diarias-a-partir-r-307/": "2026-12-31T14:29:02.708770+00:00",
 "https://pontospravoar.com/novos-hoteis-hilton-brasil/": "2026-12-31T14:29:02.708770+00:00",
 "https://passageirodeprimeira.com/ainda-da-tempo-receber-ate-17-milhas-real-gasto-diferentes-parceiros-shopping-smiles/": "2026-12-31T14:29:02.708770+00:00",
-"https://www.melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26": "2026-12-31T14:29:02.708770+00:00"
+"https://www.melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26": "2026-12-31T14:29:02.708770+00:00",
+"https://passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas/": "2026-12-31T15:26:14.471066+00:00",
+"https://www.melhoresdestinos.com.br/milhas/voos-bsb-rec-smiles-dez26": "2026-12-31T15:26:14.471066+00:00",
+"https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/": "2026-12-31T15:26:14.471066+00:00",
+"https://passageirodeprimeira.com/tem-cartao-elo-solicite-beneficio-transfer-aeroporto-ate-hoje/": "2026-12-31T15:26:14.471066+00:00",
+"https://www.melhoresdestinos.com.br/thermas-dos-laranjais-nacoes-inaugurado.html": "2026-12-31T15:26:14.471066+00:00",
+"https://www.melhoresdestinos.com.br/planos-sao-paulo-buenos-aires-congonhas-aeoparque.html": "2026-12-31T15:26:14.471066+00:00",
+"https://www.melhoresdestinos.com.br/roma-galerias-subterraneas.html": "2026-12-31T15:26:14.471066+00:00",
+"https://www.melhoresdestinos.com.br/retrospectiva-2026-noticias-viagem.html": "2026-12-31T15:26:14.471066+00:00",
+"https://www.cartoesmilhaseviagens.com.br/contas/revolut-melhor-dia-comprar-moeda-estrangeira/": "2026-12-31T15:26:14.471066+00:00",
+"https://www.melhoresdestinos.com.br/praias-improprias-banho-litoral-sp-reveillon-2027.html": "2026-12-31T15:26:14.471066+00:00"
 },
 "falhas": {},
 "sites": [
@@ -295,8 +305,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 18,
-"total": 19
+"separadas": 22,
+"total": 24
 },
 "recentes": [
 {
@@ -9250,7 +9260,546 @@
 "182000"
 ],
 "d": "2026-12-31T14:29:02.708770+00:00"
+},
+{
+"t": [
+"bora",
+"latam",
+"mil",
+"milhas",
+"orland",
+"partir",
+"pass",
+"taxas",
+"trecho"
+],
+"x": [
+"alerta",
+"bilhet",
+"bora",
+"direto",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"gru",
+"grupos",
+"ida",
+"latam",
+"mco",
+"mil",
+"milhas",
+"operad",
+"orland",
+"partir",
+"pass",
+"paulo",
+"pela",
+"pp",
+"taxas",
+"trecho",
+"volta",
+"voos",
+"whatsa"
+],
+"nomes": [
+"latam",
+"orland",
+"pass",
+"trecho"
+],
+"n": [
+"35000"
+],
+"nx": [
+"35000",
+"35480"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"brasil",
+"mil",
+"milhas",
+"recife",
+"smiles",
+"trecho",
+"voos"
+],
+"x": [
+"abril",
+"aereas",
+"aeropo",
+"bons",
+"brasil",
+"client",
+"clube",
+"diaman",
+"encont",
+"magno",
+"mas",
+"menor",
+"mil",
+"milhas",
+"nessa",
+"otimos",
+"ou",
+"partir",
+"passag",
+"precos",
+"recife",
+"rota",
+"smiles",
+"taxas",
+"todos",
+"trecho",
+"valor",
+"viajar",
+"voos"
+],
+"nomes": [
+"brasil",
+"recife",
+"smiles"
+],
+"n": [
+"13000"
+],
+"nx": [
+"13000"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"ano",
+"latam",
+"nacion",
+"oferec",
+"partir",
+"passag",
+"vesper"
+],
+"x": [
+"ano",
+"chegou",
+"comeca",
+"confer",
+"destin",
+"emitir",
+"encont",
+"horizo",
+"latam",
+"nacion",
+"oferec",
+"opcoes",
+"oportu",
+"partir",
+"passag",
+"planej",
+"proxim",
+"quem",
+"reunim",
+"seleci",
+"tarifa",
+"trecho",
+"vesper",
+"viagem",
+"viagen"
+],
+"nomes": [
+"ano",
+"latam"
+],
+"n": [
+"138"
+],
+"nx": [
+"138"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"aeropo",
+"benefi",
+"cartao",
+"elo",
+"solici",
+"transf"
+],
+"x": [
+"aeropo",
+"ano",
+"bandei",
+"benefi",
+"cada",
+"cartao",
+"cartoe",
+"determ",
+"dois",
+"elegiv",
+"elo",
+"especi",
+"oferec",
+"pela",
+"podem",
+"portad",
+"regras",
+"resgat",
+"solici",
+"tipo",
+"transf",
+"varian",
+"viagem",
+"vouche"
+],
+"nomes": [
+"aeropo",
+"elo",
+"solici",
+"transf"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"acabou",
+"espera",
+"experi",
+"inaugu",
+"laranj",
+"megaco",
+"oito",
+"olimpi",
+"therma",
+"toboag"
+],
+"x": [
+"aberta",
+"acabou",
+"anos",
+"anunci",
+"atraca",
+"comple",
+"espera",
+"experi",
+"finalm",
+"inaugu",
+"interi",
+"invest",
+"laranj",
+"maiore",
+"megaco",
+"milhoe",
+"mundo",
+"nacoes",
+"oito",
+"olimpi",
+"paulo",
+"projet",
+"public",
+"quatro",
+"recebe",
+"reune",
+"sabado",
+"therma",
+"toboag"
+],
+"nomes": [
+"laranj",
+"olimpi",
+"therma"
+],
+"n": [],
+"nx": [
+"26",
+"61"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"aerea",
+"aires",
+"buenos",
+"congon",
+"falta",
+"intern",
+"papel",
+"ponte",
+"sair"
+],
+"x": [
+"admini",
+"aena",
+"aerea",
+"aeropo",
+"aires",
+"brasil",
+"buenos",
+"cgh",
+"conces",
+"congon",
+"direto",
+"embarc",
+"entrev",
+"estuda",
+"falta",
+"feira",
+"folha",
+"gru",
+"guarul",
+"intern",
+"nesta",
+"papel",
+"paulis",
+"paulo",
+"pela",
+"pensou",
+"planos",
+"poder",
+"ponte",
+"possib",
+"presid",
+"public",
+"quarta",
+"revelo",
+"sair",
+"santia",
+"termin",
+"vez",
+"voar",
+"yus"
+],
+"nomes": [
+"aires",
+"buenos",
+"congon"
+],
+"n": [],
+"nx": [
+"30"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"abrem",
+"escond",
+"galeri",
+"histor",
+"pela",
+"primei",
+"public",
+"roma",
+"ruas",
+"subter",
+"vez"
+],
+"x": [
+"abrem",
+"anos",
+"capita",
+"cidade",
+"coisa",
+"comple",
+"conhec",
+"desde",
+"escond",
+"galeri",
+"guarda",
+"histor",
+"imagin",
+"italia",
+"la",
+"mil",
+"nao",
+"nossos",
+"novida",
+"pela",
+"pes",
+"podem",
+"primei",
+"public",
+"quanta",
+"roma",
+"ruas",
+"sabado",
+"semana",
+"subter",
+"turist",
+"ultima",
+"unica",
+"vez"
+],
+"nomes": [
+"roma"
+],
+"n": [],
+"nx": [
+"12",
+"2000",
+"26"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"ano",
+"marcar",
+"notici",
+"relemb",
+"retros",
+"viagem"
+],
+"x": [
+"aeropo",
+"altura",
+"ano",
+"atingi",
+"atraco",
+"boas",
+"brasil",
+"chegou",
+"congon",
+"deram",
+"destin",
+"estrel",
+"famili",
+"finalm",
+"gosta",
+"hoteis",
+"marcar",
+"mas",
+"maxima",
+"metro",
+"michel",
+"motivo",
+"museus",
+"notici",
+"primei",
+"quem",
+"relemb",
+"restau",
+"retros",
+"revisi",
+"sagrad",
+"tambem",
+"taxas",
+"teve",
+"tivemo",
+"tres",
+"viagem",
+"viajar",
+"vistos"
+],
+"nomes": [],
+"n": [],
+"nx": [],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"compra",
+"durant",
+"estran",
+"melhor",
+"moeda",
+"revolu",
+"semana"
+],
+"x": [
+"caro",
+"compet",
+"compra",
+"cotaco",
+"dolare",
+"durant",
+"estran",
+"euros",
+"finais",
+"mas",
+"melhor",
+"moeda",
+"muito",
+"oferec",
+"ou",
+"revolu",
+"sair",
+"semana",
+"uteis"
+],
+"nomes": [
+"revolu"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T15:26:14.471066+00:00"
+},
+{
+"t": [
+"atenca",
+"banhis",
+"banho",
+"improp",
+"lista",
+"litora",
+"praias",
+"sp",
+"termin"
+],
+"x": [
+"agua",
+"ambien",
+"ano",
+"aprove",
+"atenca",
+"banhis",
+"banho",
+"cetesb",
+"compan",
+"dar",
+"estado",
+"estao",
+"feriad",
+"ficar",
+"improp",
+"levant",
+"lista",
+"litora",
+"mar",
+"mergul",
+"olho",
+"ou",
+"paulis",
+"paulo",
+"pegar",
+"pontos",
+"praia",
+"praias",
+"primei",
+"qualid",
+"recent",
+"segund",
+"sp",
+"termin",
+"vale"
+],
+"nomes": [
+"sp"
+],
+"n": [
+"58"
+],
+"nx": [
+"58"
+],
+"d": "2026-12-31T15:26:14.471066+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-31T12:21:27.023377+00:00"
+"ultimo_grupo": "2026-12-31T15:26:14.471066+00:00"
 }
