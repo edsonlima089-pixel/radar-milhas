@@ -303,7 +303,9 @@
 "https://passageirodeprimeira.com/ultimo-dia-wyndham-rewards-oferece-ate-100-bonus-na-compra-de-pontos/": "2026-12-31T19:13:18.564962+00:00",
 "https://pontospravoar.com/e195-e2-latam-12-avioes-2026/": "2026-12-31T19:13:18.564962+00:00",
 "https://passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2/": "2026-12-31T19:59:48.631493+00:00",
-"https://pontospravoar.com/ultimas-horas-ganhe-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/": "2026-12-31T21:25:16.551249+00:00"
+"https://pontospravoar.com/ultimas-horas-ganhe-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/": "2026-12-31T21:25:16.551249+00:00",
+"https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/": "2026-12-31T22:15:10.286458+00:00",
+"https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/": "2026-12-31T22:15:10.286458+00:00"
 },
 "falhas": {},
 "sites": [
@@ -317,44 +319,9 @@
 "uso": {
 "dia": "2026-12-31",
 "separadas": 23,
-"total": 26
+"total": 27
 },
 "recentes": [
-{
-"t": [
-"aeropo",
-"comer",
-"ganha",
-"graca",
-"orland",
-"restau"
-],
-"x": [
-"aceita",
-"aeropo",
-"airpor",
-"comer",
-"compan",
-"direit",
-"dragon",
-"ganha",
-"graca",
-"oferec",
-"orland",
-"passa",
-"refeic",
-"restau",
-"taca",
-"vinho",
-"vino",
-"visa",
-"volo"
-],
-"nomes": [],
-"n": [],
-"nx": [],
-"d": "2026-12-26T21:56:00.177984+00:00"
-},
 {
 "t": [
 "aeropo",
@@ -10153,7 +10120,115 @@
 "30"
 ],
 "d": "2026-12-31T19:13:18.564962+00:00"
+},
+{
+"t": [
+"alerta",
+"azul",
+"brasil",
+"fideli",
+"partir",
+"passag",
+"pelo",
+"pontos",
+"ppv",
+"voos"
+],
+"x": [
+"alerta",
+"algum",
+"azul",
+"brasil",
+"combin",
+"destin",
+"dispon",
+"edicao",
+"feriad",
+"fideli",
+"garant",
+"nacion",
+"partir",
+"passag",
+"pelo",
+"planos",
+"pontos",
+"ppv",
+"proxim",
+"seguir",
+"seleci",
+"taxas",
+"trecho",
+"vesper",
+"viagem",
+"voos"
+],
+"nomes": [
+"azul",
+"brasil",
+"fideli",
+"ppv",
+"voos"
+],
+"n": [
+"2820"
+],
+"nx": [
+"2820"
+],
+"d": "2026-12-31T22:15:10.286458+00:00"
+},
+{
+"t": [
+"cancun",
+"mil",
+"milhas",
+"partir",
+"smiles",
+"taxas",
+"trecho"
+],
+"x": [
+"airlin",
+"alerta",
+"bilhet",
+"brasil",
+"bsb",
+"cancun",
+"copa",
+"cun",
+"direto",
+"dispon",
+"emissa",
+"encont",
+"feita",
+"grupos",
+"ida",
+"mil",
+"milhas",
+"operad",
+"partir",
+"pela",
+"pp",
+"smiles",
+"taxas",
+"trecho",
+"volta",
+"voos",
+"whatsa"
+],
+"nomes": [
+"cancun",
+"smiles"
+],
+"n": [
+"69000"
+],
+"nx": [
+"69000",
+"69900"
+],
+"d": "2026-12-31T22:15:10.286458+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-31T19:13:18.564962+00:00"
+"ultimo_grupo": "2026-12-31T22:15:10.286458+00:00"
 }
