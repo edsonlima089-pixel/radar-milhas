@@ -259,7 +259,8 @@
 "https://pontospravoar.com/compartilhando-emissoes-paris-rio-de-janeiro-voando-air-france-executiva/": "2026-12-30T22:01:37.320618+00:00",
 "https://passageirodeprimeira.com/ganhe-milhas-suficientes-emitindo-voo-fernando-noronha-comprar-bicicleta-ergometrica-shopping-smiles/": "2026-12-30T22:01:37.320618+00:00",
 "https://pontospravoar.com/quer-viajar-milhas-conheca-grupo-emissoes-ppv/": "2026-12-30T23:23:13.034151+00:00",
-"https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/": "2026-12-31T01:27:13.580862+00:00"
+"https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/": "2026-12-31T01:27:13.580862+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/brt-lounges-no-aeroporto-de-confins-lado-terra/": "2026-12-31T10:36:42.523878+00:00"
 },
 "falhas": {},
 "sites": [
@@ -272,8 +273,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2026-12-31",
-"separadas": 0,
-"total": 0
+"separadas": 1,
+"total": 1
 },
 "recentes": [
 {
@@ -8149,6 +8150,46 @@
 "18200"
 ],
 "d": "2026-12-31T01:27:13.580862+00:00"
+},
+{
+"t": [
+"aeropo",
+"brt",
+"confin",
+"lado",
+"lounge",
+"terra"
+],
+"x": [
+"acesso",
+"aeropo",
+"alimen",
+"area",
+"avalia",
+"bebida",
+"brt",
+"confin",
+"conhec",
+"estrut",
+"experi",
+"formas",
+"lado",
+"locali",
+"lounge",
+"minha",
+"public",
+"sala",
+"terra",
+"vip"
+],
+"nomes": [
+"aeropo",
+"confin",
+"lounge"
+],
+"n": [],
+"nx": [],
+"d": "2026-12-31T10:36:42.523878+00:00"
 }
 ],
 "ultimo_grupo": "2026-12-31T01:27:13.580862+00:00"
