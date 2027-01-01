@@ -319,7 +319,8 @@
 "https://www.cartoesmilhaseviagens.com.br/milhas/cpfs-liberados-emissao-smiles-2027/": "2027-01-01T15:36:25.099749+00:00",
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/salas-vip-acessos-renovados-202/": "2027-01-01T15:36:25.099749+00:00",
 "https://pontospravoar.com/azul-carnaval-2027-assentos-extras-sul/": "2027-01-01T15:36:25.099749+00:00",
-"https://pontospravoar.com/taxa-de-embarque-congonhas-2027/": "2027-01-01T15:36:25.099749+00:00"
+"https://pontospravoar.com/taxa-de-embarque-congonhas-2027/": "2027-01-01T15:36:25.099749+00:00",
+"https://pontospravoar.com/azul-fidelidade-prorroga-pontos-turbinados-cartoes-itau-oferece-qualificaveis-dobro/": "2027-01-01T16:28:04.837347+00:00"
 },
 "falhas": {},
 "sites": [
@@ -332,8 +333,8 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 9,
-"total": 11
+"separadas": 10,
+"total": 12
 },
 "recentes": [
 {
@@ -10040,6 +10041,61 @@
 "16"
 ],
 "d": "2027-01-01T15:36:25.099749+00:00"
+},
+{
+"t": [
+"azul",
+"cartoe",
+"dobro",
+"fideli",
+"itau",
+"oferec",
+"pontos",
+"prorro",
+"qualif",
+"turbin"
+],
+"x": [
+"alem",
+"ano",
+"anunci",
+"azul",
+"cartoe",
+"comeca",
+"detalh",
+"deu",
+"direit",
+"disso",
+"dobro",
+"extens",
+"feliz",
+"fideli",
+"gastos",
+"inicio",
+"itau",
+"janeir",
+"leitor",
+"mes",
+"oferec",
+"oferta",
+"pe",
+"pontos",
+"prazo",
+"prorro",
+"qualif",
+"querid",
+"realiz",
+"turbin",
+"valida"
+],
+"nomes": [
+"azul",
+"fideli",
+"itau"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T16:28:04.837347+00:00"
 }
 ],
 "ultimo_grupo": "2027-01-01T15:36:25.099749+00:00"
