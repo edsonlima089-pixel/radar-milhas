@@ -314,7 +314,12 @@
 "https://pontospravoar.com/voos-gol-bogota-rio-sao-paulo/": "2027-01-01T12:23:27.358635+00:00",
 "https://www.cartoesmilhaseviagens.com.br/contas/garantia-estendida-da-visa-como-funciona-e-como-usar-em-2027/": "2027-01-01T13:37:58.406608+00:00",
 "https://pontospravoar.com/feliz-ano-novo-reserve-hoteis-novotel-piscina-198-reais/": "2027-01-01T13:37:58.406608+00:00",
-"https://passageirodeprimeira.com/cartoes-que-permitem-transferir-pontos-para-programas-de-companhias-aereas-internacionais/": "2027-01-01T13:37:58.406608+00:00"
+"https://passageirodeprimeira.com/cartoes-que-permitem-transferir-pontos-para-programas-de-companhias-aereas-internacionais/": "2027-01-01T13:37:58.406608+00:00",
+"https://www.melhorescartoes.com.br/cartoes-azul-pontos-qualificaveis-dobro-jan27.html": "2027-01-01T15:36:25.099749+00:00",
+"https://www.cartoesmilhaseviagens.com.br/milhas/cpfs-liberados-emissao-smiles-2027/": "2027-01-01T15:36:25.099749+00:00",
+"https://www.cartoesmilhaseviagens.com.br/salas-vip/salas-vip-acessos-renovados-202/": "2027-01-01T15:36:25.099749+00:00",
+"https://pontospravoar.com/azul-carnaval-2027-assentos-extras-sul/": "2027-01-01T15:36:25.099749+00:00",
+"https://pontospravoar.com/taxa-de-embarque-congonhas-2027/": "2027-01-01T15:36:25.099749+00:00"
 },
 "falhas": {},
 "sites": [
@@ -327,192 +332,10 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 7,
-"total": 8
+"separadas": 9,
+"total": 11
 },
 "recentes": [
-{
-"t": [
-"all",
-"bares",
-"cancun",
-"ganha",
-"inclus",
-"piscin",
-"resort",
-"restau"
-],
-"x": [
-"all",
-"anunci",
-"bandei",
-"bares",
-"beach",
-"cancun",
-"cidade",
-"diaria",
-"duas",
-"estrei",
-"ganha",
-"grand",
-"hoteis",
-"hyatt",
-"inaugu",
-"inclus",
-"marca",
-"mexico",
-"mil",
-"nove",
-"partir",
-"permit",
-"pessoa",
-"piscin",
-"pontos",
-"progra",
-"rede",
-"reserv",
-"resort",
-"restau",
-"world"
-],
-"nomes": [
-"all"
-],
-"n": [
-"14",
-"9"
-],
-"nx": [
-"14",
-"35000",
-"9"
-],
-"d": "2026-12-27T14:39:35.520896+00:00"
-},
-{
-"t": [
-"gasto",
-"milhas",
-"real",
-"shoppi",
-"smiles"
-],
-"x": [
-"abaixo",
-"acumul",
-"assina",
-"compra",
-"compri",
-"confer",
-"detalh",
-"dezemb",
-"estrut",
-"fazer",
-"forma",
-"gasto",
-"milhas",
-"oferec",
-"oferta",
-"parcei",
-"polish",
-"precis",
-"promoc",
-"real",
-"seguin",
-"seleci",
-"shoppi",
-"smiles",
-"turbin",
-"umas",
-"valida"
-],
-"nomes": [
-"shoppi",
-"smiles"
-],
-"n": [
-"17"
-],
-"nx": [
-"155",
-"17",
-"31"
-],
-"d": "2026-12-27T15:18:52.747618+00:00"
-},
-{
-"t": [
-"ano",
-"destaq",
-"reward",
-"santan"
-],
-"x": [
-"aceler",
-"acumul",
-"ano",
-"bancar",
-"cartoe",
-"credit",
-"criaca",
-"destaq",
-"esfera",
-"mercad",
-"oferec",
-"pontos",
-"princi",
-"protag",
-"reward",
-"santan",
-"valori",
-"voltou"
-],
-"nomes": [
-"reward",
-"santan"
-],
-"n": [],
-"nx": [
-"50"
-],
-"d": "2026-12-27T15:18:52.747618+00:00"
-},
-{
-"t": [
-"airpor",
-"ano",
-"gru",
-"vexame"
-],
-"x": [
-"admini",
-"aeropo",
-"airpor",
-"ano",
-"conseg",
-"contra",
-"enquan",
-"gru",
-"guarul",
-"infrae",
-"milion",
-"minimo",
-"nao",
-"negoci",
-"oferec",
-"passag",
-"salas",
-"vexame",
-"vip"
-],
-"nomes": [
-"airpor",
-"gru"
-],
-"n": [],
-"nx": [],
-"d": "2026-12-27T15:18:52.747618+00:00"
-},
 {
 "t": [
 "alerta",
@@ -10050,7 +9873,174 @@
 "n": [],
 "nx": [],
 "d": "2027-01-01T13:37:58.406608+00:00"
+},
+{
+"t": [
+"cpfs",
+"smiles",
+"zerado"
+],
+"x": [
+"aereas",
+"anual",
+"chegad",
+"cpfs",
+"emissa",
+"limite",
+"milhas",
+"passag",
+"renova",
+"smiles",
+"zerado"
+],
+"nomes": [
+"smiles"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T15:36:25.099749+00:00"
+},
+{
+"t": [
+"acesso",
+"cartoe",
+"credit",
+"gratui",
+"renova",
+"salas",
+"vip"
+],
+"x": [
+"acesso",
+"ano",
+"cartoe",
+"chegad",
+"convid",
+"credit",
+"destin",
+"gratui",
+"inclui",
+"maiori",
+"quanti",
+"renova",
+"salas",
+"vip"
+],
+"nomes": [
+"vip"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T15:36:25.099749+00:00"
+},
+{
+"t": [
+"assent",
+"azul",
+"carnav",
+"extras",
+"mil",
+"sul",
+"tera"
+],
+"x": [
+"adicio",
+"alegre",
+"assent",
+"azul",
+"campin",
+"carnav",
+"cerca",
+"compan",
+"envolv",
+"extras",
+"faz",
+"fevere",
+"floria",
+"inclui",
+"ligaco",
+"mil",
+"nacion",
+"oferta",
+"operac",
+"parana",
+"parte",
+"planej",
+"porto",
+"progra",
+"reforc",
+"regiao",
+"region",
+"segund",
+"sul",
+"tera",
+"voos"
+],
+"nomes": [
+"azul",
+"carnav",
+"sul"
+],
+"n": [
+"7000"
+],
+"nx": [
+"14",
+"5",
+"7000",
+"71"
+],
+"d": "2027-01-01T15:36:25.099749+00:00"
+},
+{
+"t": [
+"aena",
+"aeropo",
+"congon",
+"embarq",
+"outros",
+"sobe",
+"taxa"
+],
+"x": [
+"admini",
+"aena",
+"aeropo",
+"afetar",
+"assim",
+"aument",
+"brasil",
+"cara",
+"congon",
+"embarq",
+"emite",
+"ficara",
+"janeir",
+"milhas",
+"outros",
+"partir",
+"passag",
+"pela",
+"pontos",
+"quem",
+"reajus",
+"sobe",
+"tambem",
+"taxa",
+"valore",
+"viajar"
+],
+"nomes": [
+"aena",
+"congon"
+],
+"n": [],
+"nx": [
+"1",
+"16"
+],
+"d": "2027-01-01T15:36:25.099749+00:00"
 }
 ],
-"ultimo_grupo": "2027-01-01T12:23:27.358635+00:00"
+"ultimo_grupo": "2027-01-01T15:36:25.099749+00:00"
 }
