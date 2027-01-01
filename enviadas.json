@@ -305,7 +305,8 @@
 "https://passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2/": "2026-12-31T19:59:48.631493+00:00",
 "https://pontospravoar.com/ultimas-horas-ganhe-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/": "2026-12-31T21:25:16.551249+00:00",
 "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/": "2026-12-31T22:15:10.286458+00:00",
-"https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/": "2026-12-31T22:15:10.286458+00:00"
+"https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/": "2026-12-31T22:15:10.286458+00:00",
+"https://www.cartoesmilhaseviagens.com.br/contas/itau-mais-programa-beneficios/": "2027-01-01T01:48:46.286214+00:00"
 },
 "falhas": {},
 "sites": [
@@ -319,47 +320,9 @@
 "uso": {
 "dia": "2026-12-31",
 "separadas": 23,
-"total": 27
+"total": 28
 },
 "recentes": [
-{
-"t": [
-"aeropo",
-"amplia",
-"cuiaba",
-"premiu",
-"recife",
-"salas",
-"vip"
-],
-"x": [
-"aeropo",
-"amplia",
-"cuiaba",
-"devido",
-"duas",
-"era",
-"especi",
-"foram",
-"modern",
-"mudanc",
-"necess",
-"premiu",
-"recife",
-"salas",
-"superl",
-"vip"
-],
-"nomes": [
-"cuiaba",
-"premiu",
-"recife",
-"vip"
-],
-"n": [],
-"nx": [],
-"d": "2026-12-27T01:40:55.757383+00:00"
-},
 {
 "t": [
 "hosped",
@@ -10228,7 +10191,37 @@
 "69900"
 ],
 "d": "2026-12-31T22:15:10.286458+00:00"
+},
+{
+"t": [
+"banco",
+"benefi",
+"itau",
+"novida",
+"prepar",
+"progra"
+],
+"x": [
+"associ",
+"banco",
+"benefi",
+"cartoe",
+"entend",
+"itau",
+"marca",
+"mudar",
+"novida",
+"prepar",
+"progra",
+"relaci"
+],
+"nomes": [
+"itau"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T01:48:46.286214+00:00"
 }
 ],
-"ultimo_grupo": "2026-12-31T22:15:10.286458+00:00"
+"ultimo_grupo": "2027-01-01T01:48:46.286214+00:00"
 }
