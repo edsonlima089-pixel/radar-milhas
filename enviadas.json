@@ -309,7 +309,9 @@
 "https://www.cartoesmilhaseviagens.com.br/contas/itau-mais-programa-beneficios/": "2027-01-01T01:48:46.286214+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/azul-itau-pontos-qualificaveis-dobro-janeiro-2027/": "2027-01-01T11:36:12.570325+00:00",
 "https://www.melhorescartoes.com.br/calendario-das-milhas-2027.html": "2027-01-01T11:36:12.570325+00:00",
-"https://pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000/": "2027-01-01T11:36:12.570325+00:00"
+"https://pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000/": "2027-01-01T11:36:12.570325+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/sicredi-aumenta-a-anuidade-dos-cartoes-de-credito-a-partir-de-hoje/": "2027-01-01T12:23:27.358635+00:00",
+"https://pontospravoar.com/voos-gol-bogota-rio-sao-paulo/": "2027-01-01T12:23:27.358635+00:00"
 },
 "falhas": {},
 "sites": [
@@ -322,192 +324,10 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 3,
-"total": 3
+"separadas": 4,
+"total": 5
 },
 "recentes": [
-{
-"t": [
-"acesso",
-"conhec",
-"desemb",
-"permit",
-"salas",
-"vip"
-],
-"x": [
-"aceita",
-"acesso",
-"admini",
-"conhec",
-"consul",
-"desemb",
-"formas",
-"horari",
-"listam",
-"locali",
-"lounge",
-"passag",
-"permit",
-"salas",
-"vip"
-],
-"nomes": [
-"vip"
-],
-"n": [],
-"nx": [],
-"d": "2026-12-27T12:10:39.415401+00:00"
-},
-{
-"t": [
-"alerta",
-"intern",
-"partir",
-"passag",
-"pontos",
-"ppv",
-"taxas"
-],
-"x": [
-"abaixo",
-"aereas",
-"alerta",
-"alguma",
-"aprove",
-"compan",
-"deste",
-"detalh",
-"doming",
-"edicao",
-"emisso",
-"emitir",
-"intern",
-"mescla",
-"meses",
-"nacion",
-"nessa",
-"partir",
-"passag",
-"pontos",
-"ppv",
-"progra",
-"proxim",
-"reunim",
-"sugest",
-"tabela",
-"taxas",
-"trecho",
-"tres",
-"viagen",
-"viajar"
-],
-"nomes": [
-"passag",
-"ppv"
-],
-"n": [
-"7120"
-],
-"nx": [
-"15",
-"7120"
-],
-"d": "2026-12-27T12:10:39.415401+00:00"
-},
-{
-"t": [
-"canada",
-"comer",
-"dragon",
-"eua",
-"graca",
-"restau"
-],
-"x": [
-"aeropo",
-"altern",
-"americ",
-"canada",
-"canade",
-"client",
-"comer",
-"dragon",
-"elegiv",
-"eua",
-"graca",
-"oferec",
-"rede",
-"refeic",
-"restau",
-"salas",
-"vinhos",
-"vino",
-"vip",
-"volo"
-],
-"nomes": [
-"canada",
-"eua"
-],
-"n": [
-"30"
-],
-"nx": [
-"30"
-],
-"d": "2026-12-27T12:10:39.415401+00:00"
-},
-{
-"t": [
-"achei",
-"advent",
-"coisas",
-"cruise",
-"difere",
-"disney",
-"line",
-"maior",
-"navio"
-],
-"x": [
-"achei",
-"advent",
-"alto",
-"cabine",
-"coisas",
-"cruise",
-"cruzei",
-"difere",
-"disney",
-"espeta",
-"experi",
-"fogem",
-"line",
-"maior",
-"mar",
-"montan",
-"navio",
-"padrao",
-"russa",
-"surpre",
-"tradic",
-"vista"
-],
-"nomes": [
-"advent",
-"cruise",
-"disney",
-"line"
-],
-"n": [
-"10"
-],
-"nx": [
-"10"
-],
-"d": "2026-12-27T12:10:39.415401+00:00"
-},
 {
 "t": [
 "aeropo",
@@ -10197,7 +10017,93 @@
 "15000"
 ],
 "d": "2027-01-01T11:36:12.570325+00:00"
+},
+{
+"t": [
+"anuida",
+"aument",
+"cartoe",
+"credit",
+"partir",
+"sicred"
+],
+"x": [
+"anuida",
+"aument",
+"cartoe",
+"credit",
+"entram",
+"janeir",
+"partir",
+"reajus",
+"sicred",
+"valore",
+"vigor"
+],
+"nomes": [
+"sicred"
+],
+"n": [],
+"nx": [
+"1",
+"2568"
+],
+"d": "2027-01-01T12:23:27.358635+00:00"
+},
+{
+"t": [
+"bogota",
+"gol",
+"operar",
+"paulo",
+"quer",
+"rio",
+"saidas",
+"semana",
+"voos"
+],
+"x": [
+"autori",
+"bogota",
+"brasil",
+"capita",
+"caraca",
+"colomb",
+"encerr",
+"enquan",
+"extens",
+"gol",
+"guarul",
+"janeir",
+"ligaca",
+"operar",
+"partem",
+"partir",
+"paulo",
+"prepar",
+"quer",
+"rio",
+"saidas",
+"semana",
+"solici",
+"teriam",
+"venezu",
+"voos"
+],
+"nomes": [
+"bogota",
+"gol",
+"paulo",
+"rio"
+],
+"n": [
+"21"
+],
+"nx": [
+"21"
+],
+"d": "2027-01-01T12:23:27.358635+00:00"
 }
 ],
-"ultimo_grupo": "2027-01-01T01:48:46.286214+00:00"
+"ultimo_grupo": "2027-01-01T12:23:27.358635+00:00"
 }
