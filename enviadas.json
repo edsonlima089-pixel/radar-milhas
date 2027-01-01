@@ -320,7 +320,8 @@
 "https://www.cartoesmilhaseviagens.com.br/salas-vip/salas-vip-acessos-renovados-202/": "2027-01-01T15:36:25.099749+00:00",
 "https://pontospravoar.com/azul-carnaval-2027-assentos-extras-sul/": "2027-01-01T15:36:25.099749+00:00",
 "https://pontospravoar.com/taxa-de-embarque-congonhas-2027/": "2027-01-01T15:36:25.099749+00:00",
-"https://pontospravoar.com/azul-fidelidade-prorroga-pontos-turbinados-cartoes-itau-oferece-qualificaveis-dobro/": "2027-01-01T16:28:04.837347+00:00"
+"https://pontospravoar.com/azul-fidelidade-prorroga-pontos-turbinados-cartoes-itau-oferece-qualificaveis-dobro/": "2027-01-01T16:28:04.837347+00:00",
+"https://passageirodeprimeira.com/executiva-para-orlando-a-partir-de-176-mil-milhas-smiles-taxas/": "2027-01-01T17:20:37.401595+00:00"
 },
 "falhas": {},
 "sites": [
@@ -333,67 +334,10 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 10,
-"total": 12
+"separadas": 11,
+"total": 13
 },
 "recentes": [
-{
-"t": [
-"alerta",
-"conhec",
-"emisso",
-"grupo",
-"milhas",
-"ppv",
-"usando",
-"viaje"
-],
-"x": [
-"acompa",
-"alerta",
-"aprove",
-"busca",
-"conhec",
-"dicas",
-"difere",
-"dispon",
-"duvida",
-"emisso",
-"encont",
-"equipe",
-"facili",
-"fideli",
-"grupo",
-"grupos",
-"intern",
-"melhor",
-"mensai",
-"milhas",
-"monito",
-"nacion",
-"nossa",
-"nossos",
-"oportu",
-"ppv",
-"progra",
-"quer",
-"recebe",
-"usando",
-"viajar",
-"viaje"
-],
-"nomes": [
-"alerta",
-"conhec",
-"emisso",
-"ppv"
-],
-"n": [],
-"nx": [
-"400"
-],
-"d": "2026-12-27T16:40:42.277522+00:00"
-},
 {
 "t": [
 "assist",
@@ -10096,6 +10040,57 @@
 "n": [],
 "nx": [],
 "d": "2027-01-01T16:28:04.837347+00:00"
+},
+{
+"t": [
+"execut",
+"mil",
+"milhas",
+"orland",
+"partir",
+"smiles",
+"taxas"
+],
+"x": [
+"airlin",
+"alerta",
+"americ",
+"bilhet",
+"classe",
+"direto",
+"dispon",
+"encont",
+"execut",
+"gig",
+"grupos",
+"ida",
+"janeir",
+"mco",
+"mil",
+"milhas",
+"nossas",
+"orland",
+"partir",
+"pesqui",
+"pp",
+"rio",
+"smiles",
+"taxas",
+"volta",
+"whatsa"
+],
+"nomes": [
+"orland",
+"smiles"
+],
+"n": [
+"176000"
+],
+"nx": [
+"176000",
+"176400"
+],
+"d": "2027-01-01T17:20:37.401595+00:00"
 }
 ],
 "ultimo_grupo": "2027-01-01T15:36:25.099749+00:00"
