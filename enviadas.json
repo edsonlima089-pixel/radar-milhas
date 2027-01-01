@@ -339,71 +339,9 @@
 "uso": {
 "dia": "2027-01-01",
 "separadas": 12,
-"total": 15
+"total": 16
 },
 "recentes": [
-{
-"t": [
-"abrir",
-"arq",
-"cartao",
-"conseg",
-"conta",
-"fisico",
-"minuto",
-"poucos",
-"taxas"
-],
-"x": [
-"abrir",
-"anuida",
-"aprend",
-"arq",
-"cadast",
-"cartao",
-"celula",
-"compra",
-"compro",
-"conseg",
-"conta",
-"cupom",
-"econom",
-"envio",
-"exclus",
-"exige",
-"feito",
-"fisico",
-"ideal",
-"inteir",
-"intern",
-"minuto",
-"nao",
-"ou",
-"pagar",
-"pede",
-"pelo",
-"permit",
-"poucos",
-"proces",
-"quem",
-"quer",
-"rapido",
-"renda",
-"resumo",
-"simple",
-"solici",
-"taxa",
-"taxas",
-"usando",
-"viagen"
-],
-"nomes": [
-"arq"
-],
-"n": [],
-"nx": [],
-"d": "2026-12-27T20:07:30.165993+00:00"
-},
 {
 "t": [
 "acesso",
