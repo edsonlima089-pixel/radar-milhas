@@ -311,7 +311,10 @@
 "https://www.melhorescartoes.com.br/calendario-das-milhas-2027.html": "2027-01-01T11:36:12.570325+00:00",
 "https://pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000/": "2027-01-01T11:36:12.570325+00:00",
 "https://www.cartoesmilhaseviagens.com.br/cartoes/sicredi-aumenta-a-anuidade-dos-cartoes-de-credito-a-partir-de-hoje/": "2027-01-01T12:23:27.358635+00:00",
-"https://pontospravoar.com/voos-gol-bogota-rio-sao-paulo/": "2027-01-01T12:23:27.358635+00:00"
+"https://pontospravoar.com/voos-gol-bogota-rio-sao-paulo/": "2027-01-01T12:23:27.358635+00:00",
+"https://www.cartoesmilhaseviagens.com.br/contas/garantia-estendida-da-visa-como-funciona-e-como-usar-em-2027/": "2027-01-01T13:37:58.406608+00:00",
+"https://pontospravoar.com/feliz-ano-novo-reserve-hoteis-novotel-piscina-198-reais/": "2027-01-01T13:37:58.406608+00:00",
+"https://passageirodeprimeira.com/cartoes-que-permitem-transferir-pontos-para-programas-de-companhias-aereas-internacionais/": "2027-01-01T13:37:58.406608+00:00"
 },
 "falhas": {},
 "sites": [
@@ -324,57 +327,10 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 4,
-"total": 5
+"separadas": 7,
+"total": 8
 },
 "recentes": [
-{
-"t": [
-"aeropo",
-"hoteis",
-"partir",
-"perto",
-"pratic",
-"viagem"
-],
-"x": [
-"abaixo",
-"accor",
-"acomod",
-"aeropo",
-"bastan",
-"brasil",
-"combin",
-"encont",
-"facili",
-"hosped",
-"hoteis",
-"logo",
-"nisso",
-"nossa",
-"opcoes",
-"organi",
-"partir",
-"pensan",
-"perto",
-"planos",
-"pratic",
-"proxim",
-"rede",
-"seleci",
-"sugest",
-"tarifa",
-"viagem"
-],
-"nomes": [],
-"n": [
-"231"
-],
-"nx": [
-"231"
-],
-"d": "2026-12-27T13:17:09.590768+00:00"
-},
 {
 "t": [
 "acesso",
@@ -10103,6 +10059,128 @@
 "21"
 ],
 "d": "2027-01-01T12:23:27.358635+00:00"
+},
+{
+"t": [
+"estend",
+"funcio",
+"garant",
+"usar",
+"visa"
+],
+"x": [
+"adicio",
+"ano",
+"cartao",
+"compra",
+"custo",
+"estend",
+"extra",
+"funcio",
+"garant",
+"nenhum",
+"oferec",
+"produt",
+"usar",
+"visa"
+],
+"nomes": [
+"estend",
+"visa"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T13:37:58.406608+00:00"
+},
+{
+"t": [
+"ano",
+"feliz",
+"hoteis",
+"novote",
+"partir",
+"piscin",
+"reserv"
+],
+"x": [
+"abaixo",
+"alguma",
+"ano",
+"aprove",
+"bons",
+"comeca",
+"destin",
+"diaria",
+"dispon",
+"escolh",
+"feliz",
+"hosped",
+"hoteis",
+"logo",
+"moment",
+"novote",
+"opcoes",
+"partir",
+"piscin",
+"planej",
+"proxim",
+"relaxa",
+"reserv",
+"reunim",
+"sugest",
+"tal",
+"temos",
+"viagem"
+],
+"nomes": [
+"ano",
+"novote",
+"reserv"
+],
+"n": [
+"198"
+],
+"nx": [
+"198"
+],
+"d": "2027-01-01T13:37:58.406608+00:00"
+},
+{
+"t": [
+"aereas",
+"cartoe",
+"compan",
+"intern",
+"permit",
+"pontos",
+"progra",
+"transf"
+],
+"x": [
+"aereas",
+"bancos",
+"brasil",
+"cartoe",
+"compan",
+"enviam",
+"esfera",
+"estran",
+"intern",
+"livelo",
+"outros",
+"parcei",
+"parida",
+"permit",
+"pontos",
+"progra",
+"revolu",
+"tambem",
+"transf"
+],
+"nomes": [],
+"n": [],
+"nx": [],
+"d": "2027-01-01T13:37:58.406608+00:00"
 }
 ],
 "ultimo_grupo": "2027-01-01T12:23:27.358635+00:00"
