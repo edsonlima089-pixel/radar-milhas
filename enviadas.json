@@ -306,7 +306,10 @@
 "https://pontospravoar.com/ultimas-horas-ganhe-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/": "2026-12-31T21:25:16.551249+00:00",
 "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/": "2026-12-31T22:15:10.286458+00:00",
 "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/": "2026-12-31T22:15:10.286458+00:00",
-"https://www.cartoesmilhaseviagens.com.br/contas/itau-mais-programa-beneficios/": "2027-01-01T01:48:46.286214+00:00"
+"https://www.cartoesmilhaseviagens.com.br/contas/itau-mais-programa-beneficios/": "2027-01-01T01:48:46.286214+00:00",
+"https://www.cartoesmilhaseviagens.com.br/cartoes/azul-itau-pontos-qualificaveis-dobro-janeiro-2027/": "2027-01-01T11:36:12.570325+00:00",
+"https://www.melhorescartoes.com.br/calendario-das-milhas-2027.html": "2027-01-01T11:36:12.570325+00:00",
+"https://pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000/": "2027-01-01T11:36:12.570325+00:00"
 },
 "falhas": {},
 "sites": [
@@ -319,128 +322,10 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 0,
-"total": 0
+"separadas": 3,
+"total": 3
 },
 "recentes": [
-{
-"t": [
-"aprove",
-"cartoe",
-"descon",
-"milhas",
-"natal",
-"otimas",
-"promoc",
-"ressac"
-],
-"x": [
-"abrir",
-"ano",
-"aprove",
-"assina",
-"boas",
-"cartoe",
-"clube",
-"confer",
-"conta",
-"desace",
-"descon",
-"estamo",
-"estao",
-"festa",
-"global",
-"mas",
-"milhas",
-"mundo",
-"natal",
-"oferta",
-"oportu",
-"otimas",
-"outra",
-"passou",
-"promoc",
-"ressac",
-"ritmo",
-"roland",
-"rumo",
-"tempo",
-"tranqu",
-"vantag"
-],
-"nomes": [
-"natal"
-],
-"n": [
-"9"
-],
-"nx": [
-"9"
-],
-"d": "2026-12-27T11:26:43.440403+00:00"
-},
-{
-"t": [
-"brades",
-"contas",
-"fizemo",
-"horizo",
-"infini",
-"pena",
-"vale",
-"visa"
-],
-"x": [
-"acesso",
-"acumul",
-"anuida",
-"benefi",
-"bonvoy",
-"brades",
-"cartao",
-"compen",
-"conqui",
-"contas",
-"dois",
-"essas",
-"estao",
-"fideli",
-"fizemo",
-"horizo",
-"ilimit",
-"infini",
-"marrio",
-"mas",
-"mileag",
-"milhas",
-"pena",
-"pontos",
-"possib",
-"progra",
-"quando",
-"salas",
-"sera",
-"simult",
-"status",
-"united",
-"vale",
-"vantag",
-"vip",
-"visa"
-],
-"nomes": [
-"brades",
-"fizemo",
-"horizo",
-"infini",
-"visa"
-],
-"n": [],
-"nx": [
-"1500"
-],
-"d": "2026-12-27T11:26:43.440403+00:00"
-},
 {
 "t": [
 "acesso",
@@ -10186,6 +10071,132 @@
 "n": [],
 "nx": [],
 "d": "2027-01-01T01:48:46.286214+00:00"
+},
+{
+"t": [
+"azul",
+"cartao",
+"dobro",
+"ganhe",
+"itau",
+"janeir",
+"pontos",
+"qualif"
+],
+"x": [
+"azul",
+"cartao",
+"cartoe",
+"catego",
+"cinco",
+"conqui",
+"dobro",
+"durant",
+"facili",
+"fideli",
+"ganhe",
+"itau",
+"janeir",
+"oferec",
+"pontos",
+"qualif",
+"superi",
+"vao"
+],
+"nomes": [
+"azul",
+"itau"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T11:36:12.570325+00:00"
+},
+{
+"t": [
+"calend",
+"datas",
+"econom",
+"ganhar",
+"milhas",
+"pontos",
+"princi",
+"viagen"
+],
+"x": [
+"ano",
+"boas",
+"calend",
+"datas",
+"econom",
+"ganhar",
+"import",
+"milhas",
+"oferta",
+"pontos",
+"prat",
+"princi",
+"promet",
+"traz",
+"viagen"
+],
+"nomes": [
+"milhas"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T11:36:12.570325+00:00"
+},
+{
+"t": [
+"adesao",
+"clube",
+"mil",
+"milhas",
+"oferec",
+"smiles",
+"ultimo"
+],
+"x": [
+"adesao",
+"anual",
+"apenas",
+"aprove",
+"assina",
+"campan",
+"clube",
+"corre",
+"custo",
+"destaq",
+"hora",
+"mensal",
+"mil",
+"milhas",
+"milhei",
+"nao",
+"oferec",
+"opcoes",
+"outro",
+"parte",
+"pouco",
+"promoc",
+"quem",
+"smiles",
+"tempo",
+"ultimo"
+],
+"nomes": [
+"clube",
+"smiles"
+],
+"n": [
+"1000",
+"15000"
+],
+"nx": [
+"1000",
+"15000"
+],
+"d": "2027-01-01T11:36:12.570325+00:00"
 }
 ],
 "ultimo_grupo": "2027-01-01T01:48:46.286214+00:00"
