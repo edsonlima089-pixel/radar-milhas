@@ -321,7 +321,10 @@
 "https://pontospravoar.com/azul-carnaval-2027-assentos-extras-sul/": "2027-01-01T15:36:25.099749+00:00",
 "https://pontospravoar.com/taxa-de-embarque-congonhas-2027/": "2027-01-01T15:36:25.099749+00:00",
 "https://pontospravoar.com/azul-fidelidade-prorroga-pontos-turbinados-cartoes-itau-oferece-qualificaveis-dobro/": "2027-01-01T16:28:04.837347+00:00",
-"https://passageirodeprimeira.com/executiva-para-orlando-a-partir-de-176-mil-milhas-smiles-taxas/": "2027-01-01T17:20:37.401595+00:00"
+"https://passageirodeprimeira.com/executiva-para-orlando-a-partir-de-176-mil-milhas-smiles-taxas/": "2027-01-01T17:20:37.401595+00:00",
+"https://passageirodeprimeira.com/mais-de-2-milhoes-de-pessoas-ja-usam-o-arq-abra-sua-conta-e-ganhe-o-cartao-global-gratis/": "2027-01-01T18:50:45.085005+00:00",
+"https://pontospravoar.com/azul-voos-extras-joao-pessoa-carnaval-2027/": "2027-01-01T18:50:45.085005+00:00",
+"https://pontospravoar.com/voos-para-fernando-de-noronha-restricoes-anac-2027/": "2027-01-01T18:50:45.085005+00:00"
 },
 "falhas": {},
 "sites": [
@@ -334,191 +337,10 @@
 "ultimo_envio": "2026-12-26T20:01:05.423906+00:00",
 "uso": {
 "dia": "2027-01-01",
-"separadas": 11,
-"total": 13
+"separadas": 12,
+"total": 15
 },
 "recentes": [
-{
-"t": [
-"assist",
-"card",
-"livelo",
-"oferec",
-"off",
-"pontos",
-"proteg",
-"seguro",
-"viagem",
-"viaje"
-],
-"x": [
-"acumul",
-"assist",
-"card",
-"contra",
-"descon",
-"detalh",
-"econom",
-"ganhar",
-"livelo",
-"meio",
-"oferec",
-"oferta",
-"off",
-"parcer",
-"partic",
-"planos",
-"pontos",
-"possib",
-"pra",
-"progra",
-"proteg",
-"realiz",
-"seguro",
-"seleci",
-"tal",
-"viagem",
-"viaje",
-"voar"
-],
-"nomes": [
-"assist",
-"card",
-"livelo",
-"off"
-],
-"n": [
-"60"
-],
-"nx": [
-"60"
-],
-"d": "2026-12-27T18:46:30.785825+00:00"
-},
-{
-"t": [
-"atrave",
-"foz",
-"fronte",
-"iguacu",
-"iguazu",
-"ir",
-"puerto"
-],
-"x": [
-"argent",
-"atenca",
-"atrave",
-"carro",
-"cerca",
-"cidade",
-"conhec",
-"docume",
-"dois",
-"duas",
-"entrar",
-"exige",
-"foz",
-"fronte",
-"iguacu",
-"iguazu",
-"imigra",
-"inclue",
-"ir",
-"mas",
-"mesma",
-"onibus",
-"opcoes",
-"ou",
-"paises",
-"permit",
-"proced",
-"puerto",
-"quem",
-"quer",
-"quilom",
-"saber",
-"separa",
-"taxi",
-"transf",
-"traves",
-"viagem"
-],
-"nomes": [
-"foz",
-"iguacu",
-"iguazu",
-"puerto"
-],
-"n": [],
-"nx": [
-"13"
-],
-"d": "2026-12-27T18:46:30.785825+00:00"
-},
-{
-"t": [
-"aeropo",
-"capaci",
-"espaco",
-"espera",
-"inaugu",
-"passag",
-"porto",
-"seguro"
-],
-"x": [
-"aeropo",
-"alta",
-"ambien",
-"amplia",
-"capaci",
-"climat",
-"comodi",
-"confor",
-"conjun",
-"dezemb",
-"durant",
-"espaco",
-"espera",
-"faz",
-"feira",
-"fevere",
-"fi",
-"funcio",
-"gratui",
-"inaugu",
-"inform",
-"infrae",
-"intern",
-"interv",
-"melhor",
-"modern",
-"oferec",
-"parte",
-"passag",
-"porto",
-"segund",
-"seguro",
-"telas",
-"tempor",
-"visam",
-"voos",
-"wi"
-],
-"nomes": [
-"porto",
-"seguro"
-],
-"n": [
-"350"
-],
-"nx": [
-"21",
-"350"
-],
-"d": "2026-12-27T18:46:30.785825+00:00"
-},
 {
 "t": [
 "diario",
@@ -10091,7 +9913,176 @@
 "176400"
 ],
 "d": "2027-01-01T17:20:37.401595+00:00"
+},
+{
+"t": [
+"abra",
+"arq",
+"cartao",
+"conta",
+"ganhe",
+"global",
+"gratis",
+"milhoe",
+"pessoa",
+"usam"
+],
+"x": [
+"abra",
+"apenas",
+"arq",
+"cartao",
+"conhec",
+"conta",
+"conver",
+"custo",
+"digita",
+"dolare",
+"euros",
+"exteri",
+"ficou",
+"ganhe",
+"global",
+"gratis",
+"invest",
+"melhor",
+"menor",
+"mercad",
+"milhoe",
+"motivo",
+"ou",
+"pelo",
+"pessoa",
+"plataf",
+"princi",
+"public",
+"rankin",
+"reais",
+"taxa",
+"tres",
+"usam",
+"usar",
+"valor"
+],
+"nomes": [
+"arq"
+],
+"n": [
+"2"
+],
+"nx": [
+"05",
+"2"
+],
+"d": "2027-01-01T18:50:45.085005+00:00"
+},
+{
+"t": [
+"azul",
+"carnav",
+"extras",
+"joao",
+"pessoa",
+"tera",
+"voos"
+],
+"x": [
+"adicio",
+"anunci",
+"assent",
+"azul",
+"belo",
+"carnav",
+"cerca",
+"chegad",
+"consid",
+"extras",
+"fevere",
+"goiani",
+"horizo",
+"inclui",
+"integr",
+"joao",
+"jose",
+"ligaco",
+"mil",
+"nacion",
+"operac",
+"partid",
+"pessoa",
+"preto",
+"progra",
+"reforc",
+"ribeir",
+"rio",
+"tera",
+"voos"
+],
+"nomes": [
+"azul",
+"carnav",
+"joao",
+"pessoa"
+],
+"n": [
+"22"
+],
+"nx": [
+"14",
+"22",
+"3000",
+"5"
+],
+"d": "2027-01-01T18:50:45.085005+00:00"
+},
+{
+"t": [
+"anac",
+"fernan",
+"mantem",
+"noronh",
+"restri",
+"voos"
+],
+"x": [
+"aeropo",
+"agenci",
+"algum",
+"anac",
+"arquip",
+"aviaca",
+"civil",
+"conclu",
+"conviv",
+"etapas",
+"fernan",
+"limita",
+"mantem",
+"mantev",
+"nacion",
+"noronh",
+"obras",
+"oferta",
+"pista",
+"prazo",
+"preten",
+"prorro",
+"quem",
+"recupe",
+"restri",
+"tempo",
+"tera",
+"viajar",
+"voos"
+],
+"nomes": [
+"fernan",
+"noronh"
+],
+"n": [],
+"nx": [],
+"d": "2027-01-01T18:50:45.085005+00:00"
 }
 ],
-"ultimo_grupo": "2027-01-01T15:36:25.099749+00:00"
+"ultimo_grupo": "2027-01-01T18:50:45.085005+00:00"
 }
