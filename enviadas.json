@@ -339,80 +339,9 @@
 "uso": {
 "dia": "2027-01-02",
 "separadas": 0,
-"total": 9
+"total": 10
 },
 "recentes": [
-{
-"t": [
-"ano",
-"bonus",
-"club",
-"esfera",
-"iberia",
-"reduca",
-"transf"
-],
-"x": [
-"ano",
-"bonifi",
-"bonus",
-"campan",
-"club",
-"cmv",
-"esfera",
-"exclus",
-"freque",
-"iberia",
-"levant",
-"percen",
-"pontos",
-"reduca",
-"revela",
-"transf"
-],
-"nomes": [
-"club",
-"esfera",
-"iberia"
-],
-"n": [],
-"nx": [],
-"d": "2026-12-28T10:39:11.337144+00:00"
-},
-{
-"t": [
-"expres",
-"funcio",
-"monotr",
-"sentos",
-"singap"
-],
-"x": [
-"atraco",
-"circul",
-"conhec",
-"custa",
-"estaco",
-"expres",
-"funcio",
-"gratui",
-"ilha",
-"monotr",
-"princi",
-"quanto",
-"quatro",
-"sentos",
-"singap",
-"transp"
-],
-"nomes": [
-"expres",
-"singap"
-],
-"n": [],
-"nx": [],
-"d": "2026-12-28T10:39:11.337144+00:00"
-},
 {
 "t": [
 "benefi",
